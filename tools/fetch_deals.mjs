@@ -24,32 +24,76 @@ async function flyer() {
   return { v: 1, source: 'wfm', storeId: String(pp.storeId || STORE), storeName: pp.storeName || 'South Windsor', fetched: new Date().toISOString(), items };
 }
 
-async function prices(asins) {
-  const cookie = 'wfm_store_d8=' + Buffer.from(JSON.stringify({ id: STORE, name: 'South Windsor', tlc: 'SWR', path: 'southwindsor', state: 'CT' })).toString('base64');
+// Product prices depend on the shopper's location, which Whole Foods keeps in the browsing
+// session. A fresh session gets some default store, so first set the session to pickup at
+// South Windsor, the same way the website does, then ask for prices.
+async function storeSession() {
+  const jar = new Map();
+  const absorb = (r) => {
+    for (const c of r.headers.getSetCookie?.() || []) {
+      const kv = c.split(';')[0], i = kv.indexOf('=');
+      if (i > 0) jar.set(kv.slice(0, i).trim(), kv.slice(i + 1).trim());
+    }
+  };
+  const cookie = () => [...jar].map(([k, v]) => `${k}=${v}`).join('; ');
+  jar.set('wfm_store_d8', Buffer.from(JSON.stringify({ id: STORE })).toString('base64'));
+  absorb(await fetch(`https://www.wholefoodsmarket.com/sales-flyer?store-id=${STORE}`, { headers: { ...HTML_HEADERS, Cookie: cookie() } }));
+  const c = await fetch('https://www.wholefoodsmarket.com/api/csrf', { headers: { 'User-Agent': UA, Accept: 'application/json', Cookie: cookie() } });
+  absorb(c);
+  const token = c.ok ? (await c.json()).token : null;
+  if (!token) throw new Error(`could not start a session (csrf ${c.status})`);
+  const s = await fetch('https://www.wholefoodsmarket.com/api/wwos/synccustomerlocation', {
+    method: 'POST',
+    headers: { 'User-Agent': UA, Accept: 'application/json', 'Content-Type': 'application/json', 'x-amzn-csrf': token, Cookie: cookie() },
+    body: JSON.stringify({ isPickup: true, programType: 'GROCERY', storeId: STORE }),
+  });
+  absorb(s);
+  const body = await s.text();
+  if (!s.ok) throw new Error(`store sync returned ${s.status}: ${body.slice(0, 200)}`);
+  let info = {};
+  try { info = JSON.parse(body); } catch { /* not JSON */ }
+  console.log(`store sync: ${s.status}; cookies: ${[...jar.keys()].join(', ')}; reply keys: ${Object.keys(info).join(', ')}`);
+  console.log(`store sync reply (trimmed): ${body.replace(/"[^"]*(token|session|ubid|customerId)[^"]*":"[^"]*"/gi, '"…":"…"').slice(0, 600)}`);
+  return cookie;
+}
+
+// Convert an API offer into the price the catalog item is sold at.
+// sold 'lb' = price per pound; sold 'pack' = price for one catalog pack.
+function packPrice(p, item) {
+  const pr = p.offerDetails?.price;
+  if (!pr || pr.priceAmount == null) return null;
+  let price = pr.priceAmount, basis = pr.basisPriceAmount || null, save = pr.primeBenefit?.savingsAmount || 0;
+  const vu = p.variableUnitOfMeasure;
+  const byPound = vu?.pricingUom?.unit === 'POUNDS';
+  let ratio = 1;
+  if (byPound && item?.sold !== 'lb') {
+    if (vu?.sellingUom?.unit === 'UNITS' && vu.selectorItemList?.[0]) {
+      ratio = vu.selectorItemList[0].selectorPrice.priceAmount / price; // one piece
+    } else if (item?.pack?.g) {
+      ratio = item.pack.g / 453.592; // a weighed pack, e.g. a quarter-pound piece of ginger
+    }
+  }
+  const r2 = (x) => +(x * ratio).toFixed(2);
+  return [r2(price), basis ? r2(basis) : null, r2(save)];
+}
+
+async function prices(items) {
+  const byAsin = new Map(items.filter((i) => i.wfm?.asin).map((i) => [i.wfm.asin, i]));
+  const asins = [...byAsin.keys()];
+  const cookie = await storeSession();
   const out = {};
   for (let i = 0; i < asins.length; i += 20) {
     const batch = asins.slice(i, i + 20);
     const url = `https://www.wholefoodsmarket.com/api/wwos/products?asins=${batch.join('%2C')}&programType=GROCERY&offerListingDiscriminator=A11J`;
-    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json', 'Accept-Language': 'en-US,en;q=0.9', Cookie: cookie } });
+    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json', 'Accept-Language': 'en-US,en;q=0.9', Cookie: cookie() } });
     if (!r.ok) throw new Error(`price check returned ${r.status}`);
     for (const p of await r.json()) {
-      const pr = p.offerDetails?.price;
-      if (!pr || pr.priceAmount == null) continue;
-      let price = pr.priceAmount, basis = pr.basisPriceAmount || null, save = pr.primeBenefit?.savingsAmount || 0;
-      const vu = p.variableUnitOfMeasure;
-      // produce priced by the pound but sold each: use the price for one
-      if (vu?.pricingUom?.unit === 'POUNDS' && vu?.sellingUom?.unit === 'UNITS' && vu.selectorItemList?.[0]) {
-        const each = vu.selectorItemList[0].selectorPrice.priceAmount;
-        const ratio = each / price;
-        price = each;
-        if (basis) basis = +(basis * ratio).toFixed(2);
-        save = +(save * ratio).toFixed(2);
-      }
-      out[p.asin] = [price, basis, save];
+      const v = packPrice(p, byAsin.get(p.asin));
+      if (v) out[p.asin] = v;
     }
     await new Promise((res) => setTimeout(res, 400));
   }
-  return out;
+  return { out, total: asins.length };
 }
 
 let failed = false;
@@ -61,12 +105,13 @@ try {
 
 try {
   const cat = JSON.parse(fs.readFileSync(file('data/catalog.json'), 'utf8'));
-  const asins = [...new Set(cat.items.map((i) => i.wfm?.asin).filter(Boolean))];
-  const p = await prices(asins);
+  const { out: p, total } = await prices(cat.items);
   const n = Object.keys(p).length;
-  if (n < asins.length * 0.5) throw new Error(`only ${n} of ${asins.length} prices returned`);
-  fs.writeFileSync(file('data/prices.json'), JSON.stringify({ v: 1, store: STORE, fetched: new Date().toISOString(), p }));
-  console.log(`prices: ${n} of ${asins.length} products`);
+  if (n < total * 0.5) throw new Error(`only ${n} of ${total} prices returned`);
+  fs.writeFileSync(file('data/prices.json'), JSON.stringify({ v: 2, store: STORE, fetched: new Date().toISOString(), p }));
+  console.log(`prices: ${n} of ${total} products`);
+  const missing = cat.items.filter((i) => i.wfm?.asin && !p[i.wfm.asin]).map((i) => i.key);
+  if (missing.length) console.log(`no price this week: ${missing.join(', ')}`);
 } catch (e) { failed = true; console.error(`prices: ${e.message}`); }
 
 process.exit(failed ? 1 : 0);
