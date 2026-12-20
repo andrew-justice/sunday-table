@@ -24,7 +24,7 @@ The locked week is encrypted on Andrew's phone (AES-256-GCM, with a key derived 
 Publishing needs a GitHub fine-grained personal access token. Create it under GitHub Settings → Developer settings → Fine-grained tokens. Give it access to only this repository, with **Contents: Read and write**. Paste it on the planner phone under Settings → Family sharing. The token stays on that phone and is never committed.
 
 ## Weekly sales and prices
-`.github/workflows/weekly-sales.yml` runs `tools/fetch_deals.mjs` on Wednesday mornings, when the new flyer starts, and Sunday mornings. It reads the Whole Foods South Windsor (store 10794) sales flyer into `data/deals.json` and current shelf prices for every catalog product into `data/prices.json`, then commits them. You can also run it by hand from the Actions tab.
+`.github/workflows/weekly-sales.yml` runs `tools/fetch_deals.mjs` on Wednesday mornings, when the new flyer starts, and Sunday mornings. It reads the Whole Foods South Windsor (store 10794) sales flyer into `data/deals.json` and current shelf prices for every catalog product into `data/prices.json`, then commits them. Prices depend on the store a browsing session is set to, so the job first sets its session to pickup at South Windsor (as the website does) and stops without saving prices if Whole Foods answers with any other store. You can also run it by hand from the Actions tab.
 
 Big Y and Costco prices start as estimates (Costco sizes and prices from typical warehouse prices; Big Y falls back to the Whole Foods price) until you enter real ones on the list.
 

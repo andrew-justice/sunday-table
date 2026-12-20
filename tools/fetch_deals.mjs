@@ -52,8 +52,9 @@ async function storeSession() {
   if (!s.ok) throw new Error(`store sync returned ${s.status}: ${body.slice(0, 200)}`);
   let info = {};
   try { info = JSON.parse(body); } catch { /* not JSON */ }
-  console.log(`store sync: ${s.status}; cookies: ${[...jar.keys()].join(', ')}; reply keys: ${Object.keys(info).join(', ')}`);
-  console.log(`store sync reply (trimmed): ${body.replace(/"[^"]*(token|session|ubid|customerId)[^"]*":"[^"]*"/gi, '"…":"…"').slice(0, 600)}`);
+  const pref = info.cateringStoreContext?.storePreference;
+  if (String(pref?.buid) !== String(STORE)) throw new Error(`store sync landed on ${pref?.storeName || 'an unknown store'}, not ${STORE}`);
+  console.log(`store set to ${pref.storeName} (${pref.buid}) for pickup`);
   return cookie;
 }
 
