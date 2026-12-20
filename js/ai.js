@@ -68,6 +68,35 @@ Reply with only a JSON array, one object per distinct item: {"key": catalog key,
   return (Array.isArray(arr) ? arr : []).filter((x) => x && S.ctx.items.get(x.key) && !seen.has(x.key) && seen.add(x.key)).map((x) => ({ key: x.key, seen: String(x.seen || '').slice(0, 60), g: Math.max(0, +x.grams || 0) || null }));
 }
 
+// ---------- receipts ----------
+export async function readReceipt(files) {
+  const imgs = [];
+  for (const f of [...files].slice(0, 4)) imgs.push({ type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data: await shrink(f, 1568) } });
+  const prompt = `${imgs.length > 1 ? `These ${imgs.length} photos show one grocery receipt, top to bottom` : 'This photo shows a grocery receipt'} from Whole Foods, Big Y or Costco. Receipts abbreviate product names (for example "ORG BABY SPIN 5OZ" or "KS CHKN BROTH").
+
+Match each purchased item to the closest key from this catalog (format key|name), or null when nothing in the catalog fits (household goods, snacks you can't match, and so on):
+${catalogLines()}
+
+Reply with only this JSON object:
+{"store": "wfm" | "bigy" | "costco" | "other", "date": "YYYY-MM-DD" or null, "subtotal": number or null, "tax": number or null, "total": number (amount charged),
+ "lines": [{"text": item text as printed, "key": catalog key or null, "qty": units bought (1 if not shown), "weight_lb": pounds for items sold by weight or null, "unit_price": price per unit or per lb as printed, or null, "line_total": amount charged for this line after any discount printed right under it}]}
+
+Fold discount lines (coupons, Prime deals, member savings) into the item they apply to. Skip bag fees, bottle deposits, tax, totals and payment lines. Never invent keys.`;
+  const { text } = await call([...imgs, { type: 'text', text: prompt }], { maxTokens: 6000 });
+  const o = extractJSON(text);
+  if (!o || Array.isArray(o) || !Array.isArray(o.lines)) throw new Error("Couldn't read that receipt. Try a sharper photo in good light.");
+  const num = (v) => (v == null || v === '' || isNaN(+v) ? null : +v);
+  return {
+    store: ['wfm', 'bigy', 'costco'].includes(o.store) ? o.store : 'other',
+    date: /^\d{4}-\d{2}-\d{2}$/.test(o.date || '') ? o.date : null,
+    subtotal: num(o.subtotal), tax: num(o.tax), total: num(o.total),
+    lines: o.lines.filter((l) => l && l.text).slice(0, 120).map((l) => ({
+      text: String(l.text).slice(0, 60), key: S.ctx.items.get(l.key) ? l.key : null,
+      qty: num(l.qty) || 1, weight_lb: num(l.weight_lb), unit_price: num(l.unit_price), line_total: num(l.line_total),
+    })),
+  };
+}
+
 // ---------- recipe structuring ----------
 const SCHEMA = `Each recipe is a JSON object:
 {"name": string, "desc": one sentence, "meal": "dinner"|"lunch"|"both", "time": total minutes (number), "active": hands-on minutes,

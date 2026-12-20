@@ -12,10 +12,13 @@ Live app: https://andrew-justice.github.io/sunday-table/
 ## What it does
 - **Planner:** fills each lunch and dinner within the budget and gives an edge to sale items, in-season recipes, toddler-friendly meals and food already in the pantry. Pinned meals stay put when you re-plan. Swap shows the best alternatives and what each does to the week's total.
 - **Kitchen and season:** turn off any appliance or cooking style (grill, stir-fry, air fryer and so on). The season setting is changed by hand; winter turns the grill off and summer turns it back on.
-- **Recipes:** 72 original recipes with detailed steps, a cooking mode that keeps the screen on, tappable timers, toddler notes and a per-serving Nutrition Facts label calculated from USDA ingredient data.
+- **Recipes:** 102 original recipes, including a 30-recipe winter set added Dec 2026 (filter "New this winter"). Each has detailed steps, a cooking mode that keeps the screen on, tappable timers, toddler notes and a per-serving Nutrition Facts label calculated from USDA ingredient data.
+- **Ratings:** after a meal, tap Loved it, Fine or Not again on the week screen, then whether the toddler ate it. Loved meals come up more often, "Not again" drops a recipe from the rotation (undo from the recipe page), and meals the toddler passes on get a nudge down.
+- **Sunday prep:** once the week is locked, a prep list collects the chopping that keeps (onions, peppers, carrots, garlic and so on), rice to cook ahead, sauces and other make-ahead steps, and meat to freeze for later in the week. **Add to Calendar** downloads a calendar file with the prep session, night-before thaw reminders and optional start-dinner alerts. Prep day and times are in Settings.
+- **Spending:** log what each shop cost, or scan a receipt (needs the Claude key). Claude reads the lines and matches them to your items; you check the matches, and the prices you keep replace the Big Y and Costco estimates. The week screen shows spent against planned, and History compares past weeks.
 - **Shopping list:** every item has a number (#105 is baby spinach), so `105, 316x2, milk` adds three things. You also get Usuals, per-store tickets, and a **Send to Amazon cart** button that uses Amazon's multi-item cart link with each product's Amazon number (ASIN). Any item can be moved to Big Y or Costco, and you can type in your own prices.
 - **Pantry:** checked-off purchases stock it and cooked meals draw it down. Barcode scanning (Open Food Facts) and manual entry work without AI. Staples such as oil, spices and vinegar are assumed on hand until you switch one off.
-- **Import:** saved recipe web pages import offline from their schema.org data. PDF, Word and text files go through a simple parser you review. With an Anthropic API key, Claude reads whole cookbooks, recognizes pantry photos and writes a new recipe on request.
+- **Import:** saved recipe web pages import offline from their schema.org data. PDF, Word and text files go through a simple parser you review. With an Anthropic API key, Claude reads whole cookbooks and receipts, recognizes pantry photos and writes a new recipe on request.
 - **Themes:** Basil, Saltbox, Market, Blueprint, Night kitchen, or Match phone.
 
 ## Family sharing
@@ -29,7 +32,7 @@ Publishing needs a GitHub fine-grained personal access token. Create it under Gi
 Big Y and Costco prices start as estimates (Costco sizes and prices from typical warehouse prices; Big Y falls back to the Whole Foods price) until you enter real ones on the list.
 
 ## Rebuilding the recipe and ingredient data
-Recipes live in plain text in `tools/recipes/*.txt` and ingredients in `tools/catalog_src.py`. `tools/wfm_harvest.json` holds the Whole Foods product matches and shelf prices from December 2026. To rebuild `data/*.json`, get `usda.sql3` from github.com/alyssaq/usda-sqlite, then:
+Recipes live in plain text in `tools/recipes/*.txt` and ingredients in `tools/catalog_src.py`. A recipe's `ahead: <days> | <step>` lines feed the Sunday prep list (how many days the make-ahead step keeps). `tools/wfm_harvest.json` holds the Whole Foods product matches and shelf prices from December 2026. To rebuild `data/*.json`, get `usda.sql3` from github.com/alyssaq/usda-sqlite, then:
 
 ```
 cd tools

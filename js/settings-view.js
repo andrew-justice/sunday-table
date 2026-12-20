@@ -54,6 +54,7 @@ export function renderSettings() {
 
     <section class="set-group"><h2>Family</h2><div class="panel">
       ${sw('toddler', s.toddler, 'Toddler-friendly nudge', 'Gives a slight edge to mild, easy-to-eat meals and shows toddler notes')}
+      <label class="field" style="margin:10px 0 0"><span>Toddler's name (optional)</span><input type="text" data-change="set-plain" data-path="kidName" value="${esc(s.kidName || '')}" placeholder="Used when you rate meals" autocomplete="off"><div class="hint">Stays on this phone.</div></label>
       <label class="field" style="margin:10px 0 14px"><span>Foods to avoid</span><input type="text" data-change="set-text" data-path="avoid" value="${esc(s.avoid)}" placeholder="e.g. mushrooms, olives"><div class="hint">Comma-separated. Recipes that use these are skipped.</div></label>
     </div></section>
 
@@ -65,6 +66,13 @@ export function renderSettings() {
       ${sw('includeOptional', s.includeOptional, 'Include optional garnishes on the list', 'Cilantro, sesame seeds and the like')}
     </div>${flyerStatus()}</section>`;
   }
+  const P = s.prep;
+  html += `<section class="set-group"><h2>Prep and reminders</h2><p class="hint">Used for the prep list and the calendar alerts it adds.</p><div class="panel">
+      <div class="switch"><span class="lbl">Prep day<small>When you shop and prep for the week</small></span><select data-change="set-prep" data-path="day" data-num="1" style="width:auto">${C.DAYS_LONG.map((d, i) => `<option value="${i}" ${P.day === i ? 'selected' : ''}>${d}</option>`).join('')}</select></div>
+      <label class="switch"><span class="lbl">Prep starts at</span><input type="time" data-change="set-prep" data-path="time" value="${esc(P.time)}" style="width:auto"></label>
+      <label class="switch"><span class="lbl">Night-before reminders at<small>Thawing and anything best done the night before</small></span><input type="time" data-change="set-prep" data-path="remind" value="${esc(P.remind)}" style="width:auto"></label>
+      <label class="switch"><span class="lbl">Dinner is ready at<small>For the optional start-dinner alerts</small></span><input type="time" data-change="set-prep" data-path="dinner" value="${esc(P.dinner)}" style="width:auto"></label>
+    </div></section>`;
   html += `<section class="set-group"><h2>Theme</h2><div class="themes">${THEMES.map(([k, l, c]) => `<button class="theme-sw" data-act="theme" data-v="${k}" aria-pressed="${s.theme === k}"><span class="dots">${c.map((x) => `<i style="background:${x}"></i>`).join('')}</span><b>${l}</b></button>`).join('')}</div></section>`;
   html += `<section class="set-group" id="set-share"><h2>Family sharing</h2><div class="panel" style="padding-bottom:12px">`;
   if (viewer) {
@@ -80,7 +88,7 @@ export function renderSettings() {
   html += `</div></section>`;
   if (!viewer) {
     html += `<section class="set-group" id="set-ai"><h2>Claude (optional)</h2><div class="panel" style="padding-bottom:12px">
-      <p class="small" style="margin-top:12px">Adds pantry photos, reading PDF and Word cookbooks, and fresh swap ideas. Everything else works without it. Usage is billed to your Anthropic account, usually a few cents per photo.</p>
+      <p class="small" style="margin-top:12px">Adds receipt reading, pantry photos, PDF and Word cookbooks, and fresh swap ideas. Everything else works without it. Usage is billed to your Anthropic account, usually a few cents per photo.</p>
       <label class="field"><span>Anthropic API key</span><input type="password" autocomplete="off" data-change="ai-text" data-path="key" value="${esc(st.ai.key)}" placeholder="sk-ant-…"></label>
       <label class="field"><span>Model</span><input type="text" data-change="ai-text" data-path="model" value="${esc(st.ai.model)}"></label>
       <div class="row-actions"><button class="btn" data-act="ai-test" ${st.ai.key ? '' : 'disabled'}>${icon('wand-sparkles')} Test the key</button></div>
@@ -122,6 +130,14 @@ function replanHint() { clearTimeout(hintT); hintT = setTimeout(() => toast('Set
 on('set-bool', (el) => { setPath(S.state.settings, el.dataset.path, el.checked); changed(el.dataset.path === 'prime'); });
 on('set-num', (el) => { setPath(S.state.settings, el.dataset.path, Math.max(0, +el.value || 0)); changed(); });
 on('set-text', (el) => { setPath(S.state.settings, el.dataset.path, el.value); changed(); });
+on('set-plain', (el) => { setPath(S.state.settings, el.dataset.path, el.value.trim()); save(); });
+on('set-prep', (el) => {
+  const v = el.dataset.num ? +el.value : el.value;
+  if (v === '' || v == null) return;
+  S.state.settings.prep[el.dataset.path] = v;
+  save();
+  toast('Saved.');
+});
 on('set-val', (el) => { setPath(S.state.settings, el.dataset.path, el.dataset.num ? +el.dataset.v : el.dataset.v); changed(); });
 on('set-step', (el) => {
   const p = el.dataset.path;

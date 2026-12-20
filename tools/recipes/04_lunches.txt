@@ -208,6 +208,7 @@ steps:
 1. Put the eggs in a pot, cover with cold water by an inch and bring to a boil. Cover, turn off the heat and let stand 11 minutes. Move to ice water for 5 minutes.
 2. Peel and chop the eggs, then mix with the mayo, mustard, dill, salt and pepper.
 3. Make sandwiches with lettuce, or chill the salad to pack separately.
+ahead: 6 | Hard-boil the eggs (step 1) and refrigerate them in the shell
 
 === Grilled Cheese and Tomato Soup
 id: grilled-cheese-tomato-soup
@@ -305,6 +306,7 @@ steps:
 1. Whisk the vinegar, soy sauce, honey, sesame oil, vegetable oil and ginger in a large bowl.
 2. Add the coleslaw mix, chicken, mandarins and green onions and toss well.
 3. Top with almonds just before serving so they stay crunchy.
+ahead: 5 | Whisk the dressing in a jar
 
 === Burrito Bowls
 id: burrito-bowls
@@ -372,6 +374,8 @@ steps:
 1. Cook the pasta in salted boiling water until just tender. Rinse with cold water and drain well.
 2. Whisk the oil, vinegar, Italian seasoning and salt in a large bowl.
 3. Add the pasta, salami, mozzarella, tomatoes, cucumber and olives and toss. It tastes even better after an hour in the fridge.
+ahead: 3 | Cook the rotini, rinse it cool and toss with a spoonful of the oil
+ahead: 5 | Whisk the dressing in a jar
 
 === BLT Sandwiches
 id: blt-sandwiches
@@ -492,6 +496,7 @@ steps:
 1. Cook the spaghetti per the package, adding the edamame for the last 3 minutes. Drain and rinse under cold water.
 2. Whisk the peanut butter, soy sauce, vinegar, honey, sesame oil, garlic and warm water until smooth.
 3. Toss the noodles and edamame with the sauce, cucumber, carrot and green onions.
+ahead: 5 | Whisk the peanut sauce until smooth
 
 === Cobb Salad
 id: cobb-salad
@@ -526,6 +531,9 @@ steps:
 2. Meanwhile, cook the bacon until crisp, then crumble.
 3. Whisk the oil, vinegar, mustard and salt.
 4. Arrange the romaine on plates and top with rows of chicken, bacon, egg, avocado, tomatoes and cheese. Drizzle with the dressing.
+ahead: 6 | Hard-boil the eggs (step 1) and refrigerate them in the shell
+ahead: 4 | Cook and crumble the bacon
+ahead: 5 | Whisk the dressing in a jar
 
 === 20-Minute Black Bean Soup
 id: black-bean-soup

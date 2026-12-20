@@ -72,6 +72,7 @@ steps:
 4. Roast 18–20 minutes, stirring once halfway, until the chicken reaches 165°F and the peppers are soft with some charred edges. For extra char, broil the last 2 minutes.
 5. While it roasts, wrap the tortillas in foil and warm them on the lower rack for the last 5 minutes.
 6. Squeeze a lime wedge over the pan and serve with the tortillas, sour cream, avocado and cilantro.
+ahead: 7 | Mix the fajita spice blend in a small jar
 
 === Honey-Garlic Chicken Stir-Fry with Snap Peas
 id: honey-garlic-chicken-stirfry
@@ -111,6 +112,7 @@ steps:
 4. Add the remaining oil, then the snap peas and pepper. Stir-fry 2–3 minutes until bright green and crisp-tender.
 5. Return the chicken, pour in the sauce and let it bubble 1–2 minutes, stirring, until it turns glossy and coats everything.
 6. Serve over rice topped with green onion and sesame seeds.
+ahead: 3 | Whisk the stir-fry sauce (honey, soy sauce, vinegar, garlic, ginger) in a jar
 
 === Chicken Pesto Pasta with Cherry Tomatoes
 id: chicken-pesto-pasta
@@ -177,6 +179,7 @@ steps:
 2. Lay out 4 tortillas. Sprinkle each with 1/4 cup cheese, then a quarter of the filling, another 1/4 cup cheese, and top with a second tortilla.
 3. Melt a little butter in a large skillet over medium. Cook one quesadilla at a time, 2–3 minutes per side, pressing gently with a spatula, until golden and the cheese melts. Keep finished ones warm on a baking sheet in a 200°F oven.
 4. Rest 1 minute, cut into wedges and serve with salsa and sour cream.
+ahead: 3 | Mix the filling (step 1)
 
 === Greek Chicken Bowls with Tzatziki
 id: greek-chicken-bowls
@@ -216,6 +219,7 @@ steps:
 3. Meanwhile, bring 1 1/4 cups water and a pinch of salt to a boil, stir in the couscous, cover, turn off the heat and let it stand 5 minutes. Fluff with a fork.
 4. For the tzatziki, squeeze the grated cucumber in a towel to remove water, then stir it into the yogurt with the remaining garlic, the dill, the rest of the lemon juice and 1/4 teaspoon salt.
 5. Build bowls: couscous, sliced chicken, diced cucumber, tomatoes, red onion, feta and olives. Spoon tzatziki on top and serve with warm pita.
+ahead: 3 | Make the tzatziki (step 4)
 
 === Creamy Tuscan Chicken
 id: creamy-tuscan-chicken

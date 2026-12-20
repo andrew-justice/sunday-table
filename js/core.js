@@ -36,9 +36,14 @@ export function defaultState() {
       avoid: '',
       stores: { wfm: 'South Windsor', bigy: 'Tolland', costco: 'Costco' },
       theme: 'herb',
+      kidName: '',
+      prep: { day: 0, time: '14:00', remind: '20:00', dinner: '17:30', dinners: false },
     },
     week: null,
     history: [],
+    ratings: {},
+    spend: [],
+    prepDone: {},
     pantry: { items: {}, staples: {} },
     list: { extra: [], checked: {}, purchasedAt: null },
     usuals: [],
@@ -116,9 +121,10 @@ export function singular(name) {
   if (/[^s]s$/i.test(n)) return n.replace(/s$/i, '');
   return n;
 }
+const PROPER = /^(Italian|Greek|Dijon|Parmesan|Swiss|Mexican|Kalamata|English|Brussels|Worcestershire|Hawaiian|Hass)\b/;
 export function baseName(item) {
   let n = (item.name || item.key).split(',')[0].trim();
-  return n.charAt(0).toLowerCase() + n.slice(1);
+  return PROPER.test(n) ? n : n.charAt(0).toLowerCase() + n.slice(1);
 }
 export function ingText(ing, item, factor = 1) {
   const q = ing.q * factor;
@@ -459,6 +465,11 @@ export function recipeAppeal(r, ctx, state, rnd) {
   if (seasons.includes(s.season)) sc += 0.35; else if (seasons.includes('all')) sc += 0.15; else sc -= 0.45;
   if (s.toddler) { sc += ((r.kid ?? 2) - 2) * 0.12; if ((r.spice || 0) >= 2) sc -= 0.15; }
   if (state.favorites?.[r.id]) sc += 0.35;
+  const rs = ratingStats(state, r.id);
+  if (rs) {
+    sc += rs.avg * 0.3;
+    if (s.toddler && rs.kidAvg != null) sc += rs.kidAvg > 0 ? 0.1 * rs.kidAvg : 0.3 * rs.kidAvg;
+  }
   const recent = (state.history || []).slice(-2).some((h) => (h.rids || []).includes(r.id));
   if (recent) sc -= 0.55;
   // sale bonus
@@ -717,4 +728,226 @@ export function wfmSearchUrl(q) { return `https://www.wholefoodsmarket.com/groce
 export function asinFromText(t) {
   const m = String(t).match(/(?:\/dp\/|\/product\/(?:[^/?#]*-)?|asin=)?\b(B0[0-9A-Z]{8})\b/i) || String(t).match(/-(b0[0-9a-z]{8})(?:[?#/]|$)/i);
   return m ? m[1].toUpperCase() : null;
+}
+
+// ---------------- ratings ----------------
+// s: 2 loved it, 1 fine, -1 not again; k: true/false whether the toddler ate it (null = not asked)
+export function ratingStats(state, rid) {
+  const hist = state.ratings?.[rid];
+  if (!hist || !hist.length) return null;
+  const recent = hist.slice(-3);
+  const avg = recent.reduce((a, h) => a + (h.s === 2 ? 1 : h.s === -1 ? -1 : 0), 0) / recent.length;
+  const kids = hist.filter((h) => h.k === true || h.k === false).slice(-3);
+  const kidAvg = kids.length ? kids.reduce((a, h) => a + (h.k ? 1 : -1), 0) / kids.length : null;
+  return { n: hist.length, last: hist[hist.length - 1], avg, kidAvg, loved: hist.some((h) => h.s === 2) };
+}
+export function rateMeal(state, rid, entry) {
+  state.ratings ||= {};
+  const list = (state.ratings[rid] ||= []);
+  const i = list.findIndex((h) => h.w === entry.w && h.slot === entry.slot);
+  if (i >= 0) list[i] = { ...list[i], ...entry }; else list.push(entry);
+  if (list.length > 12) list.splice(0, list.length - 12);
+}
+export function unrateMeal(state, rid, w, slot) {
+  const list = state.ratings?.[rid];
+  if (!list) return;
+  const i = list.findIndex((h) => h.w === w && h.slot === slot);
+  if (i >= 0) list.splice(i, 1);
+  if (!list.length) delete state.ratings[rid];
+}
+export const RATING_LABEL = { 2: 'Loved it', 1: 'Fine', '-1': 'Not again' };
+
+// ---------------- Sunday prep ----------------
+// Days cut produce (and grated cheese) keeps in the fridge, and rough minutes of knife work per piece.
+const CUT_KEEP = { yellow_onion: 4, red_onion: 4, shallot: 3, bell_pepper: 4, carrot: 5, celery: 5, broccoli: 4, green_beans: 4, kale: 4, garlic: 3, ginger: 5, green_onion: 3, jalapeno: 4, mushroom: 2, zucchini: 2, cucumber: 2, snap_peas: 3, asparagus: 2, brussels_sprouts: 3, cheddar: 7 };
+const CUT_MIN = { yellow_onion: 2, red_onion: 2, shallot: 1.5, bell_pepper: 2, carrot: 1, celery: 0.7, broccoli: 3, green_beans: 3, kale: 3, garlic: 0.4, ginger: 1, green_onion: 1, jalapeno: 1, mushroom: 3, zucchini: 2, cucumber: 2, snap_peas: 2, asparagus: 2, brussels_sprouts: 3, cheddar: 2 };
+const CUT_RE = /(dic|chop|minc|slic|grat|shred|julienn|matchstick|floret|trim|cube|cubed|halv|quarter|wedge|strip|sliver|ribbon|\bcut\b)/i;
+const NO_FREEZE = new Set(['chicken_rotisserie', 'bacon', 'pepperoni', 'salami', 'deli_ham', 'deli_turkey', 'smoked_salmon', 'kielbasa']);
+const COUNT_UNITS = new Set(['each', 'clove', 'head', 'bunch', 'stalk', 'ear', 'heart', 'piece']);
+
+// Normalized week for prep: [{id, day, meal, rid, n, leftover}]
+export function prepSlotsFor(week, ctx, state) {
+  applyLeftovers(week.slots, ctx, state);
+  return week.slots.map((sl) => ({ id: sl.id, day: sl.day, meal: sl.meal, rid: effRid(sl, week.slots), n: sl.leftoverOf ? sl.servings : sl.servings + (sl.extra || 0), leftover: !!sl.leftoverOf }));
+}
+
+// The date to prep: the latest date on or before the week's first day that falls on the chosen weekday.
+export function prepDateFor(startISO, dow) {
+  const s = parseISO(startISO);
+  return addDays(s, -((s.getDay() - dow + 7) % 7));
+}
+
+export function buildPrep(wk, look, prefs, todayISO) {
+  let prepDate = prepDateFor(wk.start, prefs?.day ?? 0);
+  if (todayISO && isoDate(prepDate) < todayISO) prepDate = parseISO(todayISO); // prep day already passed: plan from today
+  const start = parseISO(wk.start);
+  const shift = Math.round((start - prepDate) / 864e5);
+  const dayName = (i) => DAYS[addDays(start, i).getDay()];
+  const tasks = [], chop = new Map(), reminders = new Map();
+  let rice = null, quinoa = null, shred = null;
+  const remind = (off, text, detail) => {
+    const d = addDays(prepDate, off - 1);
+    const k = isoDate(d);
+    if (!reminders.has(k)) reminders.set(k, { date: k, items: [] });
+    reminders.get(k).items.push({ text, detail });
+  };
+  const slots = wk.slots.filter((s) => s.rid && !s.leftover).sort((a, b) => a.day - b.day || (a.meal === 'lunch' ? -1 : 1));
+  for (const sl of slots) {
+    const r = look.recipe(sl.rid);
+    if (!r) continue;
+    const off = sl.day + shift; // days after prep day
+    if (off < 0 || (off === 0 && sl.meal === 'lunch')) continue; // past meals, and lunch is usually before the prep session
+    const f = (sl.n || r.serves) / (r.serves || 4);
+    const when = `${dayName(sl.day)} ${sl.meal}`;
+    const use = { day: sl.day, when, recipe: r.name, rid: r.id };
+    for (const ing of r.ing) {
+      if (ing.opt) continue;
+      const it = look.item(ing.k);
+      if (!it) continue;
+      const note = ing.note || '';
+      if (CUT_KEEP[ing.k] && CUT_RE.test(note)) {
+        if (off <= CUT_KEEP[ing.k]) {
+          const g = chop.get(ing.k) || { key: ing.k, name: it.name, parts: [], minutes: 0, keep: CUT_KEEP[ing.k] };
+          const count = COUNT_UNITS.has(ing.u) ? ing.q * f : Math.max(1, (ing.g ?? 0) * f / (it.units?.each || 150));
+          g.minutes += Math.max(0.5, (CUT_MIN[ing.k] || 2) * count);
+          g.parts.push({ ...use, text: `${ingText(ing, it, f)}, ${note.split(/[;(]/)[0].trim()}` });
+          chop.set(ing.k, g);
+        }
+        continue;
+      }
+      if ((ing.k === 'rice_white' || ing.k === 'quinoa') && !/uncooked|in the pan|in the pot/i.test(note)) {
+        const keep = ing.k === 'rice_white' ? 4 : 5;
+        if (off <= keep) {
+          const cell = ing.k === 'rice_white' ? (rice ||= { cups: 0, uses: [] }) : (quinoa ||= { cups: 0, uses: [] });
+          cell.cups += (ing.u === 'cup' ? ing.q : (ing.g ?? 0) / 185) * f;
+          cell.uses.push(use);
+        }
+        continue;
+      }
+      if (ing.k === 'chicken_rotisserie' && off <= 3 && /shred|chop|dic|slic|pull/i.test(note)) {
+        shred ||= { cups: 0, uses: [] };
+        shred.cups += (ing.u === 'cup' ? ing.q : (ing.g ?? 0) / 140) * f;
+        shred.uses.push(use);
+        continue;
+      }
+      if (it.cat === 'meat' && !NO_FREEZE.has(ing.k)) {
+        const nm = baseName(it);
+        if (ing.k === 'shrimp') {
+          if (off >= 1) remind(off, `Move the shrimp to the fridge to thaw`, `For ${when}: ${r.name}. In a rush, thaw it in cold water for 10 minutes.`);
+        } else if (off > (it.shelf ?? 2)) {
+          tasks.push({ id: `freeze:${sl.id}:${ing.k}`, kind: 'freeze', title: `Freeze the ${nm} for ${when}`, detail: `${r.name}. Freeze it flat in a zip-top bag so it thaws overnight.`, minutes: 1, day: sl.day });
+          remind(off, `Move the ${nm} to the fridge to thaw`, `For ${when}: ${r.name}`);
+        }
+      }
+    }
+    for (const a of r.ahead || []) {
+      if (off <= (a.d ?? 3)) tasks.push({ id: `ahead:${sl.id}:${a.t.slice(0, 24)}`, kind: 'ahead', title: a.t, detail: `For ${when}: ${r.name}. Keeps ${a.d} ${a.d === 1 ? 'day' : 'days'}.`, minutes: 4, day: sl.day });
+      else if (off >= 1) remind(off, a.t, `For ${when}: ${r.name}`);
+    }
+  }
+  const usesText = (uses) => [...new Set(uses.map((u) => u.when))].join(', ');
+  if (rice) tasks.unshift({ id: 'cook:rice', kind: 'cook', title: `Cook ${fmtQty(Math.round(rice.cups * 4) / 4)} ${unitLabel('cup', rice.cups)} rice`, detail: `Dry measure, for ${usesText(rice.uses)}. Spread it out to cool, then refrigerate; it keeps 4 days. Reheat with a splash of water.`, minutes: 5, day: rice.uses[0].day });
+  if (quinoa) tasks.unshift({ id: 'cook:quinoa', kind: 'cook', title: `Cook ${fmtQty(Math.round(quinoa.cups * 4) / 4)} ${unitLabel('cup', quinoa.cups)} quinoa`, detail: `Dry measure, for ${usesText(quinoa.uses)}. Rinse first. Keeps 5 days in the fridge.`, minutes: 5, day: quinoa.uses[0].day });
+  if (shred) tasks.push({ id: 'shred:chicken', kind: 'shred', title: `Pull and shred ${fmtQty(Math.round(shred.cups * 2) / 2)} cups rotisserie chicken`, detail: `For ${usesText(shred.uses)}. One chicken gives about 3 cups. Keeps 3 days.`, minutes: Math.ceil(shred.cups / 3) * 8, day: shred.uses[0].day });
+  for (const g of [...chop.values()].sort((a, b) => a.parts[0].day - b.parts[0].day)) {
+    tasks.push({ id: `chop:${g.key}`, kind: 'chop', title: g.name, parts: g.parts, detail: `Keeps ${g.keep} days in a covered container.`, minutes: Math.round(g.minutes), day: g.parts[0].day });
+  }
+  const order = { cook: 0, ahead: 1, shred: 2, chop: 3, freeze: 4 };
+  tasks.sort((a, b) => order[a.kind] - order[b.kind] || a.day - b.day);
+  const raw = tasks.reduce((a, t) => a + t.minutes, 0);
+  const minutes = tasks.length ? Math.max(10, Math.round(raw / 5) * 5) : 0;
+  const rem = [...reminders.values()].sort((a, b) => a.date.localeCompare(b.date)).map((r) => {
+    const short = r.items.map((x) => x.text.replace(/^Move the (.+) to the fridge to thaw$/, 'thaw the $1').replace(/^./, (c) => c.toLowerCase()));
+    const title = r.items.length === 1 ? r.items[0].text : `For tomorrow: ${short.join('; ')}`;
+    return { ...r, title: title.length > 90 ? title.slice(0, 87) + '…' : title };
+  });
+  return { prepDate: isoDate(prepDate), prepDow: prepDate.getDay(), tasks, reminders: rem, minutes };
+}
+
+// ---------------- calendar file (.ics) ----------------
+const pad2 = (n) => String(n).padStart(2, '0');
+function icsEsc(s) { return String(s ?? '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n'); }
+function icsFold(line) {
+  const te = new TextEncoder();
+  const out = []; let cur = '', bytes = 0;
+  for (const ch of line) {
+    const b = te.encode(ch).length;
+    if (bytes + b > 74) { out.push(cur); cur = ' '; bytes = 1; }
+    cur += ch; bytes += b;
+  }
+  out.push(cur);
+  return out.join('\r\n');
+}
+function icsLocal(d, hhmm) {
+  const [h, m] = String(hhmm || '00:00').split(':').map(Number);
+  const x = new Date(d.getFullYear(), d.getMonth(), d.getDate(), h || 0, m || 0);
+  return `${x.getFullYear()}${pad2(x.getMonth() + 1)}${pad2(x.getDate())}T${pad2(x.getHours())}${pad2(x.getMinutes())}00`;
+}
+function icsUTC(d) { return `${d.getUTCFullYear()}${pad2(d.getUTCMonth() + 1)}${pad2(d.getUTCDate())}T${pad2(d.getUTCHours())}${pad2(d.getUTCMinutes())}${pad2(d.getUTCSeconds())}Z`; }
+function minusMinutes(hhmm, mins) {
+  const [h, m] = hhmm.split(':').map(Number);
+  let t = h * 60 + m - mins;
+  return { dayShift: t < 0 ? -1 : 0, hhmm: `${pad2(Math.floor(((t % 1440) + 1440) % 1440 / 60))}:${pad2(((t % 60) + 60) % 60)}` };
+}
+
+// events: [{uid, date (Date), time 'HH:MM', minutes, title, desc, url, alarm (minutes before)}]
+export function buildICS(events) {
+  const now = icsUTC(new Date());
+  const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Sunday Table//Meal Planner//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH'];
+  for (const e of events) {
+    L.push('BEGIN:VEVENT', `UID:${e.uid}`, `DTSTAMP:${now}`, `DTSTART:${icsLocal(e.date, e.time)}`, `DURATION:PT${Math.max(5, Math.round(e.minutes || 15))}M`, `SUMMARY:${icsEsc(e.title)}`);
+    if (e.desc) L.push(`DESCRIPTION:${icsEsc(e.desc)}`);
+    if (e.url) L.push(`URL:${e.url}`);
+    L.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsEsc(e.title)}`, `TRIGGER:${e.alarm ? `-PT${e.alarm}M` : 'PT0M'}`, 'END:VALARM', 'END:VEVENT');
+  }
+  L.push('END:VCALENDAR');
+  return L.map(icsFold).join('\r\n') + '\r\n';
+}
+
+// Calendar events for a week: the prep session, night-before reminders, and (optionally) when to start dinner.
+export function weekEvents(wk, prep, look, prefs, opts) {
+  const events = [];
+  const start = parseISO(wk.start);
+  if (opts.prep && prep.tasks.length) {
+    const lines = prep.tasks.map((t) => t.kind === 'chop' ? `- ${t.title}: ${t.parts.map((p) => `${p.text} (${p.when})`).join('; ')}` : `- ${t.title}`);
+    events.push({ uid: `${wk.start}-prep@sunday-table`, date: parseISO(prep.prepDate), time: prefs.time || '14:00', minutes: Math.max(15, Math.ceil(prep.minutes / 15) * 15), title: `Meal prep for the week (about ${prep.minutes} min)`, desc: lines.join('\n'), url: opts.appUrl ? `${opts.appUrl}#/prep` : '', alarm: 10 });
+  }
+  if (opts.remind) {
+    for (const r of prep.reminders) {
+      events.push({ uid: `${wk.start}-remind-${r.date}@sunday-table`, date: parseISO(r.date), time: prefs.remind || '20:00', minutes: 10, title: r.title, desc: r.items.map((x) => `- ${x.text}. ${x.detail}`).join('\n'), alarm: 0 });
+    }
+  }
+  if (opts.dinners) {
+    for (const sl of wk.slots) {
+      if (sl.meal !== 'dinner' || !sl.rid || sl.leftover) continue;
+      const r = look.recipe(sl.rid);
+      if (!r) continue;
+      const t = minusMinutes(prefs.dinner || '17:30', r.time || 30);
+      events.push({ uid: `${wk.start}-dinner-${sl.day}@sunday-table`, date: addDays(start, sl.day + t.dayShift), time: t.hhmm, minutes: r.time || 30, title: `Start dinner: ${r.name}`, desc: `${r.time} minutes, ${sl.n} servings.${opts.appUrl ? `\nRecipe: ${opts.appUrl}#/recipe/${encodeURIComponent(r.id)}?n=${sl.n}` : ''}`, url: opts.appUrl ? `${opts.appUrl}#/recipe/${encodeURIComponent(r.id)}?n=${sl.n}` : '', alarm: 0 });
+    }
+  }
+  return events;
+}
+
+// ---------------- receipts & spending ----------------
+// Price per catalog unit from a receipt line: per lb for weighed items, else per pack (Costco: per Costco pack).
+export function receiptPrice(line, item, store) {
+  const qty = +line.qty > 0 ? +line.qty : 1;
+  const total = +line.line_total || null, unit = +line.unit_price || null, lb = +line.weight_lb || null;
+  if (item.sold === 'lb' && store !== 'costco') {
+    if (unit && lb) return round2(unit);
+    if (lb && total) return round2(total / lb);
+    return unit ? round2(unit) : null;
+  }
+  if (total) return round2(total / qty);
+  return unit ? round2(unit) : null;
+}
+export function currentStorePrice(item, store, ctx, state) {
+  const p = state.prices?.[item.key] || {};
+  if (store === 'costco') return p.costco ?? item.costco?.price ?? null;
+  if (store === 'bigy') return p.bigy ?? null;
+  return wfmBase(item, ctx, state).regular;
+}
+export function spentFor(state, weekStart) {
+  return round2((state.spend || []).filter((e) => e.week === weekStart).reduce((a, e) => a + (+e.total || 0), 0));
 }

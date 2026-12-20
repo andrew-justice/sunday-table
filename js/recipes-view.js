@@ -29,7 +29,7 @@ function findRecipe(id) {
 function itemFor(key) { return S.ctx.items.get(key) || S.family?.items?.[key] || null; }
 
 // ---------------- library ----------------
-const FILTERS = [['dinner', 'Dinner'], ['lunch', 'Lunch'], ['fast', '20 min or less'], ['veg', 'Vegetarian'], ['toddler', 'Toddler favorites'], ['sale', 'On sale'], ['fav', 'Favorites'], ['imported', 'Imported']];
+const FILTERS = [['dinner', 'Dinner'], ['lunch', 'Lunch'], ['fast', '20 min or less'], ['veg', 'Vegetarian'], ['toddler', 'Toddler favorites'], ['sale', 'On sale'], ['loved', 'Loved'], ['fav', 'Favorites'], ['new', 'New this winter'], ['imported', 'Imported']];
 export function renderRecipes() {
   const st = S.state;
   let rs = [...S.ctx.recipes.values()];
@@ -41,6 +41,8 @@ export function renderRecipes() {
   if (f.has('toddler')) rs = rs.filter((r) => (r.kid ?? 2) >= 3);
   if (f.has('sale')) rs = rs.filter((r) => recipeHasDeal(r));
   if (f.has('fav')) rs = rs.filter((r) => st.favorites?.[r.id]);
+  if (f.has('loved')) rs = rs.filter((r) => C.ratingStats(st, r.id)?.loved);
+  if (f.has('new')) rs = rs.filter((r) => r.set === 'winter-2026');
   if (f.has('imported')) rs = rs.filter((r) => r.src === 'import');
   rs.sort((a, b) => a.name.localeCompare(b.name));
   const allowed = (r) => C.allowedRecipe(r, null, st.settings);
@@ -54,7 +56,7 @@ export function renderRecipes() {
     const text = (r.name + ' ' + r.cuisine + ' ' + r.ing.map((i) => S.ctx.items.get(i.k)?.name || i.k).join(' ')).toLowerCase();
     html += `<li data-text="${esc(text)}" ${lib.q && !text.includes(lib.q.toLowerCase()) ? 'hidden' : ''}><button data-act="open-recipe" data-id="${esc(r.id)}">
       <div class="meal-name">${esc(r.name)}</div>
-      <div class="meta"><span>${icon('clock')} ${r.time} min</span><span>${esc(r.meal === 'both' ? 'Lunch or dinner' : r.meal === 'lunch' ? 'Lunch' : 'Dinner')}</span>${per != null ? `<span>${C.money(per)}/serving</span>` : ''}${recipeHasDeal(r) ? `<span class="tag deal">${icon('tag')} Sale</span>` : ''}${st.favorites?.[r.id] ? `<span>${icon('heart')}</span>` : ''}${!allowed(r) ? `<span class="tag">Off in your kitchen settings</span>` : ''}${r.src === 'import' ? `<span class="tag">Imported</span>` : ''}</div>
+      <div class="meta"><span>${icon('clock')} ${r.time} min</span><span>${esc(r.meal === 'both' ? 'Lunch or dinner' : r.meal === 'lunch' ? 'Lunch' : 'Dinner')}</span>${per != null ? `<span>${C.money(per)}/serving</span>` : ''}${recipeHasDeal(r) ? `<span class="tag deal">${icon('tag')} Sale</span>` : ''}${st.favorites?.[r.id] ? `<span>${icon('star')}</span>` : ''}${C.ratingStats(st, r.id)?.loved ? `<span class="tag ok">${icon('heart')} Loved</span>` : ''}${r.set === 'winter-2026' ? `<span class="tag">New</span>` : ''}${!allowed(r) ? `<span class="tag">Off in your kitchen settings</span>` : ''}${r.src === 'import' ? `<span class="tag">Imported</span>` : ''}</div>
     </button></li>`;
   }
   html += `</ul>`;
@@ -91,6 +93,14 @@ export function renderRecipe(id, params) {
       <span class="stepper" aria-label="Servings"><button data-act="serv" data-id="${esc(id)}" data-n="${Math.max(1, n - 1)}" aria-label="Fewer servings">−</button><span>${n}</span><button data-act="serv" data-id="${esc(id)}" data-n="${n + 1}" aria-label="More servings">+</button></span>
       <button class="btn primary" data-act="cook" data-id="${esc(id)}" data-n="${n}">${icon('chef-hat')} Start cooking</button>
     </div>`;
+  if (st.role === 'planner') {
+    const hist = st.ratings?.[r.id] || [];
+    if (hist.length) {
+      const kid = st.settings.kidName?.trim() || 'the toddler';
+      const last = hist.slice(-3).reverse().map((h) => `${C.RATING_LABEL[h.s] || 'Rated'}${h.k === true ? `, ${kid} ate it` : h.k === false ? `, ${kid} passed` : ''} (${C.fmtDay(C.parseISO(h.d || h.w))})`);
+      html += `<p class="rated">${icon(hist.at(-1).s === 2 ? 'heart' : hist.at(-1).s === -1 ? 'thumbs-down' : 'check')}<span><b>Your ratings:</b> ${esc(last.join('; '))}</span></p>`;
+    }
+  }
   if (r.toddler) html += `<div class="toddler">${icon('baby')}<div><b>For the toddler:</b> ${esc(r.toddler)}</div></div>`;
   html += `<section class="section"><h2>Ingredients <span class="muted small">for ${n}</span></h2><ul class="ing-list">`;
   for (const ing of r.ing) {
@@ -105,7 +115,7 @@ export function renderRecipe(id, params) {
   html += `<section class="section"><h2>Nutrition</h2>${nutritionLabel(nut)}</section>`;
   if (st.role === 'planner') {
     html += `<div class="row-actions">
-      <button class="btn" data-act="fav" data-id="${esc(id)}">${icon('heart')} ${st.favorites?.[id] ? 'Favorited' : 'Favorite'}</button>
+      <button class="btn" data-act="fav" data-id="${esc(id)}">${icon('star')} ${st.favorites?.[id] ? 'Favorited' : 'Favorite'}</button>
       <button class="btn" data-act="never" data-id="${esc(id)}">${icon('thumbs-down')} ${st.never?.[id] ? 'Suggest again' : "Don't suggest"}</button>
       ${st.week && st.week.status !== 'locked' ? `<button class="btn" data-act="add-to-week" data-id="${esc(id)}">${icon('calendar-days')} Put in this week</button>` : ''}
       ${r.src === 'import' ? `<button class="btn danger" data-act="del-import" data-id="${esc(id)}">${icon('trash-2')} Delete</button>` : ''}

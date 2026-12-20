@@ -1,1033 +1,1058 @@
 {
-"_meta": {
-"store": "Whole Foods Market South Windsor (10794)",
-"captured": "2026-12-20",
-"note": "Regular (non-sale) shelf prices from wholefoodsmarket.com product data; per-lb items priced per lb."
-},
-"apple": {
-"asin": "B001GIP5CI",
-"title": "Organic Gala Apple",
-"price": 1.2
-},
-"asparagus": {
-"asin": "B00E3J9QSG",
-"title": "Asparagus, 1 Bunch",
-"price": 5.99
-},
-"avocado": {
-"asin": "B0014GLSE6",
-"title": "Large Organic Hass Avocado",
-"price": 2.99
-},
-"baby_potato": {
-"asin": "B07FYTZQ2X",
-"title": "Organic Red Creamer Potato Bag, 24 oz",
-"price": 5.99
-},
-"baby_spinach": {
-"asin": "B074H4WRNG",
-"title": "Organic Baby Spinach, 5 oz",
-"price": 3.19
-},
-"basil": {
-"asin": "B01M4JD5JH",
-"title": "Gotham Greens Basil, 1.25 oz",
-"price": 3.99,
-"pack": [
-1.25,
-"oz",
-"1.25 oz pack"
-]
-},
-"bell_pepper": {
-"asin": "B07FW8KS3C",
-"title": "365 Red Bell Peppers, 3 Count",
-"price": 5.49,
-"pack": [
-3,
-"each",
-"3-pack"
-]
-},
-"broccoli": {
-"asin": "B000P6L3K0",
-"title": "Organic Broccoli, 1 Each",
-"price": 4.87,
-"units": {
-"head": 500
-}
-},
-"carrot": {
-"asin": "B00E3JELZ4",
-"title": "Organic Carrot Bag, 16 oz",
-"price": 1.79
-},
-"celery": {
-"asin": "B00E3J92PS",
-"title": "Organic Celery Hearts, 16 oz",
-"price": 3.49,
-"pack": [
-16,
-"oz",
-"16 oz hearts"
-]
-},
-"cherry_tomato": {
-"asin": "B000NOCRO0",
-"title": "Organic Grape Tomatoes, 12 oz",
-"price": 4.49,
-"pack": [
-12,
-"oz",
-"12 oz clamshell"
-]
-},
-"cilantro": {
-"asin": "B000P6G0IK",
-"title": "Organic Cilantro, 1 Bunch",
-"price": 2.19
-},
-"coleslaw_mix": {
-"asin": "B0BJ78WHYR",
-"title": "Classic Coleslaw Fresh Pack",
-"price": 5.99,
-"sold": "lb",
-"pack": [
-1,
-"lb",
-"by the lb"
-]
-},
-"corn_ear": {
-"asin": null,
-"title": "Fresh sweet corn (seasonal)",
-"price": 0.89
-},
-"cucumber": {
-"asin": "B001W3T2E4",
-"title": "Fresh Cucumber",
-"price": 1.29
-},
-"garlic": {
-"asin": "B07NR3LF35",
-"title": "Organic Garlic, 3 ct",
-"price": 2.69,
-"pack": [
-3,
-"head",
-"3 heads"
-]
-},
-"ginger": {
-"asin": "B0C6V3416T",
-"title": "Organic Ginger Root (1/4 lb)",
-"price": 1.75,
-"pack": [
-4,
-"oz",
-"1/4 lb piece"
-]
-},
-"grapes": {
-"asin": "B000P6H2JG",
-"title": "Red Seedless Grapes (bag)",
-"price": 6.82,
-"pack": [
-1.8,
-"lb",
-"bag (~1.8 lb)"
-]
-},
-"green_beans": {
-"asin": "B07KG9MY3B",
-"title": "Organic Trimmed Green Beans, 12 oz",
-"price": 3.99
-},
-"green_onion": {
-"asin": "B07883LXVL",
-"title": "Organic Green Onions, 1 Bunch",
-"price": 1.99
-},
-"jalapeno": {
-"asin": "B07FZHQ5L8",
-"title": "Organic Green Jalapeno Pepper",
-"price": 0.25
-},
-"kale": {
-"asin": "B002GWNLA6",
-"title": "Organic Dino Kale",
-"price": 2.99
-},
-"lemon": {
-"asin": "B079DSY3ZL",
-"title": "Organic Lemon, 1 Each",
-"price": 1.49
-},
-"lettuce_butter": {
-"asin": "B0793HQ4QV",
-"title": "Gotham Greens Baby Butterhead",
-"price": 3.99
-},
-"lime": {
-"asin": "B07811WM8Z",
-"title": "Lime, 1 Each",
-"price": 0.79
-},
-"mandarin": {
-"asin": "B07PNCQ2RR",
-"title": "Organic Mandarins, 2 lb Bag",
-"price": 6.99
-},
-"mixed_greens": {
-"asin": "B074H5HFMS",
-"title": "Organic Spring Mix, 5 oz",
-"price": 3.99
-},
-"mushroom": {
-"asin": "B07FZG3RDY",
-"title": "Organic Sliced White Mushrooms, 8 oz",
-"price": 3.69
-},
-"parsley": {
-"asin": "B0781B3YD8",
-"title": "Organic Italian Parsley, 1 Bunch",
-"price": 1.79
-},
-"red_onion": {
-"asin": "B0787Y45SB",
-"title": "Organic Red Onion",
-"price": 1.28
-},
-"romaine": {
-"asin": "B0861D4CW9",
-"title": "Romaine Hearts, 3 Count",
-"price": 4.69
-},
-"shallot": {
-"asin": "B07Q5BN5M9",
-"title": "Shallot, 1 Each",
-"price": 0.63
-},
-"snap_peas": {
-"asin": "B07D6TRRJQ",
-"title": "Sugar Snap Peas, 8 oz",
-"price": 3.59
-},
-"sweet_potato": {
-"asin": "B0787TK7XY",
-"title": "Organic Sweet Potato (per lb)",
-"price": 2.54
-},
-"tomato": {
-"asin": "B078W9PF61",
-"title": "Roma Tomato",
-"price": 0.84,
-"units": {
-"each": 110
-}
-},
-"yellow_onion": {
-"asin": "B07QV6B5WV",
-"title": "Organic Yellow Onion",
-"price": 1.74
-},
-"zucchini": {
-"asin": "B000P6J1P4",
-"title": "Organic Zucchini",
-"price": 1.5
-},
-"bacon": {
-"asin": "B0D4WG3LJ4",
-"title": "365 Uncured Applewood Smoked Bacon, 12 oz",
-"price": 6.99
-},
-"chicken_breast": {
-"asin": "B0787TJRC2",
-"title": "365 Boneless Skinless Chicken Breast (per lb)",
-"price": 5.99
-},
-"chicken_rotisserie": {
-"asin": "B07HKLNBYY",
-"title": "Classic Rotisserie Chicken",
-"price": 7.99
-},
-"chicken_sausage": {
-"asin": "B0B9TRJ2H8",
-"title": "Amylu Chicken Sausage, 12 oz",
-"price": 6.99
-},
-"chicken_tender": {
-"asin": "B0787TXCP5",
-"title": "365 Chicken Breast Tenderloins (per lb)",
-"price": 6.99
-},
-"chicken_thigh": {
-"asin": "B0787WHRNP",
-"title": "365 Boneless Skinless Chicken Thighs (per lb)",
-"price": 5.99
-},
-"cod_fillet": {
-"asin": "B07R2KPSKD",
-"title": "Atlantic Cod Fillet (per lb)",
-"price": 18.99
-},
-"deli_ham": {
-"asin": "B07NRHVZ5S",
-"title": "Black Forest Uncured Ham Slices, 14 oz",
-"price": 9.49,
-"pack": [
-14,
-"oz",
-"14 oz pack"
-]
-},
-"deli_turkey": {
-"asin": "B07NRYW3XM",
-"title": "Oven-Roasted Turkey Breast Slices, 6 oz",
-"price": 4.99,
-"pack": [
-6,
-"oz",
-"6 oz pack"
-]
-},
-"flank_steak": {
-"asin": "B0FK5H2Y66",
-"title": "Beef Flank Steak (per lb)",
-"price": 21.99
-},
-"ground_beef": {
-"asin": "B0HJ6VBLZF",
-"title": "Ground Beef 85/15, 16 oz",
-"price": 7.99
-},
-"ground_pork": {
-"asin": "B0DPLGMVK3",
-"title": "365 Ground Pork, 16 oz",
-"price": 5.99
-},
-"ground_turkey": {
-"asin": "B0CWPN24X7",
-"title": "365 Ground Turkey, 16 oz",
-"price": 6.99
-},
-"italian_sausage": {
-"asin": "B0914SP14R",
-"title": "365 Mild Italian Pork Sausage, 16 oz",
-"price": 5.99,
-"sold": "pack",
-"pack": [
-16,
-"oz",
-"16 oz pack"
-]
-},
-"meatballs_frozen": {
-"asin": "B0DPBFZGW4",
-"title": "365 Frozen Angus Beef Meatballs, 16 oz",
-"price": 5.99
-},
-"pepperoni": {
-"asin": "B07NRSNHQM",
-"title": "Uncured Pork Pepperoni, 5 oz",
-"price": 4.49,
-"pack": [
-5,
-"oz",
-"5 oz pack"
-]
-},
-"pork_chop": {
-"asin": "B07G592VN5",
-"title": "Boneless Pork Loin Chop (per lb)",
-"price": 7.49
-},
-"pork_tenderloin": {
-"asin": "B0GH1LNVWW",
-"title": "Pork Loin Tenderloin (per lb)",
-"price": 13.99
-},
-"salami": {
-"asin": "B09PP977R2",
-"title": "Organic Sliced Genoa Salami, 3 oz",
-"price": 5.99,
-"pack": [
-3,
-"oz",
-"3 oz pack"
-]
-},
-"salmon_canned": {
-"asin": "B0D4ZMB3DB",
-"title": "365 Wild Alaskan Pink Salmon, 14.75 oz",
-"price": 5.29
-},
-"salmon_fillet": {
-"asin": "B079W28NJW",
-"title": "Atlantic Salmon Fillet (per lb)",
-"price": 14.99
-},
-"shrimp": {
-"asin": "B07FZFB494",
-"title": "Extra Large Peeled & Deveined Shrimp 26/30 (per lb)",
-"price": 12.99,
-"sold": "lb",
-"pack": [
-1,
-"lb",
-"by the lb"
-]
-},
-"sirloin_steak": {
-"asin": "B0FK5FPCJN",
-"title": "Beef Top Sirloin Steak (per lb)",
-"price": 15.99
-},
-"smoked_salmon": {
-"asin": "B08FSBJQ5H",
-"title": "365 Cold Smoked Atlantic Salmon, 4 oz",
-"price": 8.99
-},
-"tofu_firm": {
-"asin": "B09QPK3YJC",
-"title": "365 Organic Firm Tofu, 14 oz",
-"price": 2.49
-},
-"tuna_can": {
-"asin": "B07DF3XKFK",
-"title": "Skipjack Tuna, 5 oz",
-"price": 2.49
-},
-"butter": {
-"asin": "B08BQS7BRR",
-"title": "365 Salted Butter, 16 oz",
-"price": 3.99
-},
-"caesar_dressing": {
-"asin": "B07YNJGFTL",
-"title": "Organic Caesar Dressing, 12 fl oz",
-"price": 4.99
-},
-"cheddar": {
-"asin": "B074H6G7C3",
-"title": "365 Sharp Cheddar Cheese, 8 oz",
-"price": 2.79
-},
-"cheese_mexican": {
-"asin": "B0CWLQJ11G",
-"title": "365 Mexican Style Blend Shredded Cheese, 16 oz",
-"price": 4.79,
-"pack": [
-16,
-"oz",
-"16 oz bag"
-]
-},
-"cheese_swiss": {
-"asin": "B07NRCGWYS",
-"title": "Swiss Cheese Slices, 8 oz",
-"price": 5.99,
-"pack": [
-8,
-"oz",
-"8 oz pack"
-]
-},
-"cream_cheese": {
-"asin": "B074VGH1KZ",
-"title": "Cream Cheese, 8 oz",
-"price": 2.59
-},
-"egg": {
-"asin": "B07PDH5138",
-"title": "Organic Large Brown Eggs, 12 ct",
-"price": 5.49
-},
-"feta": {
-"asin": "B074JD6HH5",
-"title": "Feta Crumbles, 6 oz",
-"price": 4.29
-},
-"fresh_mozzarella": {
-"asin": "B074H5ZH4T",
-"title": "Fresh Mozzarella Balls, 8 oz",
-"price": 4.49
-},
-"greek_yogurt": {
-"asin": "B07MYG86VS",
-"title": "Organic Greek Whole Milk Yogurt, Plain, 32 oz",
-"price": 6.99
-},
-"heavy_cream": {
-"asin": "B000O6EG5K",
-"title": "Organic Valley Heavy Whipping Cream, pint",
-"price": 5.89
-},
-"hummus": {
-"asin": "B07FWJ8CQQ",
-"title": "365 Original Hummus, 16 oz",
-"price": 4.69,
-"pack": [
-16,
-"oz",
-"16 oz tub"
-]
-},
-"milk": {
-"asin": "B074H4SHLR",
-"title": "365 Organic Whole Milk, 64 fl oz",
-"price": 4.39
-},
-"mozzarella_shredded": {
-"asin": "B074H5SS4J",
-"title": "365 Shredded Mozzarella, 16 oz",
-"price": 4.79,
-"pack": [
-16,
-"oz",
-"16 oz bag"
-]
-},
-"parmesan": {
-"asin": "B0DW5YXNSG",
-"title": "365 Grated Parmesan Cheese, 8 oz",
-"price": 3.59,
-"pack": [
-8,
-"oz",
-"8 oz"
-]
-},
-"pesto": {
-"asin": "B074J6TM2V",
-"title": "Whole Foods Market Basil Pesto, 6.5 oz",
-"price": 4.59,
-"pack": [
-6.5,
-"oz",
-"6.5 oz tub"
-]
-},
-"sour_cream": {
-"asin": "B07BS4YGL5",
-"title": "Organic Sour Cream, 16 oz",
-"price": 3.49
-},
-"tortellini": {
-"asin": "B0GCM5NJ9N",
-"title": "365 Cheese Tortellini, 18 oz",
-"price": 8.99,
-"pack": [
-18,
-"oz",
-"18 oz bag"
-]
-},
-"bagel": {
-"asin": "B0DPXM53LY",
-"title": "365 Plain Bagels, 6 ct",
-"price": 3.99
-},
-"baguette": {
-"asin": "B0CDWXV37L",
-"title": "Whole Foods Market French Baguette",
-"price": 2.99
-},
-"burger_bun": {
-"asin": "B0DPXLVKHX",
-"title": "365 Classic White Hamburger Buns, 8 ct",
-"price": 3.19
-},
-"ciabatta": {
-"asin": "B0F2TCNTBV",
-"title": "Organic Take & Bake Ciabatta Rolls, 4 ct",
-"price": 4.49
-},
-"english_muffin": {
-"asin": "B07D7B647J",
-"title": "Artisan English Muffins, 6 ct",
-"price": 5.49
-},
-"hawaiian_roll": {
-"asin": "B0897JMHZ4",
-"title": "Brioche-Style Butter Rolls, 12 ct",
-"price": 4.79
-},
-"naan": {
-"asin": "B0D689ZPN2",
-"title": "Truly Indian Tandoori Naan, 4 pc (frozen)",
-"price": 5.69
-},
-"pita": {
-"asin": "B0DPXLMHRX",
-"title": "365 Classic White Pita Bread, 6 ct",
-"price": 3.99
-},
-"sandwich_bread": {
-"asin": "B0DPXNPLLY",
-"title": "Organic Whole Wheat Bread, 20 oz",
-"price": 3.39,
-"pack": [
-18,
-"slice",
-"20 oz loaf"
-]
-},
-"tortilla_corn": {
-"asin": "B084R4R9PK",
-"title": "Stone Ground Corn Tortillas, 12 ct",
-"price": 1.99
-},
-"tortilla_flour": {
-"asin": "B07FW2S6J1",
-"title": "Flour Tortillas, 8 ct",
-"price": 2.49
-},
-"tortilla_chips": {
-"asin": "B07NQVC7VR",
-"title": "Organic White Corn Tortilla Chips, 14 oz",
-"price": 3.79,
-"pack": [
-14,
-"oz",
-"14 oz bag"
-]
-},
-"almonds_sliced": {
-"asin": "B074VFYP8R",
-"title": "Sliced Almonds, 8 oz",
-"price": 5.89
-},
-"vegetable_broth": {
-"asin": "B0FKJF9F5K",
-"title": "Organic Low Sodium Vegetable Broth, 32 fl oz",
-"price": 2.69
-},
-"beef_broth": {
-"asin": "B0FKJFZY95",
-"title": "Organic Beef Broth, 32 fl oz",
-"price": 2.69
-},
-"black_beans": {
-"asin": "B074H6QVKY",
-"title": "Organic Black Beans, 15 oz",
-"price": 1.49
-},
-"cannellini_beans": {
-"asin": "B074H54XM2",
-"title": "Organic Cannellini Beans, 15.5 oz",
-"price": 1.49,
-"est": true
-},
-"capers": {
-"asin": "B074H61RBF",
-"title": "Organic Nonpareil Capers, 2 oz",
-"price": 2.79,
-"pack": [
-2,
-"oz",
-"2 oz jar"
-]
-},
-"chicken_broth": {
-"asin": "B0FKJH65KH",
-"title": "Organic Low Sodium Chicken Broth, 32 fl oz",
-"price": 2.69
-},
-"chickpeas": {
-"asin": "B074H55NBT",
-"title": "Organic Garbanzo Beans, 15.5 oz",
-"price": 1.49
-},
-"coconut_milk": {
-"asin": "B01E8THWMM",
-"title": "Native Forest Organic Coconut Milk, 13.5 fl oz",
-"price": 3.99
-},
-"couscous": {
-"asin": "B074H5J37D",
-"title": "365 Organic Couscous, 10 oz",
-"price": 3.99
-},
-"crushed_tomato": {
-"asin": "B074J5KFCQ",
-"title": "Organic Crushed Tomatoes with Basil, 28 oz",
-"price": 2.99
-},
-"diced_tomato": {
-"asin": "B074H5ZK6C",
-"title": "Organic Diced Tomatoes, 14.5 oz",
-"price": 1.99
-},
-"egg_noodles": {
-"asin": "B074H681N5",
-"title": "Organic Wide Egg Noodles, 16 oz",
-"price": 2.79,
-"pack": [
-16,
-"oz",
-"16 oz bag"
-]
-},
-"gnocchi": {
-"asin": "B0CJ9ZHT9B",
-"title": "Potato Gnocchi, 16 oz",
-"price": 2.79,
-"units": {
-"pkg": 454
-},
-"pack": [
-1,
-"pkg",
-"16 oz package"
-]
-},
-"kalamata_olives": {
-"asin": "B07GBGYN8C",
-"title": "Divina Pitted Kalamata Olives, 10.2 oz",
-"price": 6.99,
-"pack": [
-6.5,
-"oz",
-"10.2 oz jar"
-]
-},
-"kidney_beans": {
-"asin": "B074H5QQ61",
-"title": "Organic Dark Red Kidney Beans, 15.5 oz",
-"price": 1.49
-},
-"lo_mein": {
-"asin": "B07W6RRK1Q",
-"title": "Organic Ramen Noodles, 8.4 oz",
-"price": 5.69
-},
-"marinara": {
-"asin": "B074H4WS24",
-"title": "Organic Marinara Pasta Sauce, 25 oz",
-"price": 3.59,
-"units": {
-"jar": 709
-},
-"pack": [
-1,
-"jar",
-"25 oz jar"
-]
-},
-"pasta_short": {
-"asin": "B074H5BV1K",
-"title": "Organic Fusilli Pasta, 16 oz",
-"price": 1.99
-},
-"peanut_butter": {
-"asin": "B0CJZRTLW3",
-"title": "365 Creamy Peanut Butter, 16 oz",
-"price": 2.49
-},
-"penne": {
-"asin": "B074H6R3PL",
-"title": "365 Penne Rigate Pasta, 16 oz",
-"price": 1.19
-},
-"quinoa": {
-"asin": "B084NHCJWK",
-"title": "Organic White Quinoa, 16 oz",
-"price": 4.29
-},
-"red_lentils": {
-"asin": "B084NHCPPD",
-"title": "Organic Red Lentils, 16 oz",
-"price": 3.49
-},
-"rice_white": {
-"asin": "B084NJJJQ7",
-"title": "Organic Jasmine Thai White Rice, 32 oz",
-"price": 5.49
-},
-"salsa": {
-"asin": "B0CZPJRN5D",
-"title": "Organic Restaurant Style Medium Salsa, 16 oz",
-"price": 3.19
-},
-"spaghetti": {
-"asin": "B074J76XFZ",
-"title": "365 Spaghetti, 16 oz",
-"price": 1.19
-},
-"sun_dried_tomato": {
-"asin": "B074H738KL",
-"title": "Organic Sundried Tomatoes in Olive Oil, 8.5 oz",
-"price": 8.29
-},
-"tomato_paste": {
-"asin": "B074H5HH2H",
-"title": "Organic Tomato Paste, 6 oz",
-"price": 1.29
-},
-"tomato_sauce": {
-"asin": "B074H55M41",
-"title": "Organic Tomato Sauce, 15 oz",
-"price": 1.99
-},
-"apple_cider_vinegar": {
-"asin": "B07NRSPWL2",
-"title": "Raw Apple Cider Vinegar, 16 fl oz",
-"price": 3.99
-},
-"balsamic": {
-"asin": "B074H6R4YR",
-"title": "Balsamic Vinegar of Modena, 16.9 fl oz",
-"price": 4.99,
-"pack": [
-16.9,
-"fl_oz",
-"16.9 oz bottle"
-]
-},
-"dijon": {
-"asin": "B074J6RQZB",
-"title": "Organic Dijon Mustard, 8 oz",
-"price": 2.49
-},
-"hoisin": {
-"asin": "B074H6X5HF",
-"title": "Organic Hoisin Sauce, 10 oz",
-"price": 3.49,
-"pack": [
-10,
-"oz",
-"10 oz jar"
-]
-},
-"honey": {
-"asin": "B074JD6DSD",
-"title": "Raw Wildflower Honey, 16 oz",
-"price": 7.39
-},
-"ketchup": {
-"asin": "B074H5QQP1",
-"title": "Organic Ketchup, 24 oz",
-"price": 3.29,
-"pack": [
-24,
-"oz",
-"24 oz bottle"
-]
-},
-"maple_syrup": {
-"asin": "B074H5LYTN",
-"title": "Organic Amber Maple Syrup, 12 fl oz",
-"price": 8.99
-},
-"mayo": {
-"asin": "B074J75HSH",
-"title": "Organic Mayonnaise, 16 fl oz",
-"price": 5.99
-},
-"olive_oil": {
-"asin": "B074H5J9FY",
-"title": "Organic Extra Virgin Olive Oil, 33.8 fl oz",
-"price": 13.99
-},
-"red_wine_vinegar": {
-"asin": "B07NRYW3SM",
-"title": "Red Wine Vinegar, 16.9 fl oz",
-"price": 3.69,
-"pack": [
-16.9,
-"fl_oz",
-"16.9 oz bottle"
-]
-},
-"rice_vinegar": {
-"asin": "B000VHJR42",
-"title": "Marukan Organic Unseasoned Rice Vinegar, 12 oz",
-"price": 5.49
-},
-"sesame_oil": {
-"asin": "B074H6M5XH",
-"title": "Toasted Sesame Oil, 8.4 fl oz",
-"price": 5.99,
-"pack": [
-8.4,
-"fl_oz",
-"8.4 oz bottle"
-]
-},
-"soy_sauce": {
-"asin": "B074H6R4ZJ",
-"title": "Organic Shoyu Reduced Sodium, 10 oz",
-"price": 3.49
-},
-"sriracha": {
-"asin": "B004IEQXSC",
-"title": "Lee Kum Kee Sriracha, 18 oz",
-"price": 6.29,
-"pack": [
-18,
-"oz",
-"18 oz bottle"
-]
-},
-"vegetable_oil": {
-"asin": "B07Q4YNG8W",
-"title": "Avocado Oil, 16.9 fl oz",
-"price": 10.99
-},
-"worcestershire": {
-"asin": "B074H7LFNJ",
-"title": "Organic Worcestershire Sauce, 5 oz",
-"price": 2.29,
-"pack": [
-5,
-"fl_oz",
-"5 oz bottle"
-]
-},
-"corn_frozen": {
-"asin": "B074J6RKQJ",
-"title": "Organic Sweet Yellow Corn, 16 oz (frozen)",
-"price": 2.99
-},
-"edamame_frozen": {
-"asin": "B074H6S8D8",
-"title": "365 Shelled Edamame, 12 oz (frozen)",
-"price": 2.69
-},
-"peas_frozen": {
-"asin": "B074H4SHTD",
-"title": "Organic Green Peas, 16 oz (frozen)",
-"price": 2.99
-},
-"rice_frozen": {
-"asin": "B074H6R3Q4",
-"title": "Organic Thai Jasmine Rice, 20 oz (frozen)",
-"price": 5.69
-},
-"black_pepper": {
-"asin": "B074H6GRM7",
-"title": "Organic Ground Black Pepper, 1.8 oz",
-"price": 3.99
-},
-"brown_sugar": {
-"asin": "B07NS86M42",
-"title": "Organic Light Brown Sugar, 24 oz",
-"price": 3.99,
-"pack": [
-24,
-"oz",
-"24 oz bag"
-]
-},
-"chili_powder": {
-"asin": "B074H7J39W",
-"title": "Organic Chili Powder Blend, 1.83 oz",
-"price": 3.99
-},
-"cornstarch": {
-"asin": "B078TR3GW6",
-"title": "Bob's Red Mill Corn Starch, 18 oz",
-"price": 4.16,
-"pack": [
-18,
-"oz",
-"18 oz bag"
-]
-},
-"cumin": {
-"asin": "B074H5LWBG",
-"title": "Organic Ground Cumin, 1.59 oz",
-"price": 3.99
-},
-"curry_powder": {
-"asin": "B0001M10RE",
-"title": "Frontier Co-op Indian Curry Seasoning, 1.87 oz",
-"price": 5.29
-},
-"dill_dried": {
-"asin": "B074H773GP",
-"title": "Organic Dill Weed, 0.46 oz",
-"price": 3.99
-},
-"flour": {
-"asin": "B074JD6HHH",
-"title": "All Purpose Flour, 80 oz",
-"price": 3.99
-},
-"garam_masala": {
-"asin": "B0CQKL4YYL",
-"title": "Organic Garam Masala, 1.9 oz",
-"price": 4.79
-},
-"garlic_powder": {
-"asin": "B00JJZ57FK",
-"title": "Organic Garlic Powder, 2.33 oz",
-"price": 3.99
-},
-"italian_seasoning": {
-"asin": "B085DM4PNP",
-"title": "Organic Italian Seasoning, 0.46 oz",
-"price": 3.99
-},
-"onion_powder": {
-"asin": "B074H6VR21",
-"title": "Organic Onion Powder, 1.73 oz",
-"price": 3.99
-},
-"oregano": {
-"asin": "B074H64C8W",
-"title": "Organic Oregano, 0.35 oz",
-"price": 3.99
-},
-"panko": {
-"asin": "B074H5LYGT",
-"title": "Panko Bread Crumbs, 8 oz",
-"price": 1.99
-},
-"paprika": {
-"asin": "B074H81LWT",
-"title": "Organic Paprika, 1.69 oz",
-"price": 3.99
-},
-"red_pepper_flakes": {
-"asin": "B074H6NNY2",
-"title": "Organic Crushed Red Pepper, 0.81 oz",
-"price": 3.99
-},
-"salt": {
-"asin": "B074H5TMQ7",
-"title": "Kosher Coarse Sea Salt, 2.2 lb",
-"price": 2.99,
-"pack": [
-35.2,
-"oz",
-"2.2 lb box"
-]
-},
-"sesame_seeds": {
-"asin": "B0FZNDW56V",
-"title": "365 Sesame Seeds, 2.58 oz",
-"price": 2.99
-},
-"smoked_paprika": {
-"asin": "B00D62GFOE",
-"title": "Smoked Ground Paprika, 1.87 oz",
-"price": 6.05
-},
-"sugar": {
-"asin": "B07NRCP9KK",
-"title": "365 Cane Sugar, 64 oz",
-"price": 4.39
-},
-"thyme": {
-"asin": "B074HBKSCL",
-"title": "Organic Thyme, 0.67 oz",
-"price": 3.99
-},
-"turmeric": {
-"asin": "B0049J0ON6",
-"title": "Ground Turmeric Root, 1.41 oz",
-"price": 5.2
-}
+ "_meta": {
+  "store": "Whole Foods Market South Windsor (10794)",
+  "captured": "2026-12-20",
+  "note": "Regular (non-sale) shelf prices from wholefoodsmarket.com product data; per-lb items priced per lb."
+ },
+ "apple": {
+  "asin": "B001GIP5CI",
+  "title": "Organic Gala Apple",
+  "price": 1.2
+ },
+ "asparagus": {
+  "asin": "B00E3J9QSG",
+  "title": "Asparagus, 1 Bunch",
+  "price": 5.99
+ },
+ "avocado": {
+  "asin": "B0014GLSE6",
+  "title": "Large Organic Hass Avocado",
+  "price": 2.99
+ },
+ "baby_potato": {
+  "asin": "B07FYTZQ2X",
+  "title": "Organic Red Creamer Potato Bag, 24 oz",
+  "price": 5.99
+ },
+ "baby_spinach": {
+  "asin": "B074H4WRNG",
+  "title": "Organic Baby Spinach, 5 oz",
+  "price": 3.19
+ },
+ "basil": {
+  "asin": "B01M4JD5JH",
+  "title": "Gotham Greens Basil, 1.25 oz",
+  "price": 3.99,
+  "pack": [
+   1.25,
+   "oz",
+   "1.25 oz pack"
+  ]
+ },
+ "bell_pepper": {
+  "asin": "B07FW8KS3C",
+  "title": "365 Red Bell Peppers, 3 Count",
+  "price": 5.49,
+  "pack": [
+   3,
+   "each",
+   "3-pack"
+  ]
+ },
+ "broccoli": {
+  "asin": "B000P6L3K0",
+  "title": "Organic Broccoli, 1 Each",
+  "price": 4.87,
+  "units": {
+   "head": 500
+  }
+ },
+ "carrot": {
+  "asin": "B00E3JELZ4",
+  "title": "Organic Carrot Bag, 16 oz",
+  "price": 1.79
+ },
+ "celery": {
+  "asin": "B00E3J92PS",
+  "title": "Organic Celery Hearts, 16 oz",
+  "price": 3.49,
+  "pack": [
+   16,
+   "oz",
+   "16 oz hearts"
+  ]
+ },
+ "cherry_tomato": {
+  "asin": "B000NOCRO0",
+  "title": "Organic Grape Tomatoes, 12 oz",
+  "price": 4.49,
+  "pack": [
+   12,
+   "oz",
+   "12 oz clamshell"
+  ]
+ },
+ "cilantro": {
+  "asin": "B000P6G0IK",
+  "title": "Organic Cilantro, 1 Bunch",
+  "price": 2.19
+ },
+ "coleslaw_mix": {
+  "asin": "B0BJ78WHYR",
+  "title": "Classic Coleslaw Fresh Pack",
+  "price": 5.99,
+  "sold": "lb",
+  "pack": [
+   1,
+   "lb",
+   "by the lb"
+  ]
+ },
+ "corn_ear": {
+  "asin": null,
+  "title": "Fresh sweet corn (seasonal)",
+  "price": 0.89
+ },
+ "cucumber": {
+  "asin": "B001W3T2E4",
+  "title": "Fresh Cucumber",
+  "price": 1.29
+ },
+ "garlic": {
+  "asin": "B07NR3LF35",
+  "title": "Organic Garlic, 3 ct",
+  "price": 2.69,
+  "pack": [
+   3,
+   "head",
+   "3 heads"
+  ]
+ },
+ "ginger": {
+  "asin": "B0C6V3416T",
+  "title": "Organic Ginger Root (1/4 lb)",
+  "price": 1.75,
+  "pack": [
+   4,
+   "oz",
+   "1/4 lb piece"
+  ]
+ },
+ "grapes": {
+  "asin": "B000P6H2JG",
+  "title": "Red Seedless Grapes (bag)",
+  "price": 6.82,
+  "pack": [
+   1.8,
+   "lb",
+   "bag (~1.8 lb)"
+  ]
+ },
+ "green_beans": {
+  "asin": "B07KG9MY3B",
+  "title": "Organic Trimmed Green Beans, 12 oz",
+  "price": 3.99
+ },
+ "green_onion": {
+  "asin": "B07883LXVL",
+  "title": "Organic Green Onions, 1 Bunch",
+  "price": 1.99
+ },
+ "jalapeno": {
+  "asin": "B07FZHQ5L8",
+  "title": "Organic Green Jalapeno Pepper",
+  "price": 0.25
+ },
+ "kale": {
+  "asin": "B002GWNLA6",
+  "title": "Organic Dino Kale",
+  "price": 2.99
+ },
+ "lemon": {
+  "asin": "B079DSY3ZL",
+  "title": "Organic Lemon, 1 Each",
+  "price": 1.49
+ },
+ "lettuce_butter": {
+  "asin": "B0793HQ4QV",
+  "title": "Gotham Greens Baby Butterhead",
+  "price": 3.99
+ },
+ "lime": {
+  "asin": "B07811WM8Z",
+  "title": "Lime, 1 Each",
+  "price": 0.79
+ },
+ "mandarin": {
+  "asin": "B07PNCQ2RR",
+  "title": "Organic Mandarins, 2 lb Bag",
+  "price": 6.99
+ },
+ "mixed_greens": {
+  "asin": "B074H5HFMS",
+  "title": "Organic Spring Mix, 5 oz",
+  "price": 3.99
+ },
+ "mushroom": {
+  "asin": "B07FZG3RDY",
+  "title": "Organic Sliced White Mushrooms, 8 oz",
+  "price": 3.69
+ },
+ "parsley": {
+  "asin": "B0781B3YD8",
+  "title": "Organic Italian Parsley, 1 Bunch",
+  "price": 1.79
+ },
+ "red_onion": {
+  "asin": "B0787Y45SB",
+  "title": "Organic Red Onion",
+  "price": 1.28
+ },
+ "romaine": {
+  "asin": "B0861D4CW9",
+  "title": "Romaine Hearts, 3 Count",
+  "price": 4.69
+ },
+ "shallot": {
+  "asin": "B07Q5BN5M9",
+  "title": "Shallot, 1 Each",
+  "price": 0.63
+ },
+ "snap_peas": {
+  "asin": "B07D6TRRJQ",
+  "title": "Sugar Snap Peas, 8 oz",
+  "price": 3.59
+ },
+ "sweet_potato": {
+  "asin": "B0787TK7XY",
+  "title": "Organic Sweet Potato (per lb)",
+  "price": 2.54
+ },
+ "tomato": {
+  "asin": "B078W9PF61",
+  "title": "Roma Tomato",
+  "price": 0.84,
+  "units": {
+   "each": 110
+  }
+ },
+ "yellow_onion": {
+  "asin": "B07QV6B5WV",
+  "title": "Organic Yellow Onion",
+  "price": 1.74
+ },
+ "zucchini": {
+  "asin": "B000P6J1P4",
+  "title": "Organic Zucchini",
+  "price": 1.5
+ },
+ "bacon": {
+  "asin": "B0D4WG3LJ4",
+  "title": "365 Uncured Applewood Smoked Bacon, 12 oz",
+  "price": 6.99
+ },
+ "chicken_breast": {
+  "asin": "B0787TJRC2",
+  "title": "365 Boneless Skinless Chicken Breast (per lb)",
+  "price": 5.99
+ },
+ "chicken_rotisserie": {
+  "asin": "B07HKLNBYY",
+  "title": "Classic Rotisserie Chicken",
+  "price": 7.99
+ },
+ "chicken_sausage": {
+  "asin": "B0B9TRJ2H8",
+  "title": "Amylu Chicken Sausage, 12 oz",
+  "price": 6.99
+ },
+ "chicken_tender": {
+  "asin": "B0787TXCP5",
+  "title": "365 Chicken Breast Tenderloins (per lb)",
+  "price": 6.99
+ },
+ "chicken_thigh": {
+  "asin": "B0787WHRNP",
+  "title": "365 Boneless Skinless Chicken Thighs (per lb)",
+  "price": 5.99
+ },
+ "cod_fillet": {
+  "asin": "B07R2KPSKD",
+  "title": "Atlantic Cod Fillet (per lb)",
+  "price": 18.99
+ },
+ "deli_ham": {
+  "asin": "B07NRHVZ5S",
+  "title": "Black Forest Uncured Ham Slices, 14 oz",
+  "price": 9.49,
+  "pack": [
+   14,
+   "oz",
+   "14 oz pack"
+  ]
+ },
+ "deli_turkey": {
+  "asin": "B07NRYW3XM",
+  "title": "Oven-Roasted Turkey Breast Slices, 6 oz",
+  "price": 4.99,
+  "pack": [
+   6,
+   "oz",
+   "6 oz pack"
+  ]
+ },
+ "flank_steak": {
+  "asin": "B0FK5H2Y66",
+  "title": "Beef Flank Steak (per lb)",
+  "price": 21.99
+ },
+ "ground_beef": {
+  "asin": "B0HJ6VBLZF",
+  "title": "Ground Beef 85/15, 16 oz",
+  "price": 7.99
+ },
+ "ground_pork": {
+  "asin": "B0DPLGMVK3",
+  "title": "365 Ground Pork, 16 oz",
+  "price": 5.99
+ },
+ "ground_turkey": {
+  "asin": "B0CWPN24X7",
+  "title": "365 Ground Turkey, 16 oz",
+  "price": 6.99
+ },
+ "italian_sausage": {
+  "asin": "B0914SP14R",
+  "title": "365 Mild Italian Pork Sausage, 16 oz",
+  "price": 5.99,
+  "sold": "pack",
+  "pack": [
+   16,
+   "oz",
+   "16 oz pack"
+  ]
+ },
+ "meatballs_frozen": {
+  "asin": "B0DPBFZGW4",
+  "title": "365 Frozen Angus Beef Meatballs, 16 oz",
+  "price": 5.99
+ },
+ "pepperoni": {
+  "asin": "B07NRSNHQM",
+  "title": "Uncured Pork Pepperoni, 5 oz",
+  "price": 4.49,
+  "pack": [
+   5,
+   "oz",
+   "5 oz pack"
+  ]
+ },
+ "pork_chop": {
+  "asin": "B07G592VN5",
+  "title": "Boneless Pork Loin Chop (per lb)",
+  "price": 7.49
+ },
+ "pork_tenderloin": {
+  "asin": "B0GH1LNVWW",
+  "title": "Pork Loin Tenderloin (per lb)",
+  "price": 13.99
+ },
+ "salami": {
+  "asin": "B09PP977R2",
+  "title": "Organic Sliced Genoa Salami, 3 oz",
+  "price": 5.99,
+  "pack": [
+   3,
+   "oz",
+   "3 oz pack"
+  ]
+ },
+ "salmon_canned": {
+  "asin": "B0D4ZMB3DB",
+  "title": "365 Wild Alaskan Pink Salmon, 14.75 oz",
+  "price": 5.29
+ },
+ "salmon_fillet": {
+  "asin": "B079W28NJW",
+  "title": "Atlantic Salmon Fillet (per lb)",
+  "price": 14.99
+ },
+ "shrimp": {
+  "asin": "B07FZFB494",
+  "title": "Extra Large Peeled & Deveined Shrimp 26/30 (per lb)",
+  "price": 12.99,
+  "sold": "lb",
+  "pack": [
+   1,
+   "lb",
+   "by the lb"
+  ]
+ },
+ "sirloin_steak": {
+  "asin": "B0FK5FPCJN",
+  "title": "Beef Top Sirloin Steak (per lb)",
+  "price": 15.99
+ },
+ "smoked_salmon": {
+  "asin": "B08FSBJQ5H",
+  "title": "365 Cold Smoked Atlantic Salmon, 4 oz",
+  "price": 8.99
+ },
+ "tofu_firm": {
+  "asin": "B09QPK3YJC",
+  "title": "365 Organic Firm Tofu, 14 oz",
+  "price": 2.49
+ },
+ "tuna_can": {
+  "asin": "B07DF3XKFK",
+  "title": "Skipjack Tuna, 5 oz",
+  "price": 2.49
+ },
+ "butter": {
+  "asin": "B08BQS7BRR",
+  "title": "365 Salted Butter, 16 oz",
+  "price": 3.99
+ },
+ "caesar_dressing": {
+  "asin": "B07YNJGFTL",
+  "title": "Organic Caesar Dressing, 12 fl oz",
+  "price": 4.99
+ },
+ "cheddar": {
+  "asin": "B074H6G7C3",
+  "title": "365 Sharp Cheddar Cheese, 8 oz",
+  "price": 2.79
+ },
+ "cheese_mexican": {
+  "asin": "B0CWLQJ11G",
+  "title": "365 Mexican Style Blend Shredded Cheese, 16 oz",
+  "price": 4.79,
+  "pack": [
+   16,
+   "oz",
+   "16 oz bag"
+  ]
+ },
+ "cheese_swiss": {
+  "asin": "B07NRCGWYS",
+  "title": "Swiss Cheese Slices, 8 oz",
+  "price": 5.99,
+  "pack": [
+   8,
+   "oz",
+   "8 oz pack"
+  ]
+ },
+ "cream_cheese": {
+  "asin": "B074VGH1KZ",
+  "title": "Cream Cheese, 8 oz",
+  "price": 2.59
+ },
+ "egg": {
+  "asin": "B07PDH5138",
+  "title": "Organic Large Brown Eggs, 12 ct",
+  "price": 5.49
+ },
+ "feta": {
+  "asin": "B074JD6HH5",
+  "title": "Feta Crumbles, 6 oz",
+  "price": 4.29
+ },
+ "fresh_mozzarella": {
+  "asin": "B074H5ZH4T",
+  "title": "Fresh Mozzarella Balls, 8 oz",
+  "price": 4.49
+ },
+ "greek_yogurt": {
+  "asin": "B07MYG86VS",
+  "title": "Organic Greek Whole Milk Yogurt, Plain, 32 oz",
+  "price": 6.99
+ },
+ "heavy_cream": {
+  "asin": "B000O6EG5K",
+  "title": "Organic Valley Heavy Whipping Cream, pint",
+  "price": 5.89
+ },
+ "hummus": {
+  "asin": "B07FWJ8CQQ",
+  "title": "365 Original Hummus, 16 oz",
+  "price": 4.69,
+  "pack": [
+   16,
+   "oz",
+   "16 oz tub"
+  ]
+ },
+ "milk": {
+  "asin": "B074H4SHLR",
+  "title": "365 Organic Whole Milk, 64 fl oz",
+  "price": 4.39
+ },
+ "mozzarella_shredded": {
+  "asin": "B074H5SS4J",
+  "title": "365 Shredded Mozzarella, 16 oz",
+  "price": 4.79,
+  "pack": [
+   16,
+   "oz",
+   "16 oz bag"
+  ]
+ },
+ "parmesan": {
+  "asin": "B0DW5YXNSG",
+  "title": "365 Grated Parmesan Cheese, 8 oz",
+  "price": 3.59,
+  "pack": [
+   8,
+   "oz",
+   "8 oz"
+  ]
+ },
+ "pesto": {
+  "asin": "B074J6TM2V",
+  "title": "Whole Foods Market Basil Pesto, 6.5 oz",
+  "price": 4.59,
+  "pack": [
+   6.5,
+   "oz",
+   "6.5 oz tub"
+  ]
+ },
+ "sour_cream": {
+  "asin": "B07BS4YGL5",
+  "title": "Organic Sour Cream, 16 oz",
+  "price": 3.49
+ },
+ "tortellini": {
+  "asin": "B0GCM5NJ9N",
+  "title": "365 Cheese Tortellini, 18 oz",
+  "price": 8.99,
+  "pack": [
+   18,
+   "oz",
+   "18 oz bag"
+  ]
+ },
+ "bagel": {
+  "asin": "B0DPXM53LY",
+  "title": "365 Plain Bagels, 6 ct",
+  "price": 3.99
+ },
+ "baguette": {
+  "asin": "B0CDWXV37L",
+  "title": "Whole Foods Market French Baguette",
+  "price": 2.99
+ },
+ "burger_bun": {
+  "asin": "B0DPXLVKHX",
+  "title": "365 Classic White Hamburger Buns, 8 ct",
+  "price": 3.19
+ },
+ "ciabatta": {
+  "asin": "B0F2TCNTBV",
+  "title": "Organic Take & Bake Ciabatta Rolls, 4 ct",
+  "price": 4.49
+ },
+ "english_muffin": {
+  "asin": "B07D7B647J",
+  "title": "Artisan English Muffins, 6 ct",
+  "price": 5.49
+ },
+ "hawaiian_roll": {
+  "asin": "B0897JMHZ4",
+  "title": "Brioche-Style Butter Rolls, 12 ct",
+  "price": 4.79
+ },
+ "naan": {
+  "asin": "B0D689ZPN2",
+  "title": "Truly Indian Tandoori Naan, 4 pc (frozen)",
+  "price": 5.69
+ },
+ "pita": {
+  "asin": "B0DPXLMHRX",
+  "title": "365 Classic White Pita Bread, 6 ct",
+  "price": 3.99
+ },
+ "sandwich_bread": {
+  "asin": "B0DPXNPLLY",
+  "title": "Organic Whole Wheat Bread, 20 oz",
+  "price": 3.39,
+  "pack": [
+   18,
+   "slice",
+   "20 oz loaf"
+  ]
+ },
+ "tortilla_corn": {
+  "asin": "B084R4R9PK",
+  "title": "Stone Ground Corn Tortillas, 12 ct",
+  "price": 1.99
+ },
+ "tortilla_flour": {
+  "asin": "B07FW2S6J1",
+  "title": "Flour Tortillas, 8 ct",
+  "price": 2.49
+ },
+ "tortilla_chips": {
+  "asin": "B07NQVC7VR",
+  "title": "Organic White Corn Tortilla Chips, 14 oz",
+  "price": 3.79,
+  "pack": [
+   14,
+   "oz",
+   "14 oz bag"
+  ]
+ },
+ "almonds_sliced": {
+  "asin": "B074VFYP8R",
+  "title": "Sliced Almonds, 8 oz",
+  "price": 5.89
+ },
+ "vegetable_broth": {
+  "asin": "B0FKJF9F5K",
+  "title": "Organic Low Sodium Vegetable Broth, 32 fl oz",
+  "price": 2.69
+ },
+ "beef_broth": {
+  "asin": "B0FKJFZY95",
+  "title": "Organic Beef Broth, 32 fl oz",
+  "price": 2.69
+ },
+ "black_beans": {
+  "asin": "B074H6QVKY",
+  "title": "Organic Black Beans, 15 oz",
+  "price": 1.49
+ },
+ "cannellini_beans": {
+  "asin": "B074H54XM2",
+  "title": "Organic Cannellini Beans, 15.5 oz",
+  "price": 1.49,
+  "est": true
+ },
+ "capers": {
+  "asin": "B074H61RBF",
+  "title": "Organic Nonpareil Capers, 2 oz",
+  "price": 2.79,
+  "pack": [
+   2,
+   "oz",
+   "2 oz jar"
+  ]
+ },
+ "chicken_broth": {
+  "asin": "B0FKJH65KH",
+  "title": "Organic Low Sodium Chicken Broth, 32 fl oz",
+  "price": 2.69
+ },
+ "chickpeas": {
+  "asin": "B074H55NBT",
+  "title": "Organic Garbanzo Beans, 15.5 oz",
+  "price": 1.49
+ },
+ "coconut_milk": {
+  "asin": "B01E8THWMM",
+  "title": "Native Forest Organic Coconut Milk, 13.5 fl oz",
+  "price": 3.99
+ },
+ "couscous": {
+  "asin": "B074H5J37D",
+  "title": "365 Organic Couscous, 10 oz",
+  "price": 3.99
+ },
+ "crushed_tomato": {
+  "asin": "B074J5KFCQ",
+  "title": "Organic Crushed Tomatoes with Basil, 28 oz",
+  "price": 2.99
+ },
+ "diced_tomato": {
+  "asin": "B074H5ZK6C",
+  "title": "Organic Diced Tomatoes, 14.5 oz",
+  "price": 1.99
+ },
+ "egg_noodles": {
+  "asin": "B074H681N5",
+  "title": "Organic Wide Egg Noodles, 16 oz",
+  "price": 2.79,
+  "pack": [
+   16,
+   "oz",
+   "16 oz bag"
+  ]
+ },
+ "gnocchi": {
+  "asin": "B0CJ9ZHT9B",
+  "title": "Potato Gnocchi, 16 oz",
+  "price": 2.79,
+  "units": {
+   "pkg": 454
+  },
+  "pack": [
+   1,
+   "pkg",
+   "16 oz package"
+  ]
+ },
+ "kalamata_olives": {
+  "asin": "B07GBGYN8C",
+  "title": "Divina Pitted Kalamata Olives, 10.2 oz",
+  "price": 6.99,
+  "pack": [
+   6.5,
+   "oz",
+   "10.2 oz jar"
+  ]
+ },
+ "kidney_beans": {
+  "asin": "B074H5QQ61",
+  "title": "Organic Dark Red Kidney Beans, 15.5 oz",
+  "price": 1.49
+ },
+ "lo_mein": {
+  "asin": "B07W6RRK1Q",
+  "title": "Organic Ramen Noodles, 8.4 oz",
+  "price": 5.69
+ },
+ "marinara": {
+  "asin": "B074H4WS24",
+  "title": "Organic Marinara Pasta Sauce, 25 oz",
+  "price": 3.59,
+  "units": {
+   "jar": 709
+  },
+  "pack": [
+   1,
+   "jar",
+   "25 oz jar"
+  ]
+ },
+ "pasta_short": {
+  "asin": "B074H5BV1K",
+  "title": "Organic Fusilli Pasta, 16 oz",
+  "price": 1.99
+ },
+ "peanut_butter": {
+  "asin": "B0CJZRTLW3",
+  "title": "365 Creamy Peanut Butter, 16 oz",
+  "price": 2.49
+ },
+ "penne": {
+  "asin": "B074H6R3PL",
+  "title": "365 Penne Rigate Pasta, 16 oz",
+  "price": 1.19
+ },
+ "quinoa": {
+  "asin": "B084NHCJWK",
+  "title": "Organic White Quinoa, 16 oz",
+  "price": 4.29
+ },
+ "red_lentils": {
+  "asin": "B084NHCPPD",
+  "title": "Organic Red Lentils, 16 oz",
+  "price": 3.49
+ },
+ "rice_white": {
+  "asin": "B084NJJJQ7",
+  "title": "Organic Jasmine Thai White Rice, 32 oz",
+  "price": 5.49
+ },
+ "salsa": {
+  "asin": "B0CZPJRN5D",
+  "title": "Organic Restaurant Style Medium Salsa, 16 oz",
+  "price": 3.19
+ },
+ "spaghetti": {
+  "asin": "B074J76XFZ",
+  "title": "365 Spaghetti, 16 oz",
+  "price": 1.19
+ },
+ "sun_dried_tomato": {
+  "asin": "B074H738KL",
+  "title": "Organic Sundried Tomatoes in Olive Oil, 8.5 oz",
+  "price": 8.29
+ },
+ "tomato_paste": {
+  "asin": "B074H5HH2H",
+  "title": "Organic Tomato Paste, 6 oz",
+  "price": 1.29
+ },
+ "tomato_sauce": {
+  "asin": "B074H55M41",
+  "title": "Organic Tomato Sauce, 15 oz",
+  "price": 1.99
+ },
+ "apple_cider_vinegar": {
+  "asin": "B07NRSPWL2",
+  "title": "Raw Apple Cider Vinegar, 16 fl oz",
+  "price": 3.99
+ },
+ "balsamic": {
+  "asin": "B074H6R4YR",
+  "title": "Balsamic Vinegar of Modena, 16.9 fl oz",
+  "price": 4.99,
+  "pack": [
+   16.9,
+   "fl_oz",
+   "16.9 oz bottle"
+  ]
+ },
+ "dijon": {
+  "asin": "B074J6RQZB",
+  "title": "Organic Dijon Mustard, 8 oz",
+  "price": 2.49
+ },
+ "hoisin": {
+  "asin": "B074H6X5HF",
+  "title": "Organic Hoisin Sauce, 10 oz",
+  "price": 3.49,
+  "pack": [
+   10,
+   "oz",
+   "10 oz jar"
+  ]
+ },
+ "honey": {
+  "asin": "B074JD6DSD",
+  "title": "Raw Wildflower Honey, 16 oz",
+  "price": 7.39
+ },
+ "ketchup": {
+  "asin": "B074H5QQP1",
+  "title": "Organic Ketchup, 24 oz",
+  "price": 3.29,
+  "pack": [
+   24,
+   "oz",
+   "24 oz bottle"
+  ]
+ },
+ "maple_syrup": {
+  "asin": "B074H5LYTN",
+  "title": "Organic Amber Maple Syrup, 12 fl oz",
+  "price": 8.99
+ },
+ "mayo": {
+  "asin": "B074J75HSH",
+  "title": "Organic Mayonnaise, 16 fl oz",
+  "price": 5.99
+ },
+ "olive_oil": {
+  "asin": "B074H5J9FY",
+  "title": "Organic Extra Virgin Olive Oil, 33.8 fl oz",
+  "price": 13.99
+ },
+ "red_wine_vinegar": {
+  "asin": "B07NRYW3SM",
+  "title": "Red Wine Vinegar, 16.9 fl oz",
+  "price": 3.69,
+  "pack": [
+   16.9,
+   "fl_oz",
+   "16.9 oz bottle"
+  ]
+ },
+ "rice_vinegar": {
+  "asin": "B000VHJR42",
+  "title": "Marukan Organic Unseasoned Rice Vinegar, 12 oz",
+  "price": 5.49
+ },
+ "sesame_oil": {
+  "asin": "B074H6M5XH",
+  "title": "Toasted Sesame Oil, 8.4 fl oz",
+  "price": 5.99,
+  "pack": [
+   8.4,
+   "fl_oz",
+   "8.4 oz bottle"
+  ]
+ },
+ "soy_sauce": {
+  "asin": "B074H6R4ZJ",
+  "title": "Organic Shoyu Reduced Sodium, 10 oz",
+  "price": 3.49
+ },
+ "sriracha": {
+  "asin": "B004IEQXSC",
+  "title": "Lee Kum Kee Sriracha, 18 oz",
+  "price": 6.29,
+  "pack": [
+   18,
+   "oz",
+   "18 oz bottle"
+  ]
+ },
+ "vegetable_oil": {
+  "asin": "B07Q4YNG8W",
+  "title": "Avocado Oil, 16.9 fl oz",
+  "price": 10.99
+ },
+ "worcestershire": {
+  "asin": "B074H7LFNJ",
+  "title": "Organic Worcestershire Sauce, 5 oz",
+  "price": 2.29,
+  "pack": [
+   5,
+   "fl_oz",
+   "5 oz bottle"
+  ]
+ },
+ "corn_frozen": {
+  "asin": "B074J6RKQJ",
+  "title": "Organic Sweet Yellow Corn, 16 oz (frozen)",
+  "price": 2.99
+ },
+ "edamame_frozen": {
+  "asin": "B074H6S8D8",
+  "title": "365 Shelled Edamame, 12 oz (frozen)",
+  "price": 2.69
+ },
+ "peas_frozen": {
+  "asin": "B074H4SHTD",
+  "title": "Organic Green Peas, 16 oz (frozen)",
+  "price": 2.99
+ },
+ "rice_frozen": {
+  "asin": "B074H6R3Q4",
+  "title": "Organic Thai Jasmine Rice, 20 oz (frozen)",
+  "price": 5.69
+ },
+ "black_pepper": {
+  "asin": "B074H6GRM7",
+  "title": "Organic Ground Black Pepper, 1.8 oz",
+  "price": 3.99
+ },
+ "brown_sugar": {
+  "asin": "B07NS86M42",
+  "title": "Organic Light Brown Sugar, 24 oz",
+  "price": 3.99,
+  "pack": [
+   24,
+   "oz",
+   "24 oz bag"
+  ]
+ },
+ "chili_powder": {
+  "asin": "B074H7J39W",
+  "title": "Organic Chili Powder Blend, 1.83 oz",
+  "price": 3.99
+ },
+ "cornstarch": {
+  "asin": "B078TR3GW6",
+  "title": "Bob's Red Mill Corn Starch, 18 oz",
+  "price": 4.16,
+  "pack": [
+   18,
+   "oz",
+   "18 oz bag"
+  ]
+ },
+ "cumin": {
+  "asin": "B074H5LWBG",
+  "title": "Organic Ground Cumin, 1.59 oz",
+  "price": 3.99
+ },
+ "curry_powder": {
+  "asin": "B0001M10RE",
+  "title": "Frontier Co-op Indian Curry Seasoning, 1.87 oz",
+  "price": 5.29
+ },
+ "dill_dried": {
+  "asin": "B074H773GP",
+  "title": "Organic Dill Weed, 0.46 oz",
+  "price": 3.99
+ },
+ "flour": {
+  "asin": "B074JD6HHH",
+  "title": "All Purpose Flour, 80 oz",
+  "price": 3.99
+ },
+ "garam_masala": {
+  "asin": "B0CQKL4YYL",
+  "title": "Organic Garam Masala, 1.9 oz",
+  "price": 4.79
+ },
+ "garlic_powder": {
+  "asin": "B00JJZ57FK",
+  "title": "Organic Garlic Powder, 2.33 oz",
+  "price": 3.99
+ },
+ "italian_seasoning": {
+  "asin": "B085DM4PNP",
+  "title": "Organic Italian Seasoning, 0.46 oz",
+  "price": 3.99
+ },
+ "onion_powder": {
+  "asin": "B074H6VR21",
+  "title": "Organic Onion Powder, 1.73 oz",
+  "price": 3.99
+ },
+ "oregano": {
+  "asin": "B074H64C8W",
+  "title": "Organic Oregano, 0.35 oz",
+  "price": 3.99
+ },
+ "panko": {
+  "asin": "B074H5LYGT",
+  "title": "Panko Bread Crumbs, 8 oz",
+  "price": 1.99
+ },
+ "paprika": {
+  "asin": "B074H81LWT",
+  "title": "Organic Paprika, 1.69 oz",
+  "price": 3.99
+ },
+ "red_pepper_flakes": {
+  "asin": "B074H6NNY2",
+  "title": "Organic Crushed Red Pepper, 0.81 oz",
+  "price": 3.99
+ },
+ "salt": {
+  "asin": "B074H5TMQ7",
+  "title": "Kosher Coarse Sea Salt, 2.2 lb",
+  "price": 2.99,
+  "pack": [
+   35.2,
+   "oz",
+   "2.2 lb box"
+  ]
+ },
+ "sesame_seeds": {
+  "asin": "B0FZNDW56V",
+  "title": "365 Sesame Seeds, 2.58 oz",
+  "price": 2.99
+ },
+ "smoked_paprika": {
+  "asin": "B00D62GFOE",
+  "title": "Smoked Ground Paprika, 1.87 oz",
+  "price": 6.05
+ },
+ "sugar": {
+  "asin": "B07NRCP9KK",
+  "title": "365 Cane Sugar, 64 oz",
+  "price": 4.39
+ },
+ "thyme": {
+  "asin": "B074HBKSCL",
+  "title": "Organic Thyme, 0.67 oz",
+  "price": 3.99
+ },
+ "turmeric": {
+  "asin": "B0049J0ON6",
+  "title": "Ground Turmeric Root, 1.41 oz",
+  "price": 5.2
+ },
+ "brussels_sprouts": {
+  "asin": "B0D1HQFG5Q",
+  "title": "365 Halved Brussels Sprouts, 12oz",
+  "price": 3.49
+ },
+ "butternut_squash": {
+  "asin": "B0DJMKXD2Q",
+  "title": "Butternut Squash Cubed, 16 OZ",
+  "price": 5.99
+ },
+ "kielbasa": {
+  "asin": "B0D4386SFN",
+  "title": "365 by Whole Foods Market Uncured Kielbasa Pork Sausage, 12 OZ",
+  "price": 5.99
+ },
+ "ricotta": {
+  "asin": "B074H6GRTG",
+  "title": "365 Ricotta Whole Milk, 15 oz",
+  "price": 4.99
+ },
+ "orzo": {
+  "asin": "B074JD6DJQ",
+  "title": "Whole Foods Market Organic Orzo, 16 Ounce",
+  "price": 3.49
+ }
 }

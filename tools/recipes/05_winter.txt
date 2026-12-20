@@ -1,0 +1,1174 @@
+=== Kielbasa and Cabbage Skillet with Potatoes
+id: kielbasa-cabbage-skillet
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, one-pot
+season: winter, fall
+cuisine: Polish-American
+protein: pork
+spice: 0
+kid: 2
+leftovers: yes
+set: winter-2026
+desc: Browned kielbasa, golden potatoes and buttery cabbage with a little mustard and cider vinegar.
+toddler: Quarter her kielbasa coins into small pieces (whole coins are a choking risk) and give her the soft potatoes and cabbage.
+ing:
+- 12 oz kielbasa | sliced into 1/2-inch coins
+- 1 lb baby_potato | quartered
+- 1 yellow_onion | sliced
+- 14 oz coleslaw_mix | or half a head of green cabbage, thinly sliced
+- 1 tbsp olive_oil
+- 2 tbsp butter
+- 1 cup chicken_broth
+- 1 tbsp dijon
+- 1 tbsp apple_cider_vinegar
+- 1 tsp paprika
+- 1/2 tsp salt
+- 1/2 tsp black_pepper
+steps:
+1. Heat the oil in a large, deep skillet (12-inch) over medium-high. Add the kielbasa and cook 4–5 minutes, turning once, until browned on both sides. Move to a plate, leaving the fat in the pan.
+2. Add the potatoes cut-side down with 1/4 teaspoon salt and cook 4 minutes without stirring until golden underneath. Add the onion and cook 2 minutes more.
+3. Pour in the broth, cover and simmer over medium 8–10 minutes until the potatoes are tender when pierced with a knife.
+4. Uncover, add the butter, coleslaw mix, paprika and remaining salt. Toss with tongs and cook 4–5 minutes, stirring often, until the cabbage is wilted and most of the liquid has cooked off.
+5. Stir in the mustard and vinegar, return the kielbasa and cook 1–2 minutes until hot. Season with the pepper and serve.
+tip: Kielbasa is fully cooked, so you're only browning it for flavor. Any smoked sausage works, including chicken or turkey.
+
+=== Egg Roll in a Bowl
+id: egg-roll-bowl
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop, microwave
+method: skillet, bowl
+season: all
+cuisine: Asian-inspired
+protein: pork
+spice: 0
+kid: 2
+leftovers: yes
+set: winter-2026
+desc: All the flavor of an egg roll stir-fried in one pan: ground pork, crunchy cabbage, ginger and garlic over rice.
+toddler: Skip the sriracha on hers and give the cabbage an extra minute so it's soft.
+ing:
+- 1 lb ground_pork
+- 14 oz coleslaw_mix
+- 4 green_onion | sliced, whites and greens separated
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 3 tbsp soy_sauce
+- 1 tbsp rice_vinegar
+- 1 tbsp sesame_oil
+- 1 tsp brown_sugar
+- 3 cup rice_frozen
+- ? 1 tsp sriracha
+- ? 1 tsp sesame_seeds
+steps:
+1. Heat the rice according to the package.
+2. Cook the pork in a large skillet over medium-high 6–7 minutes, breaking it up, until browned with no pink left (160°F). Spoon off all but about 1 tablespoon of fat.
+3. Add the garlic, ginger and green onion whites and stir 30 seconds until fragrant.
+4. Add the coleslaw mix and stir-fry 3–4 minutes until wilted but still a little crisp.
+5. Stir in the soy sauce, vinegar, brown sugar and sesame oil and toss 1 minute. Serve over rice with the green onion tops, sesame seeds and sriracha for the grown-ups.
+tip: Leftovers make a good packed lunch; they reheat in about 2 minutes in the microwave.
+ahead: 4 | Whisk the sauce (soy sauce, vinegar, brown sugar, sesame oil) in a jar
+
+=== Lasagna Soup
+id: lasagna-soup
+meal: dinner
+time: 30
+active: 15
+serves: 6
+equip: stovetop
+method: soup, one-pot
+season: winter, fall
+cuisine: Italian-American
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Everything you love about lasagna in one pot: sausage, tomato, ruffled pasta and a cool spoonful of three cheeses.
+toddler: Stir an extra spoon of the cheese mixture into her bowl to cool it, and cut the pasta pieces small.
+ing:
+- 1 lb italian_sausage | casings removed
+- 1 yellow_onion | diced
+- 3 clove garlic | minced
+- 2 tbsp tomato_paste
+- 1 tsp italian_seasoning
+- 1 can crushed_tomato | 28 oz
+- 4 cup chicken_broth
+- 8 oz pasta_short | mafalda, campanelle or broken lasagna noodles
+- 2 cup baby_spinach
+- 1 cup ricotta
+- 1 cup mozzarella_shredded
+- 1/2 cup parmesan | grated
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- ? 1/4 cup basil | torn
+steps:
+1. Cook the sausage in a large pot over medium-high 5–6 minutes, breaking it into small pieces, until browned. Add the onion and cook 3 minutes until soft.
+2. Stir in the garlic, tomato paste and Italian seasoning and cook 1 minute until the paste darkens.
+3. Add the crushed tomatoes, broth, salt and pepper and bring to a boil.
+4. Stir in the pasta and simmer 10–12 minutes, stirring often so it doesn't stick, until tender. Add a splash of water if it gets too thick.
+5. Stir in the spinach until wilted. Mix the ricotta, mozzarella and half the parmesan in a small bowl.
+6. Ladle into bowls and top each with a big spoonful of the cheese mixture, the rest of the parmesan and the basil.
+tip: The pasta keeps drinking the broth, so add a splash of broth or water when you reheat leftovers.
+ahead: 3 | Mix the ricotta, mozzarella and half the parmesan for the topping
+
+=== Maple-Dijon Salmon with Brussels Sprouts and Potatoes
+id: maple-dijon-salmon
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven
+method: sheet-pan
+season: winter, fall
+cuisine: American
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: winter-2026
+desc: Sweet-tangy glazed salmon roasted on one pan with crispy Brussels sprouts and little potatoes.
+toddler: Flake her salmon, checking for bones, and cut the sprouts and potatoes small. The maple glaze goes over well with little ones.
+ing:
+- 1 1/2 lb salmon_fillet | 4 portions
+- 12 oz brussels_sprouts
+- 1 lb baby_potato | quartered
+- 3 tbsp olive_oil
+- 2 tbsp maple_syrup
+- 2 tbsp dijon
+- 2 clove garlic | minced
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 lemon | cut into wedges
+steps:
+1. Heat the oven to 425°F with a rack in the middle. Line a large rimmed sheet pan with parchment.
+2. Toss the potatoes with 1 tablespoon oil and 1/4 teaspoon salt on the pan and roast 8 minutes.
+3. Meanwhile, toss the Brussels sprouts with 1 tablespoon oil and 1/4 teaspoon salt. Whisk the maple syrup, mustard, garlic and remaining oil for the glaze.
+4. Push the potatoes to the edges, add the sprouts cut-side down, and lay the salmon in the center. Season the salmon with the remaining salt and the pepper and brush with most of the glaze.
+5. Roast 12–14 minutes until the salmon flakes easily and reads 125–130°F in the thickest part and the sprouts are browned. Brush on the last of the glaze and serve with lemon wedges.
+tip: Thinner tail pieces cook faster; pull them a couple of minutes early.
+ahead: 4 | Whisk the maple-dijon glaze (maple syrup, mustard, garlic, 1 tablespoon oil) in a jar
+
+=== Shepherd's Pie Skillet
+id: shepherds-pie-skillet
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, broiler
+method: skillet
+season: winter
+cuisine: British-inspired
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Rich beef and vegetable filling under creamy mashed potatoes and cheddar, finished under the broiler.
+toddler: Scoop her a portion with plenty of mash and let it cool; it's soft and easy to eat with a spoon.
+ing:
+- 1 1/2 lb baby_potato | cut into 1-inch pieces
+- 3 tbsp butter
+- 1/2 cup milk
+- 1 lb ground_beef
+- 1 yellow_onion | diced
+- 2 carrot | diced
+- 2 clove garlic | minced
+- 2 tbsp tomato_paste
+- 1 tbsp flour
+- 1 tsp thyme
+- 1 cup beef_broth
+- 1 tbsp worcestershire
+- 1 cup peas_frozen
+- 1 cup cheddar | shredded
+- 1 tsp salt
+- 1/2 tsp black_pepper
+steps:
+1. Put the potatoes in a pot, cover with hot tap water by an inch, add a big pinch of salt, cover and bring to a boil over high. Cook 10–12 minutes until very tender. Drain and mash with 2 tablespoons butter, the milk and 1/2 teaspoon salt.
+2. Meanwhile, brown the beef in a large oven-safe skillet over medium-high 5–6 minutes, breaking it up. Spoon off excess fat. Add the onion, carrots and remaining butter and cook 4 minutes until softened.
+3. Stir in the garlic, tomato paste, flour and thyme and cook 1 minute. Add the broth, Worcestershire and remaining salt and the pepper and simmer 4–5 minutes until thick and glossy. Stir in the peas.
+4. Heat the broiler. Spread the mash over the filling, rough up the top with a fork and scatter the cheddar over it.
+5. Broil 3–4 minutes, watching closely, until the cheese bubbles and browns in spots. Rest 2 minutes before serving.
+tip: No oven-safe skillet? Spoon the filling into a baking dish before topping and broiling.
+ahead: 3 | Make the mashed potatoes (step 1); warm them a minute in the microwave so they spread easily
+
+=== Cheesy Beef Enchilada Skillet
+id: beef-enchilada-skillet
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, one-pot
+season: all
+cuisine: Tex-Mex
+protein: beef
+spice: 1
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Ground beef, black beans and torn corn tortillas simmered in a quick red sauce under a blanket of melted cheese.
+toddler: The chili powder is mild. Spoon hers onto a plate to cool and top with a little sour cream.
+ing:
+- 1 lb ground_beef
+- 1 yellow_onion | diced
+- 1 tbsp chili_powder
+- 1 tsp cumin
+- 1/2 tsp garlic_powder
+- 1/2 tsp oregano
+- 1 can tomato_sauce | 15 oz
+- 3/4 cup water
+- 1 can black_beans | drained and rinsed
+- 8 tortilla_corn | torn into bite-size pieces
+- 1 1/2 cup cheese_mexican
+- 1/2 tsp salt
+- ? 1/2 cup sour_cream
+- ? 2 green_onion | sliced
+- ? 1/4 cup cilantro | chopped
+steps:
+1. Brown the beef in a large skillet over medium-high 5–6 minutes, breaking it up. Spoon off excess fat. Add the onion and cook 3 minutes until soft.
+2. Stir in the chili powder, cumin, garlic powder and oregano and cook 30 seconds until fragrant.
+3. Add the tomato sauce, water, beans and salt and bring to a simmer.
+4. Fold in the tortilla pieces, cover and simmer over medium-low 5 minutes, stirring once, until they soften and soak up the sauce.
+5. Scatter the cheese over the top, cover and cook 2–3 minutes until melted. Serve with sour cream, green onions and cilantro.
+tip: Flour tortillas work too; add them for the last 2 minutes so they don't turn mushy.
+ahead: 7 | Mix the spice blend (chili powder, cumin, garlic powder, oregano) in a small jar
+
+=== Quick Ginger Beef Noodle Soup
+id: ginger-beef-noodle-soup
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: soup
+season: winter
+cuisine: Vietnamese-inspired
+protein: beef
+spice: 0
+kid: 2
+leftovers: no
+set: winter-2026
+desc: A fragrant ginger-garlic beef broth with silky noodles, paper-thin steak, greens and lime, inspired by pho.
+toddler: Cut her noodles short with kitchen scissors and the beef into tiny pieces, and let the broth cool. Skip the jalapeño and sriracha.
+ing:
+- 1 lb flank_steak
+- 8 cup beef_broth
+- 3 tbsp ginger | thinly sliced into coins
+- 3 clove garlic | smashed
+- 2 tbsp soy_sauce
+- 1 tbsp brown_sugar
+- 8 oz lo_mein | or rice noodles
+- 4 cup baby_spinach
+- 4 green_onion | sliced
+- 2 lime | cut into wedges
+- ? 1/2 cup cilantro | leaves
+- ? 1 jalapeno | thinly sliced
+- ? 1 tbsp sriracha
+steps:
+1. Put the steak in the freezer for 10 minutes to firm up so it's easier to slice thin.
+2. Bring the broth, ginger, garlic, soy sauce and brown sugar to a boil in a large covered pot, then simmer 10 minutes to infuse.
+3. Meanwhile, cook the noodles in a separate pot of boiling water per the package; drain, rinse and divide among 4 bowls. Slice the steak as thin as you can across the grain.
+4. Fish out the ginger and garlic. Add the spinach to the simmering broth for 30 seconds, then drop in the beef and turn off the heat; it cooks in about a minute.
+5. Ladle the broth, beef and spinach over the noodles. Top with green onions, cilantro, jalapeño and lime wedges, with sriracha at the table.
+tip: The beef should be barely pink when it goes into the bowls; the hot broth finishes it.
+ahead: 2 | Slice the steak paper-thin across the grain; keep it covered in the fridge
+
+=== Pork Medallions with Mustard Cream and Green Beans
+id: pork-mustard-cream
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: winter, fall
+cuisine: French-inspired
+protein: pork
+spice: 0
+kid: 2
+leftovers: no
+set: winter-2026
+desc: Seared pork tenderloin medallions in a creamy Dijon pan sauce, with garlicky green beans and crusty bread for the sauce.
+toddler: Cut her pork into small, thin pieces; the creamy sauce keeps it moist and easy to chew.
+ing:
+- 1 1/4 lb pork_tenderloin | trimmed, cut into 1-inch medallions
+- 12 oz green_beans | trimmed
+- 2 tbsp olive_oil
+- 2 tbsp butter
+- 1 shallot | minced
+- 3 clove garlic | minced
+- 3/4 cup chicken_broth
+- 1/2 cup heavy_cream
+- 2 tbsp dijon
+- 1/2 tsp thyme
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 baguette | warmed, for serving
+steps:
+1. Press each medallion with your palm to about 3/4 inch thick. Season with 3/4 teaspoon salt and the pepper.
+2. Heat 1 tablespoon oil in a large skillet over medium-high. Sear the pork 3 minutes per side until browned and 145°F inside. Move to a plate and tent with foil.
+3. Meanwhile, cook the green beans with 1/4 cup water in a covered pot over medium-high 4 minutes until crisp-tender. Drain off any water, add the remaining oil, 1 clove garlic and the last of the salt and toss 1 minute.
+4. In the pork skillet over medium, melt the butter and cook the shallot and remaining garlic 1 minute. Add the broth and thyme, scraping up the browned bits, and simmer 2 minutes.
+5. Whisk in the cream and mustard and simmer 2–3 minutes until it coats a spoon. Return the pork and its juices and turn to coat. Serve with the green beans and warm bread.
+tip: Pork at 145°F is juicy and a little pink in the center, which is safe; resting it brings it up a few degrees more.
+
+=== Sweet and Sour Pork with Peppers
+id: sweet-sour-pork
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, stir-fry
+season: all
+cuisine: Chinese-American
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Golden pork bites and sweet peppers in a glossy, tangy sauce made from pantry staples, served over rice.
+toddler: Mild and sweet; cut her pork pieces small and serve with plenty of rice.
+ing:
+- 1 1/4 lb pork_chop | boneless, cut into 1-inch pieces
+- 3 tbsp cornstarch
+- 1/2 tsp salt
+- 2 tbsp vegetable_oil
+- 2 bell_pepper | cut into 1-inch pieces
+- 1 yellow_onion | cut into 1-inch pieces
+- 2 clove garlic | minced
+- 1/3 cup ketchup
+- 1/4 cup rice_vinegar
+- 3 tbsp brown_sugar
+- 2 tbsp soy_sauce
+- 1/2 cup water
+- 1 1/2 cup rice_white
+- ? 2 green_onion | sliced
+- ? 1 tsp sesame_seeds
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes off the heat.
+2. Toss the pork with 2 tablespoons cornstarch and the salt. Whisk the ketchup, vinegar, brown sugar, soy sauce, water and remaining cornstarch for the sauce.
+3. Heat the oil in a large skillet over medium-high. Cook the pork in one layer 5–6 minutes, turning, until golden and cooked through (145°F). Move to a plate.
+4. Add the peppers and onion to the pan and stir-fry 3–4 minutes until crisp-tender, adding the garlic for the last 30 seconds.
+5. Stir the sauce, pour it in and simmer 1–2 minutes until thick and glossy. Return the pork, toss to coat, and serve over rice with green onions and sesame seeds.
+tip: A few chunks of fresh or canned pineapple make it taste even more like takeout.
+ahead: 4 | Whisk the sweet-and-sour sauce (ketchup, vinegar, brown sugar, soy sauce, water, 1 tablespoon cornstarch) in a jar
+
+=== Skillet Chicken Parmesan with Spaghetti
+id: skillet-chicken-parm
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop, broiler
+method: skillet, pasta
+season: all
+cuisine: Italian-American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Crisp panko-parmesan chicken cutlets topped with marinara and melted mozzarella, with spaghetti on the side.
+toddler: Cut her chicken and spaghetti into short pieces; it's mild and saucy.
+ing:
+- 1 1/2 lb chicken_breast | 2 large breasts
+- 1 egg
+- 3/4 cup panko
+- 1/2 cup parmesan | grated
+- 1 tsp italian_seasoning
+- 3/4 tsp salt
+- 3 tbsp olive_oil
+- 2 cup marinara
+- 1 cup mozzarella_shredded
+- 8 oz spaghetti
+- ? 1/4 cup basil | torn
+steps:
+1. Bring a large pot of salted water to a boil for the spaghetti. Heat the broiler with a rack 6 inches from the heat.
+2. Slice each breast in half horizontally to make 4 thin cutlets and season with 1/2 teaspoon salt. Beat the egg in a shallow dish. Mix the panko, half the parmesan, the Italian seasoning and the remaining salt in another.
+3. Dip each cutlet in egg, then press into the crumbs. Heat the oil in a large oven-safe skillet over medium-high and cook the cutlets 3–4 minutes per side until golden and 165°F inside.
+4. Meanwhile, cook the spaghetti per the package. Warm the marinara in a small pot and toss all but 3/4 cup with the drained pasta, loosening with a splash of pasta water.
+5. Spoon the reserved marinara over the cutlets, top with the mozzarella and the rest of the parmesan, and broil 2–3 minutes until bubbly and browned. Serve with the spaghetti and basil.
+tip: If the cutlets crowd the pan, cook them in two batches; crowded cutlets steam instead of crisping.
+ahead: 5 | Mix the crumb coating (panko, half the parmesan, Italian seasoning, 1/4 teaspoon salt)
+
+=== Sheet-Pan Chicken Shawarma with Pita
+id: sheetpan-chicken-shawarma
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven
+method: sheet-pan
+season: all
+cuisine: Middle Eastern
+protein: chicken
+spice: 1
+kid: 2
+leftovers: yes
+set: winter-2026
+desc: Warm-spiced chicken thighs and red onion roasted hot, tucked into pitas with cucumber, tomato and a lemony garlic yogurt.
+toddler: The spices are warm, not hot. Chop her chicken small and serve with pita strips and yogurt for dipping.
+ing:
+- 1 1/2 lb chicken_thigh | boneless, skinless, cut into strips
+- 1 red_onion | cut into thin wedges
+- 3 tbsp olive_oil
+- 1 1/2 tsp cumin
+- 1 1/2 tsp paprika
+- 1/2 tsp turmeric
+- 1/2 tsp garlic_powder
+- 1 lemon | zested and juiced
+- 1 tsp salt
+- 3/4 cup greek_yogurt
+- 1 clove garlic | grated
+- 1 cucumber | diced
+- 2 tomato | diced
+- 4 pita | warmed
+- ? 1/4 cup parsley | chopped
+steps:
+1. Heat the oven to 450°F with a rack in the upper third. Line a large sheet pan with parchment.
+2. Toss the chicken and onion with the oil, cumin, paprika, turmeric, garlic powder, lemon zest, half the lemon juice and 3/4 teaspoon salt. Spread in a single layer.
+3. Roast 18–20 minutes, stirring once, until the chicken is browned at the edges and 165°F. For extra char, broil 2 minutes at the end.
+4. Meanwhile, stir the yogurt with the grated garlic, the remaining lemon juice and a pinch of salt. Toss the cucumber and tomato with a pinch of salt.
+5. Warm the pitas in the oven for the last 2 minutes. Fill with chicken, onions, the cucumber salad and yogurt sauce, and sprinkle with parsley.
+tip: Leftover chicken makes a great lunch bowl over greens with the yogurt sauce.
+ahead: 1 | Toss the chicken with the spices, oil, zest and half the lemon juice; refrigerate covered
+ahead: 3 | Stir the garlic-lemon yogurt sauce
+
+=== Shrimp and Sausage Jambalaya Skillet
+id: shrimp-sausage-jambalaya
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, one-pot
+season: winter, fall
+cuisine: Cajun
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: yes
+set: winter-2026
+desc: Smoky sausage, shrimp and rice simmered with onion, celery and pepper in one pan.
+toddler: Mild as written. Chop her shrimp and cut the sausage into small pieces.
+ing:
+- 12 oz kielbasa | sliced into coins (or andouille)
+- 1 lb shrimp | peeled, deveined and thawed
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 2 stalk celery | diced
+- 1 bell_pepper | diced
+- 3 clove garlic | minced
+- 2 tsp smoked_paprika
+- 1 tsp thyme
+- 1 tsp oregano
+- 1/4 tsp red_pepper_flakes
+- 1 cup rice_white | uncooked
+- 1 can diced_tomato
+- 2 cup chicken_broth
+- 1/2 tsp salt
+- ? 2 green_onion | sliced
+steps:
+1. Heat the oil in a large, deep skillet with a lid over medium-high. Add the sausage, onion, celery and pepper and cook 5 minutes, stirring now and then, until the vegetables soften and the sausage browns at the edges.
+2. Stir in the garlic, smoked paprika, thyme, oregano and pepper flakes for 30 seconds, then the rice to coat it.
+3. Add the tomatoes with their juice, the broth and the salt. Bring to a boil, cover and simmer over low 15 minutes without stirring.
+4. Scatter the shrimp over the rice, cover and cook 4–5 minutes until the shrimp are pink and opaque and the rice is tender. If the rice is still firm, add 1/4 cup water and cook 2 minutes more.
+5. Fluff gently, top with green onions and serve.
+tip: For more heat, pass hot sauce at the table so the toddler's portion stays mild.
+
+=== Cod Puttanesca with Crusty Bread
+id: cod-puttanesca
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Italian
+protein: fish
+spice: 1
+kid: 1
+leftovers: no
+set: winter-2026
+desc: Flaky cod gently simmered in a quick, punchy tomato sauce with olives, capers and garlic.
+toddler: The sauce is briny, so give her flakes of cod with a little tomato and bread for dunking, checking for bones.
+ing:
+- 1 1/2 lb cod_fillet | 4 portions, patted dry
+- 3 tbsp olive_oil
+- 4 clove garlic | thinly sliced
+- 1/4 tsp red_pepper_flakes
+- 10 oz cherry_tomato | halved
+- 1 can diced_tomato
+- 1/3 cup kalamata_olives | halved
+- 2 tbsp capers | drained
+- 1/2 tsp oregano
+- 3/4 tsp salt
+- 1 baguette | for serving
+- ? 1/4 cup parsley | chopped
+steps:
+1. Heat the oil in a large skillet over medium. Cook the garlic and pepper flakes 1 minute until the garlic is golden at the edges.
+2. Add the cherry tomatoes and cook 3 minutes until they start to burst. Stir in the diced tomatoes, olives, capers, oregano and 1/4 teaspoon salt and simmer 3 minutes.
+3. Season the cod with the remaining salt. Nestle it into the sauce and spoon some sauce over the top.
+4. Cover and simmer gently 8–10 minutes until the fish is opaque and flakes easily (145°F).
+5. Sprinkle with parsley and serve with torn bread to soak up the sauce.
+tip: Thick cod portions take the full 10 minutes; thin pieces may be done in 6.
+
+=== Mushroom Stroganoff
+id: mushroom-stroganoff
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet, pasta
+season: winter, fall
+cuisine: Eastern European
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+set: winter-2026
+desc: Deeply browned mushrooms in a silky sour cream sauce over buttery egg noodles; hearty without any meat.
+toddler: Chop her mushrooms small and mix them with plenty of noodles and sauce.
+ing:
+- 24 oz mushroom | cremini, sliced
+- 12 oz egg_noodles
+- 3 tbsp butter
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 3 clove garlic | minced
+- 1 tsp thyme
+- 2 tbsp flour
+- 2 cup vegetable_broth
+- 1 tbsp soy_sauce
+- 1 tbsp dijon
+- 3/4 cup sour_cream
+- 3/4 tsp salt
+- 1/2 tsp black_pepper
+- ? 1/4 cup parsley | chopped
+steps:
+1. Bring a large pot of salted water to a boil for the noodles.
+2. Heat 1 tablespoon butter and the oil in a large skillet over medium-high. Add the mushrooms in a single layer (two batches if needed) and cook 7–8 minutes, stirring only now and then, until browned and their liquid has cooked off. Season with 1/2 teaspoon salt.
+3. Add the remaining butter and the onion and cook 3 minutes. Stir in the garlic, thyme and flour and cook 1 minute.
+4. Gradually stir in the broth and soy sauce and simmer 3–4 minutes until thickened. Meanwhile, cook the noodles per the package and drain.
+5. Turn the heat to low and stir in the mustard, sour cream, remaining salt and the pepper (don't let it boil). Serve over the noodles with parsley.
+tip: Don't crowd or stir the mushrooms too early; the browning is where the flavor comes from.
+
+=== Brown-Butter Gnocchi with Butternut Squash and Spinach
+id: butternut-gnocchi
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: winter, fall
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+set: winter-2026
+desc: Pan-crisped gnocchi and sweet butternut squash in nutty brown butter with spinach and parmesan.
+toddler: Cut the gnocchi and squash in half once cooled; they're soft and good finger food.
+ing:
+- 16 oz butternut_squash | pre-cubed
+- 1 pkg gnocchi | shelf-stable
+- 2 tbsp olive_oil
+- 4 tbsp butter
+- 2 clove garlic | minced
+- 1 tsp thyme
+- 4 cup baby_spinach
+- 1/2 cup parmesan | grated
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+- ? 1/8 tsp red_pepper_flakes
+steps:
+1. Heat 1 tablespoon oil in a large nonstick skillet over medium-high. Add the squash in one layer with 1/4 teaspoon salt, cover and cook 8–10 minutes, stirring twice, until tender and browned in spots. Move to a bowl.
+2. Add the remaining oil and the gnocchi straight from the package, breaking apart any that stick. Cook 5–6 minutes, stirring now and then, until golden and slightly puffed. Add to the squash.
+3. Lower the heat to medium and melt the butter. Swirl 2–3 minutes until it smells nutty and the bits at the bottom turn light brown.
+4. Add the garlic and thyme for 30 seconds, then the spinach, and toss until wilted.
+5. Return the squash and gnocchi, season with the remaining salt, the pepper and pepper flakes, and toss. Top with the parmesan.
+tip: Shelf-stable gnocchi go straight into the pan; no boiling needed.
+
+=== Skillet Baked Ziti with Spinach
+id: skillet-baked-ziti
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop, broiler
+method: skillet, pasta
+season: winter, fall
+cuisine: Italian-American
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: The cheesy comfort of baked ziti made in one skillet and finished under the broiler.
+toddler: Cut the pasta in half and cool her portion; it's mild and very toddler-friendly.
+ing:
+- 12 oz penne
+- 1 tbsp olive_oil
+- 2 clove garlic | minced
+- 1 jar marinara | 24 oz
+- 1/2 tsp italian_seasoning
+- 3 cup baby_spinach
+- 1 cup ricotta
+- 1/2 cup parmesan | grated
+- 1/4 tsp salt
+- 1 1/2 cup mozzarella_shredded
+steps:
+1. Cook the penne in boiling salted water 2 minutes less than the package says. Heat the broiler with a rack 6 inches from the heat.
+2. Meanwhile, warm the oil in a large oven-safe skillet over medium and cook the garlic 30 seconds. Add the marinara and Italian seasoning and simmer 3 minutes, then stir in the spinach until wilted.
+3. Drain the pasta, saving 1/2 cup of the water, and stir it into the sauce with a splash of the pasta water.
+4. Mix the ricotta with half the parmesan and the salt and dollop it over the pasta. Scatter the mozzarella and the rest of the parmesan on top.
+5. Broil 3–4 minutes until the cheese is bubbly and browned in spots. Rest 2 minutes before serving.
+tip: No oven-safe skillet? Pour it into a baking dish before topping and broiling.
+ahead: 3 | Mix the ricotta, half the parmesan and the salt
+
+=== White Chicken Chili
+id: white-chicken-chili
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: winter, fall
+cuisine: Tex-Mex
+protein: chicken
+spice: 1
+kid: 2
+leftovers: yes
+set: winter-2026
+desc: A creamy, mild chili with white beans, corn and shredded rotisserie chicken, ready in 25 minutes.
+toddler: Seed the jalapeño well and serve hers with extra cheese and a few crushed tortilla chips.
+ing:
+- 3 cup chicken_rotisserie | shredded
+- 2 can cannellini_beans | drained and rinsed
+- 1 yellow_onion | diced
+- 1 jalapeno | seeded and minced
+- 3 clove garlic | minced
+- 1 tbsp olive_oil
+- 1 1/2 tsp cumin
+- 1 tsp oregano
+- 3 cup chicken_broth
+- 1 cup corn_frozen
+- 4 oz cream_cheese | cubed
+- 1 lime | juiced
+- 1/2 tsp salt
+- ? 1/2 cup cheese_mexican
+- ? 1/4 cup cilantro | chopped
+- ? 2 cup tortilla_chips
+steps:
+1. Heat the oil in a large pot over medium. Cook the onion and jalapeño 4 minutes until soft, then add the garlic, cumin and oregano for 30 seconds.
+2. Add the broth and beans. Mash about a third of the beans against the side of the pot with a spoon to thicken the chili, then bring to a simmer.
+3. Stir in the chicken and corn and simmer 8 minutes.
+4. Turn the heat to low and stir in the cream cheese until melted and creamy. Add the lime juice and salt, then taste and adjust.
+5. Serve topped with cheese, cilantro and crushed tortilla chips.
+tip: It thickens as it sits; loosen leftovers with a splash of broth.
+
+=== Lemon Chicken Orzo Soup
+id: lemon-chicken-orzo-soup
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: winter, fall
+cuisine: Greek-inspired
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Bright, cozy chicken soup with orzo, carrots, spinach and plenty of lemon.
+toddler: Cool her bowl and chop the chicken small; orzo is easy for little ones to eat with a spoon.
+ing:
+- 1 lb chicken_breast | cut into 1/2-inch pieces
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 2 carrot | diced
+- 2 stalk celery | diced
+- 3 clove garlic | minced
+- 1 tsp thyme
+- 8 cup chicken_broth
+- 3/4 cup orzo
+- 3 cup baby_spinach
+- 2 lemon | zested and juiced
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- ? 1/4 cup parmesan | grated
+- ? 1/4 cup parsley | chopped
+steps:
+1. Heat the oil in a large pot over medium. Cook the onion, carrots and celery 5 minutes until softened, then add the garlic and thyme for 30 seconds.
+2. Add the broth and salt, cover and bring to a boil over high.
+3. Stir in the orzo and chicken and simmer 9–10 minutes, stirring now and then so the orzo doesn't stick, until the orzo is tender and the chicken is cooked through (165°F).
+4. Stir in the spinach, lemon zest and juice and the pepper until the spinach wilts.
+5. Taste for salt and serve with parmesan and parsley.
+tip: Orzo keeps soaking up broth, so thin leftovers with a splash of broth or water.
+
+=== Italian Wedding Soup with Turkey Meatballs
+id: italian-wedding-soup
+meal: both
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: soup
+season: winter
+cuisine: Italian
+protein: turkey
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Tender little turkey-parmesan meatballs simmered in a garlicky broth with orzo and kale.
+toddler: Cut the meatballs into quarters and cool; they're soft and good for little fingers.
+ing:
+- 1 lb ground_turkey
+- 1/3 cup panko
+- 1 egg
+- 1/2 cup parmesan | grated
+- 3 clove garlic | minced
+- 1 tsp italian_seasoning
+- 1 tsp salt
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 2 carrot | diced
+- 2 stalk celery | diced
+- 8 cup chicken_broth
+- 1/2 cup orzo
+- 1/2 bunch kale | stems removed, chopped
+- 1/4 tsp black_pepper
+steps:
+1. Heat the oil in a large pot over medium. Cook the onion, carrots and celery 4 minutes, then add 2 cloves of the garlic for 30 seconds. Add the broth and 1/2 teaspoon salt, cover and bring to a boil.
+2. Meanwhile, mix the turkey, panko, egg, half the parmesan, the remaining garlic, the Italian seasoning and remaining salt with your hands just until combined. Roll into 1-inch meatballs (about 30).
+3. Gently drop the meatballs and orzo into the boiling broth. Lower to a simmer and cook 6 minutes, stirring gently now and then.
+4. Add the kale and simmer 4 minutes more, until the orzo is tender and the meatballs reach 165°F.
+5. Season with the pepper and serve with the remaining parmesan.
+tip: Wet your hands with cold water so the meatball mixture doesn't stick while you roll.
+ahead: 1 | Mix and roll the meatballs (step 2); cover and refrigerate
+
+=== Taco Soup
+id: taco-soup
+meal: both
+time: 30
+active: 10
+serves: 6
+equip: stovetop
+method: soup, one-pot
+season: winter, fall
+cuisine: Tex-Mex
+protein: beef
+spice: 1
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: A hearty, mildly spiced beef and bean soup with all the taco toppings.
+toddler: Mild as written. Mash a few of her beans and top with cheese and sour cream to cool it down.
+ing:
+- 1 lb ground_beef
+- 1 yellow_onion | diced
+- 1 tbsp chili_powder
+- 2 tsp cumin
+- 1 tsp garlic_powder
+- 1 tsp oregano
+- 1 can black_beans | drained and rinsed
+- 1 can kidney_beans | drained and rinsed
+- 1 can diced_tomato
+- 1 can tomato_sauce
+- 1 cup corn_frozen
+- 2 cup beef_broth
+- 3/4 tsp salt
+- 1 cup cheese_mexican
+- 1/2 cup sour_cream
+- 2 cup tortilla_chips
+- ? 1 avocado | diced
+- ? 2 green_onion | sliced
+steps:
+1. Brown the beef in a large pot over medium-high 5–6 minutes, breaking it up. Spoon off excess fat. Add the onion and cook 3 minutes.
+2. Stir in the chili powder, cumin, garlic powder and oregano and cook 30 seconds.
+3. Add the beans, diced tomatoes, tomato sauce, corn, broth and salt and bring to a boil.
+4. Lower the heat and simmer 12–15 minutes, stirring now and then, until slightly thickened.
+5. Ladle into bowls and top with cheese, sour cream, crushed tortilla chips, avocado and green onions.
+tip: Taco soup freezes well; freeze leftovers in single portions for quick lunches.
+ahead: 7 | Mix the spice blend (chili powder, cumin, garlic powder, oregano) in a small jar
+
+=== Cheddar Broccoli Potato Soup
+id: cheddar-broccoli-potato-soup
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup
+season: winter
+cuisine: American
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Velvety cheddar soup thick with tender potatoes and little broccoli florets.
+toddler: Cool hers and chop the broccoli small; it's mild, cheesy and easy to spoon.
+ing:
+- 3 tbsp butter
+- 1 yellow_onion | diced
+- 2 carrot | diced
+- 2 clove garlic | minced
+- 1/4 cup flour
+- 3 cup vegetable_broth
+- 1 1/2 cup milk
+- 1 lb baby_potato | cut into 1/2-inch pieces
+- 1 head broccoli | cut into small florets
+- 2 cup cheddar | shredded
+- 1 tsp dijon
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+steps:
+1. Melt the butter in a large pot over medium. Cook the onion and carrots 4 minutes until soft, then add the garlic for 30 seconds.
+2. Sprinkle in the flour and stir 1 minute. Slowly whisk in the broth, then the milk, until smooth.
+3. Add the potatoes and salt, bring to a gentle boil, then simmer 10 minutes, stirring now and then so nothing sticks.
+4. Add the broccoli and simmer 6–8 minutes more until the potatoes are falling-apart tender. Mash some of the potatoes against the side of the pot to thicken the soup.
+5. Turn the heat to low and stir in the cheddar a handful at a time until melted (don't let it boil). Stir in the mustard and pepper and serve.
+tip: Shred the cheddar from a block; pre-shredded cheese can make the soup grainy.
+
+=== Sweet Potato Hash with Fried Eggs
+id: sweet-potato-hash-eggs
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: winter, fall
+cuisine: American
+protein: eggs
+spice: 0
+kid: 2
+leftovers: no
+set: winter-2026
+desc: Crispy sweet potatoes, onion, pepper and kale in one skillet, topped with runny-yolk eggs.
+toddler: Cook her egg all the way through and cut the sweet potatoes into small, soft pieces.
+ing:
+- 1 1/2 lb sweet_potato | cut into 1/2-inch dice
+- 3 tbsp olive_oil
+- 1 yellow_onion | diced
+- 1 bell_pepper | diced
+- 1/2 bunch kale | stems removed, chopped
+- 1 tsp smoked_paprika
+- 1/2 tsp cumin
+- 1 tsp salt
+- 1/4 tsp black_pepper
+- 8 egg
+- ? 1/2 cup feta | crumbled
+- ? 1 tbsp sriracha
+steps:
+1. Toss the sweet potatoes with 2 tablespoons oil and 1/2 teaspoon salt in a large nonstick or cast-iron skillet. Cover and cook over medium-high 8 minutes, stirring once, until starting to soften.
+2. Uncover, add the onion and pepper and cook 6–7 minutes, stirring every couple of minutes, until the potatoes are browned and tender.
+3. Stir in the kale, smoked paprika, cumin and remaining salt and cook 2 minutes until the kale wilts.
+4. Make 8 wells in the hash, drizzle in the remaining oil and crack an egg into each. Season the eggs with the pepper, cover and cook 4–5 minutes until the whites are set and the yolks are as runny as you like.
+5. Sprinkle with feta and serve with sriracha.
+tip: A cast-iron skillet gives the crispiest potatoes.
+ahead: 2 | Dice the sweet potatoes and keep them covered with water in the fridge (drain and pat dry before cooking)
+
+=== Turkey Sloppy Joes
+id: turkey-sloppy-joes
+meal: both
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: all
+cuisine: American
+protein: turkey
+spice: 0
+kid: 3
+leftovers: yes
+set: winter-2026
+desc: Sweet-tangy saucy turkey on toasted buns, with a quick crunchy slaw on the side.
+toddler: Serve hers open-faced and cut into small squares, or spoon it over pasta.
+ing:
+- 1 lb ground_turkey
+- 1 tbsp olive_oil
+- 1 yellow_onion | finely diced
+- 1 bell_pepper | finely diced
+- 2 clove garlic | minced
+- 1 tsp chili_powder
+- 1 can tomato_sauce
+- 1/4 cup ketchup
+- 1 tbsp worcestershire
+- 1 tbsp brown_sugar
+- 1 tsp dijon
+- 1/2 tsp salt
+- 4 burger_bun
+- 3 cup coleslaw_mix
+- 3 tbsp mayo
+- 1 tbsp apple_cider_vinegar
+steps:
+1. Heat the oil in a large skillet over medium-high. Cook the turkey 5–6 minutes, breaking it up, until no longer pink.
+2. Add the onion and pepper and cook 4 minutes until soft, then the garlic and chili powder for 30 seconds.
+3. Stir in the tomato sauce, ketchup, Worcestershire, brown sugar, mustard and salt. Simmer 5–6 minutes until thick enough to mound on a spoon.
+4. Meanwhile, toss the coleslaw mix with the mayo, vinegar and a pinch of salt, and toast the buns.
+5. Pile the turkey onto the buns and serve with the slaw.
+tip: Leftover filling is great over a baked potato or pasta.
+ahead: 4 | Mix the sauce (tomato sauce, ketchup, Worcestershire, brown sugar, mustard) in a jar
+
+=== Lemon-Garlic Shrimp Orzo with Spinach and Feta
+id: shrimp-orzo-feta
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, one-pot
+season: all
+cuisine: Mediterranean
+protein: shrimp
+spice: 0
+kid: 2
+leftovers: yes
+set: winter-2026
+desc: Toasted orzo simmered in garlicky broth, finished with seared shrimp, spinach, lemon and salty feta.
+toddler: Chop her shrimp small and go light on the feta; orzo is easy to scoop.
+ing:
+- 1 lb shrimp | peeled, deveined and thawed
+- 2 tbsp olive_oil
+- 2 tbsp butter
+- 4 clove garlic | minced
+- 1 1/4 cup orzo
+- 2 1/2 cup chicken_broth
+- 4 cup baby_spinach
+- 1 lemon | zested and juiced
+- 1/2 cup feta | crumbled
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+- ? 1/8 tsp red_pepper_flakes
+- ? 1/4 cup parsley | chopped
+steps:
+1. Pat the shrimp dry and season with 1/4 teaspoon salt and the pepper. Heat 1 tablespoon oil in a large skillet over medium-high and sear the shrimp 1–2 minutes per side until just pink. Move to a plate.
+2. Lower the heat to medium. Add the butter, remaining oil and the orzo and toast 2 minutes, stirring, until lightly golden. Add the garlic for 30 seconds.
+3. Pour in the broth and the remaining salt, bring to a boil, then cover and simmer over low 10–12 minutes, stirring once or twice, until the orzo is tender and most of the liquid is absorbed.
+4. Stir in the spinach and the lemon zest and juice until the spinach wilts. Return the shrimp and their juices and warm 1 minute.
+5. Top with the feta, parsley and pepper flakes.
+tip: Leftovers are good cold, like a pasta salad, for lunch the next day.
+
+=== Turkey, Apple and Cheddar Melts
+id: turkey-apple-cheddar-melts
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: sandwich
+season: winter, fall
+cuisine: American
+protein: turkey
+spice: 0
+kid: 3
+leftovers: no
+set: winter-2026
+desc: Golden griddled sandwiches with smoked turkey, sharp cheddar, thin apple slices and a swipe of honey mustard.
+toddler: Skip the mustard on hers and cut the sandwich into strips once it's cool enough to hold.
+ing:
+- 8 slice sandwich_bread
+- 8 oz deli_turkey
+- 1 apple | cored and thinly sliced
+- 8 slice cheddar
+- 2 tbsp dijon
+- 1 tbsp honey
+- 2 tbsp butter | softened
+steps:
+1. Stir the mustard and honey together and spread on 4 slices of bread.
+2. Layer each with turkey, apple slices and 2 slices of cheddar, then top with the remaining bread. Butter the outsides.
+3. Heat a large skillet over medium-low. Cook the sandwiches 3–4 minutes per side, pressing gently with a spatula, until deep golden and the cheese melts. Cover the pan while the first side cooks to help the cheese melt.
+4. Rest 1 minute, then cut and serve.
+tip: Low heat is the trick: the bread browns slowly while the cheese has time to melt.
+
+=== Tuna Melts on English Muffins
+id: tuna-melts
+meal: lunch
+time: 15
+active: 10
+serves: 4
+equip: broiler
+method: sandwich
+season: all
+cuisine: American
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: winter-2026
+desc: Classic lemony tuna salad on toasted English muffins, broiled under melty cheddar.
+toddler: Give her half a muffin cut into small pieces; check the tuna for stray bones.
+ing:
+- 2 can tuna_can | drained
+- 1/3 cup mayo
+- 1 stalk celery | finely diced
+- 1 tsp dijon
+- 1/2 lemon | juiced
+- 1/4 tsp salt
+- 4 english_muffin | split
+- 1 cup cheddar | shredded
+- ? 1 tomato | sliced
+steps:
+1. Heat the broiler with a rack 6 inches from the heat. Arrange the muffin halves cut-side up on a sheet pan and toast under the broiler 1–2 minutes.
+2. Mix the tuna, mayo, celery, mustard, lemon juice and salt, flaking the tuna with a fork.
+3. Spread the tuna over the muffins, top with a tomato slice if using, and cover with the cheddar.
+4. Broil 2–3 minutes until the cheese is bubbling and browned in spots. Cool 1 minute before serving.
+tip: Watch the broiler closely; cheese goes from golden to burnt in under a minute.
+ahead: 2 | Mix the tuna salad (step 2)
+
+=== Ginger Noodle Soup with Soft Eggs
+id: ginger-noodle-soup-eggs
+meal: lunch
+time: 15
+active: 10
+serves: 4
+equip: stovetop
+method: soup
+season: winter
+cuisine: Asian-inspired
+protein: eggs
+spice: 0
+kid: 3
+leftovers: no
+set: winter-2026
+desc: A quick, soothing bowl of gingery broth, noodles, greens and jammy soft-boiled eggs.
+toddler: Cut her noodles short, chop the egg and let the broth cool.
+ing:
+- 6 cup chicken_broth
+- 1 tbsp ginger | grated
+- 2 clove garlic | grated
+- 2 tbsp soy_sauce
+- 1 tsp sesame_oil
+- 6 oz lo_mein
+- 4 cup baby_spinach
+- 4 egg
+- 3 green_onion | sliced
+- ? 1 tsp sriracha
+steps:
+1. Bring a small pot of water to a boil. Lower in the eggs and cook 6 1/2 minutes for jammy yolks, then move them to ice water.
+2. Meanwhile, bring the broth, ginger, garlic and soy sauce to a boil in a large pot and simmer 3 minutes.
+3. Add the noodles and cook per the package, usually 3–4 minutes. Stir in the spinach until wilted, then the sesame oil.
+4. Peel and halve the eggs. Ladle the soup into bowls and top with the eggs, green onions and a few drops of sriracha for the grown-ups.
+tip: For a fully set yolk for the toddler, give her egg 9 minutes.
+ahead: 3 | Soft-boil the eggs (step 1) and refrigerate them in the shell
+
+=== Curried Chicken Salad Wraps
+id: curried-chicken-salad-wraps
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: sandwich
+season: all
+cuisine: American
+protein: chicken
+spice: 0
+kid: 2
+leftovers: yes
+set: winter-2026
+desc: Creamy, gently curried chicken salad with crisp apple, celery and toasted almonds, rolled up in tortillas.
+toddler: The curry powder is mild. Leave the almonds out of hers (a choking risk) and serve the salad with soft tortilla pieces.
+ing:
+- 3 cup chicken_rotisserie | chopped
+- 1/2 cup greek_yogurt
+- 1/4 cup mayo
+- 2 tsp curry_powder
+- 1 tsp honey
+- 1/2 lemon | juiced
+- 1 apple | diced
+- 2 stalk celery | diced
+- 1/3 cup almonds_sliced
+- 1/2 tsp salt
+- 4 tortilla_flour | large
+- 2 cup mixed_greens
+steps:
+1. Toast the almonds in a dry skillet over medium 2–3 minutes, shaking the pan, until golden. Let them cool.
+2. Whisk the yogurt, mayo, curry powder, honey, lemon juice and salt in a large bowl.
+3. Fold in the chicken, apple, celery and almonds.
+4. Lay greens on each tortilla, spoon on the chicken salad, fold in the sides and roll up tightly. Cut in half to serve.
+tip: The salad also makes a good lettuce-cup lunch without the tortillas.
+ahead: 3 | Make the chicken salad (steps 1–3) and refrigerate it
+
+=== Pizza Quesadillas
+id: pizza-quesadillas
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Italian-American
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+set: winter-2026
+desc: Crisp tortillas stuffed with mozzarella and pepperoni, with warm marinara for dipping.
+toddler: Cut hers into thin strips once it's cool, and keep the pepperoni pieces small.
+ing:
+- 8 tortilla_flour
+- 2 cup mozzarella_shredded
+- 3 oz pepperoni
+- 1/2 tsp italian_seasoning
+- 1 cup marinara
+- 1 tbsp butter
+steps:
+1. Lay out 4 tortillas. Sprinkle each with 1/4 cup mozzarella, a layer of pepperoni, a pinch of Italian seasoning and another 1/4 cup cheese. Top with the remaining tortillas.
+2. Melt a little butter in a large skillet over medium. Cook one quesadilla at a time 2–3 minutes per side, pressing gently, until golden and the cheese melts.
+3. Meanwhile, warm the marinara in a small pot or the microwave.
+4. Cut into wedges and serve with the marinara for dipping.
+tip: Keep finished quesadillas warm on a sheet pan in a 200°F oven while you cook the rest.
+
+=== Spinach and Feta Egg Wraps
+id: spinach-feta-egg-wraps
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: all
+cuisine: Greek-inspired
+protein: eggs
+spice: 0
+kid: 3
+leftovers: no
+set: winter-2026
+desc: Soft-scrambled eggs with wilted spinach, feta and cherry tomatoes, wrapped in warm tortillas.
+toddler: Serve her eggs with a little tortilla on the side and the tomatoes quartered.
+ing:
+- 8 egg
+- 2 tbsp milk
+- 1/4 tsp salt
+- 1 tbsp butter
+- 3 cup baby_spinach
+- 1 cup cherry_tomato | quartered
+- 1/2 cup feta | crumbled
+- 4 tortilla_flour | large
+- ? 1 tbsp sriracha
+steps:
+1. Whisk the eggs, milk and salt in a bowl.
+2. Melt the butter in a large nonstick skillet over medium. Add the spinach and cook 1 minute until wilted.
+3. Pour in the eggs and stir slowly with a spatula 2–3 minutes until softly set. Fold in the tomatoes and feta and take the pan off the heat.
+4. Warm the tortillas in a dry skillet or the microwave. Divide the eggs among them, roll up and serve with sriracha.
+tip: Pull the eggs off the heat while they still look a little wet; they finish cooking on their own.

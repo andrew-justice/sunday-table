@@ -21,6 +21,10 @@ export function loadState() {
   const merged = { ...d, ...st, settings: { ...d.settings, ...(st.settings || {}) } };
   merged.settings.meals = { lunch: { ...d.settings.meals.lunch, ...(st.settings?.meals?.lunch || {}) }, dinner: { ...d.settings.meals.dinner, ...(st.settings?.meals?.dinner || {}) } };
   merged.settings.kitchen = { ...d.settings.kitchen, ...(st.settings?.kitchen || {}) };
+  merged.settings.prep = { ...d.settings.prep, ...(st.settings?.prep || {}) };
+  merged.ratings = st.ratings || {};
+  merged.spend = st.spend || [];
+  merged.prepDone = st.prepDone || {};
   merged.pantry = { items: {}, staples: {}, ...(st.pantry || {}) };
   merged.list = { extra: [], checked: {}, ...(st.list || {}) };
   merged.sync = { ...d.sync, ...(st.sync || {}) };

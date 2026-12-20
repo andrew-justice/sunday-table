@@ -35,6 +35,7 @@ steps:
 5. Add the remaining oil, garlic and ginger and stir 30 seconds. Pour in the sauce and simmer 1–2 minutes until thickened.
 6. Return the beef and broccoli and toss to coat. Serve over rice.
 tip: Freeze the steak for 15 minutes before slicing to make paper-thin cuts easy.
+ahead: 4 | Whisk the sauce (soy sauce, brown sugar, hoisin, sesame oil, water) in a jar
 
 === Weeknight Ground Beef Tacos
 id: ground-beef-tacos
@@ -112,6 +113,7 @@ steps:
 3. Brown the beef in a large skillet over medium-high for 6–7 minutes, breaking it up, until cooked through. Drain excess fat.
 4. Add the garlic and ginger and cook 1 minute. Stir in the soy sauce, brown sugar, sesame oil and pepper flakes and simmer 2 minutes until glossy.
 5. Serve the beef over rice with the cucumbers, carrot, green onions and sesame seeds.
+ahead: 4 | Quick-pickle the cucumber (step 2)
 
 === 30-Minute Spaghetti Bolognese
 id: quick-bolognese
@@ -187,6 +189,7 @@ steps:
 4. Put 2–3 beef balls in the pan and smash each flat with a sturdy spatula. Season with salt and pepper. Cook 2–3 minutes without moving until deeply browned at the edges.
 5. Scrape and flip, top half the patties with cheese, cook 1 minute more until cooked through (160°F), then stack two patties together. Repeat with the rest.
 6. Build burgers with sauce, lettuce, tomato and onion. Serve with the slaw.
+ahead: 5 | Stir the mayo and ketchup into burger sauce
 
 === Pork Chops with Skillet Apples
 id: pork-chops-apples
@@ -258,6 +261,7 @@ steps:
 4. Toss the green beans onto the sheet pan with the potatoes. Move the skillet with the pork into the oven too.
 5. Roast 12–15 minutes until the pork reaches 145°F and the potatoes and beans are tender.
 6. Rest the pork 5 minutes, then slice into medallions and serve with the vegetables.
+ahead: 7 | Mix the spice rub (smoked paprika, garlic powder, brown sugar, pepper, salt) in a small jar
 
 === Sausage, White Bean and Kale Skillet
 id: sausage-white-bean-kale

@@ -68,6 +68,7 @@ steps:
 4. Bake 12–14 minutes until the salmon flakes and reaches 145°F. Spoon the remaining glaze over the fillets and broil 1–2 minutes to caramelize, watching closely.
 5. Meanwhile, steam the broccoli in a covered pot with 1 inch of water for 4–5 minutes until tender.
 6. Serve salmon over rice with broccoli, topped with green onion and sesame seeds.
+ahead: 4 | Whisk the glaze (soy sauce, honey, vinegar, garlic, ginger, sesame oil) in a jar
 
 === Shrimp Tacos with Lime Slaw
 id: shrimp-tacos
@@ -104,6 +105,7 @@ steps:
 3. Heat the oil in a large skillet over medium-high. Cook the shrimp in one layer 1–2 minutes per side until pink and just opaque. Squeeze half of the second lime over them.
 4. Warm the tortillas in a dry skillet 30 seconds per side.
 5. Fill the tortillas with shrimp, slaw and avocado. Serve with the remaining lime wedges and cilantro.
+ahead: 3 | Stir the sour cream, lime juice and salt for the slaw dressing (toss it with the slaw on the night)
 
 === Garlic-Butter Shrimp Scampi Pasta
 id: shrimp-scampi
@@ -246,6 +248,8 @@ steps:
 3. Stir the yogurt, dill, half the lemon juice and a pinch of salt for the sauce.
 4. Toss the greens with the remaining oil, vinegar and the rest of the lemon juice.
 5. Serve the cakes with the sauce and salad.
+ahead: 1 | Mix and shape the salmon cakes; cover and refrigerate
+ahead: 3 | Stir the lemon-dill yogurt sauce
 
 === Black Bean and Sweet Potato Tacos
 id: sweet-potato-black-bean-tacos
@@ -601,6 +605,7 @@ steps:
 2. Shape into 4 patties about 3/4 inch thick. If time allows, chill 5 minutes to firm up.
 3. Heat the oil in a large nonstick skillet over medium. Cook the patties 4–5 minutes per side until crisp and heated through. Add cheese for the last minute and cover to melt.
 4. Serve on toasted buns with avocado, tomato and lettuce.
+ahead: 1 | Mix and shape the patties; refrigerate between sheets of parchment
 
 === Stovetop Mac and Cheese with Broccoli
 id: stovetop-mac-cheese
@@ -674,6 +679,7 @@ steps:
 3. Pat the tofu very dry, then toss with the cornstarch and salt. Heat 1 1/2 tablespoons oil in a large nonstick skillet over medium-high and cook the tofu 8–10 minutes, turning, until crisp on most sides. Move to a plate.
 4. Add the remaining oil, broccoli, pepper and carrot plus 2 tablespoons water. Cover and cook 3 minutes, then uncover and stir-fry 2 minutes until crisp-tender.
 5. Return the tofu, pour in the sauce and toss 1 minute until glossy. Serve over rice.
+ahead: 5 | Whisk the peanut sauce until smooth; loosen it with warm water before using
 
 === Spinach and Cheddar Frittata
 id: spinach-cheddar-frittata

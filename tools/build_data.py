@@ -189,6 +189,10 @@ def main():
         out.update({"active": r.get("active", r["time"]), "cuisine": r.get("cuisine", ""),
                     "spice": r.get("spice", 0), "kid": r.get("kid", 2), "leftovers": r.get("leftovers", False),
                     "ing": ings, "steps": r["steps"], "tip": r.get("tip", ""), "nut": per, "src": "Sunday Table"})
+        if r.get("ahead"):
+            out["ahead"] = r["ahead"]
+        if r.get("set"):
+            out["set"] = r["set"]
         rec_out.append(out)
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)

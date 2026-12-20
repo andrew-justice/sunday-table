@@ -63,6 +63,10 @@ def parse_file(path):
                 mode = "steps"; continue
             if ln.startswith("tip:"):
                 r["tip"] = ln[4:].strip(); mode = None; continue
+            if ln.startswith("ahead:"):
+                d, t = [x.strip() for x in ln[6:].split("|", 1)]
+                r.setdefault("ahead", []).append({"d": int(d), "t": t})
+                mode = None; continue
             if mode == "ing" and ln.lstrip().startswith(("-", "?")) :
                 body = ln.lstrip()
                 if body.startswith("- "):

@@ -7,6 +7,8 @@ import { renderSettings, applyTheme } from './settings-view.js';
 import * as Sync from './sync.js';
 import { hasAI, freshIdea } from './ai.js';
 import { fromAIRecipe, finalizeRecipe } from './importer.js';
+import { renderPrep, prepCardHtml } from './prep-view.js';
+import { spendingHtml } from './receipts.js';
 
 const TABS = {
   planner: [['week', 'Week', 'calendar-days'], ['recipes', 'Recipes', 'book-open'], ['list', 'List', 'list-checks'], ['pantry', 'Pantry', 'refrigerator'], ['settings', 'Settings', 'settings']],
@@ -58,7 +60,7 @@ function rolloverWeek() {
   if (!wk) return;
   const end = C.addDays(C.parseISO(wk.start), 7);
   if (new Date() >= end) {
-    S.state.history = [...(S.state.history || []), { start: wk.start, rids: wk.slots.map((x) => x.rid).filter(Boolean) }].slice(-8);
+    S.state.history = [...(S.state.history || []), { start: wk.start, rids: wk.slots.map((x) => x.rid).filter(Boolean), planned: wk.plannedCost ?? null }].slice(-12);
     S.state.week = null;
     S.state.list.extra = [];
     S.state.list.checked = {};
@@ -85,6 +87,7 @@ function render() {
   let html = '';
   try {
     if (r.tab === 'recipe' && r.id) html = renderRecipe(r.id, r.params);
+    else if (r.tab === 'prep') html = renderPrep();
     else if (r.tab === 'recipes') html = renderRecipes(r.params);
     else if (r.tab === 'list') html = st.role === 'viewer' ? viewerListHtml() : listHtml();
     else if (r.tab === 'pantry' && st.role === 'planner') html = renderPantry();
@@ -101,7 +104,7 @@ function renderTabs(role) {
   const t = $('#tabs');
   if (!role) { t.innerHTML = ''; document.querySelector('.tabs').hidden = true; return; }
   document.querySelector('.tabs').hidden = false;
-  const cur = S.route.tab === 'recipe' ? 'recipes' : S.route.tab;
+  const cur = S.route.tab === 'recipe' ? 'recipes' : S.route.tab === 'prep' ? 'week' : S.route.tab;
   const listCount = role === 'planner' && S.state.week ? openLineCount() : 0;
   t.innerHTML = TABS[role].map(([k, label, ic]) => `<button class="tab" data-act="tab" data-tab="${k}" ${cur === k ? 'aria-current="page"' : ''}>${icon(ic)}<span>${label}</span>${k === 'list' && listCount ? `<span class="badge">${listCount}</span>` : ''}</button>`).join('');
 }
@@ -196,13 +199,14 @@ function weekHtml() {
   const todayIdx = Math.floor((Date.now() - C.parseISO(wk.start).getTime()) / 864e5);
   let html = `<div class="page-head"><h1>Week of ${esc(C.fmtDay(C.parseISO(wk.start)))}</h1>
     <div class="kicker">${esc(C.weekLabel(wk.start))}${saleMeals ? `, ${plural(saleMeals, 'meal uses', 'meals use')} sale items` : ''}</div></div>
-    ${ruler(cost, s.budget)}`;
+    ${ruler(cost, s.budget, C.spentFor(st, wk.start))}`;
   if (cost > s.budget + 0.5 && !locked) {
     html += `<div class="banner warn">${icon('circle-alert')}<div>This plan is ${C.money(cost - s.budget)} over budget. Swap a meal, turn on leftover lunches, or <button class="btn ghost small" data-act="cheapest">see the lowest possible cost</button>.</div></div>`;
   }
   if (locked) {
     html += `<div class="banner">${icon('lock')}<div><b>Week locked.</b> The shopping list is ready${st.sync.lastPublished ? ' and shared with the family' : ''}. Tap a meal for the recipe, or mark it cooked to update the pantry.</div></div>
-      <div class="week-actions"><button class="btn primary" data-act="tab" data-tab="list">${icon('list-checks')} Open shopping list</button><button class="btn" data-act="unlock">${icon('lock-open')} Unlock to edit</button></div>`;
+      <div class="week-actions"><button class="btn primary" data-act="tab" data-tab="list">${icon('list-checks')} Open shopping list</button><button class="btn" data-act="unlock">${icon('lock-open')} Unlock to edit</button></div>
+      ${prepCardHtml()}`;
   } else {
     html += `<div class="week-actions"><button class="btn primary" data-act="lock">${icon('lock')} Lock week and make list</button><button class="btn" data-act="replan">${icon('refresh-cw')} Re-plan</button></div>
       <p class="hint">Swap anything you're not in the mood for. Pinned meals stay put when you re-plan.</p>`;
@@ -212,18 +216,18 @@ function weekHtml() {
     if (!daySlots.length) continue;
     const d = C.addDays(C.parseISO(wk.start), i);
     html += `<section class="day ${i === todayIdx ? 'today' : ''}"><div class="day-date"><b>${C.DAYS[d.getDay()]}</b><span>${d.getDate()}</span></div><div class="meals">`;
-    for (const sl of daySlots) html += mealCard(sl, slots, locked);
+    for (const sl of daySlots) html += mealCard(sl, slots, locked, i <= todayIdx);
     html += `</div></section>`;
   }
   return html;
 }
 
-function ruler(cost, budget) {
-  const max = Math.max(budget * 1.2, cost * 1.05, 1);
+function ruler(cost, budget, spent = 0) {
+  const max = Math.max(budget * 1.2, cost * 1.05, spent * 1.05, 1);
   const over = cost > budget + 0.5;
-  return `<div class="ruler ${over ? 'over' : ''}" role="img" aria-label="Planned ${C.money(cost)} of ${C.money(budget)} budget">
-    <div class="ruler-track"><div class="ruler-fill" style="width:${Math.min(100, cost / max * 100).toFixed(1)}%"></div><div class="ruler-ticks"></div><div class="ruler-mark" style="left:${(budget / max * 100).toFixed(1)}%"></div></div>
-    <div class="ruler-labels"><span>Planned <strong class="num">${C.money(cost)}</strong></span><span class="muted">Budget ${C.money(budget)}</span></div></div>`;
+  return `<div class="ruler ${over ? 'over' : ''}" role="img" aria-label="Planned ${C.money(cost)} of ${C.money(budget)} budget${spent ? `, ${C.money(spent)} spent` : ''}">
+    <div class="ruler-track"><div class="ruler-fill" style="width:${Math.min(100, cost / max * 100).toFixed(1)}%"></div>${spent ? `<div class="ruler-spent-bar" style="width:${Math.min(100, spent / max * 100).toFixed(1)}%"></div>` : ''}<div class="ruler-ticks"></div><div class="ruler-mark" style="left:${(budget / max * 100).toFixed(1)}%"></div></div>
+    <div class="ruler-labels"><span>Planned <strong class="num">${C.money(cost)}</strong></span>${spent ? `<span>Spent <strong class="num">${C.money(spent)}</strong></span>` : ''}<span class="muted">Budget ${C.money(budget)}</span></div></div>`;
 }
 
 function dealsLine() {
@@ -239,7 +243,7 @@ export function recipeHasDeal(r) {
   return r.ing.some((ing) => { const it = S.ctx.items.get(ing.k); if (!it || it.staple) return false; const d = C.dealFor(it, S.ctx, S.state); return d && d.confirmed && (d.factor < 0.99 || d.multi); });
 }
 
-function mealCard(sl, slots, locked) {
+function mealCard(sl, slots, locked, past = false) {
   const label = sl.meal === 'lunch' ? 'Lunch' : 'Dinner';
   if (sl.leftoverOf) {
     const r = S.ctx.recipes.get(C.effRid(sl, slots));
@@ -267,8 +271,59 @@ function mealCard(sl, slots, locked) {
     <div class="meal-tools">
       ${locked ? '' : `<button class="icon-btn" data-act="swap" data-id="${sl.id}" aria-label="Swap ${label.toLowerCase()}">${icon('shuffle')}</button>`}
       <button class="icon-btn" data-act="slot-menu" data-id="${sl.id}" aria-label="Options for ${label.toLowerCase()}">${icon('sliders-horizontal')}</button>
-    </div></div>`;
+    </div>${locked && past ? rateRow(sl, r) : ''}</div>`;
 }
+
+// ---------------- ratings ----------------
+const rateEditing = new Set();
+function kidName() { return S.state.settings.kidName?.trim() || 'the toddler'; }
+function rateRow(sl, r) {
+  const st = S.state, rt = sl.rating;
+  const kid = kidName();
+  if (rt && !rateEditing.has(sl.id)) {
+    const kidDone = rt.k === true || rt.k === false || rt.ks || !st.settings.toddler;
+    if (kidDone) {
+      const kidTxt = rt.k === true ? `, ${kid} ate it` : rt.k === false ? `, ${kid} passed` : '';
+      return `<div class="rate done">${icon(rt.s === 2 ? 'heart' : rt.s === -1 ? 'thumbs-down' : 'check')}<span>${esc(C.RATING_LABEL[rt.s] + kidTxt)}</span><button class="btn ghost small" data-act="rate-edit" data-id="${sl.id}" aria-label="Change rating for ${esc(r.name)}">Change</button></div>`;
+    }
+    return `<div class="rate"><span class="rate-q">${esc(C.RATING_LABEL[rt.s])}. Did ${esc(kid)} eat it?</span><div class="rate-btns">
+      <button data-act="rate-kid" data-id="${sl.id}" data-k="1">Yes</button><button data-act="rate-kid" data-id="${sl.id}" data-k="0">Not really</button><button data-act="rate-kid" data-id="${sl.id}" data-k="">Skip</button></div></div>`;
+  }
+  return `<div class="rate"><span class="rate-q">How was it?</span><div class="rate-btns" role="group" aria-label="Rate ${esc(r.name)}">
+    <button data-act="rate" data-id="${sl.id}" data-s="2">${icon('heart')} Loved it</button><button data-act="rate" data-id="${sl.id}" data-s="1">Fine</button><button data-act="rate" data-id="${sl.id}" data-s="-1">${icon('thumbs-down')} Not again</button></div></div>`;
+}
+on('rate', (el) => {
+  const st = S.state, wk = st.week;
+  const sl = wk?.slots.find((x) => x.id === el.dataset.id);
+  if (!sl || !sl.rid) return;
+  const s = +el.dataset.s;
+  const prev = sl.rating ? { ...sl.rating } : null;
+  const prevNever = !!st.never[sl.rid];
+  const rt = { s, k: prev?.k ?? null, ks: prev?.ks, d: C.isoDate(new Date()), setNever: prev?.setNever };
+  if (s === -1 && !prevNever) { st.never[sl.rid] = true; rt.setNever = true; }
+  if (s !== -1 && prev?.setNever) { delete st.never[sl.rid]; rt.setNever = false; }
+  sl.rating = rt;
+  rateEditing.delete(sl.id);
+  C.rateMeal(st, sl.rid, { w: wk.start, slot: sl.id, d: rt.d, s, k: rt.k });
+  commit();
+  const name = S.ctx.recipes.get(sl.rid)?.name || 'that one';
+  if (s === -1) {
+    toast(`Won't suggest ${name} again.`, { label: 'Undo', fn: () => {
+      if (prev) { sl.rating = prev; C.rateMeal(st, sl.rid, { w: wk.start, slot: sl.id, d: prev.d, s: prev.s, k: prev.k ?? null }); } else { delete sl.rating; C.unrateMeal(st, sl.rid, wk.start, sl.id); }
+      if (prevNever) st.never[sl.rid] = true; else delete st.never[sl.rid];
+      commit();
+    } });
+  } else if (s === 2 && prev?.s !== 2) toast(`Noted. ${name} will come up more often.`);
+});
+on('rate-kid', (el) => {
+  const wk = S.state.week;
+  const sl = wk?.slots.find((x) => x.id === el.dataset.id);
+  if (!sl?.rating) return;
+  if (el.dataset.k === '') { sl.rating.k = null; sl.rating.ks = 1; } else { sl.rating.k = el.dataset.k === '1'; delete sl.rating.ks; }
+  C.rateMeal(S.state, sl.rid, { w: wk.start, slot: sl.id, k: sl.rating.k });
+  commit();
+});
+on('rate-edit', (el) => { rateEditing.add(el.dataset.id); render(); });
 
 function planWeek(keepPinned = false) {
   const v = $('#view');
@@ -305,11 +360,12 @@ on('lock', () => {
   if (wk.slots.some((x) => !x.rid && !x.leftoverOf && !x.skip)) { /* empty slots are fine */ }
   wk.status = 'locked';
   wk.lockedAt = new Date().toISOString();
+  wk.plannedCost = C.round2(currentList().checkout);
   commit();
   toast('Week locked. Your shopping list is ready.', { label: 'Open list', fn: () => go('#/list') });
   if (S.state.sync.token && S.state.sync.passcode) publishNow(true);
 });
-on('unlock', () => { S.state.week.status = 'draft'; commit(); });
+on('unlock', () => { S.state.week.status = 'draft'; delete S.state.week.plannedCost; commit(); });
 
 on('open-slot', (el) => {
   const wk = S.state.week; if (!wk) return;
@@ -426,6 +482,7 @@ function listHtml() {
   if (covered.length) html += `<details class="fold"><summary>Already in your pantry (${covered.length})</summary><ul class="lines">${covered.map((l) => `<li class="line"><span class="no">#${l.it.no}</span><span></span><span class="what"><b>${esc(l.it.name)}</b><small>Need ${esc(C.gramsText(l.it, l.need))}, have ${esc(C.gramsText(l.it, l.have))}</small></span><span></span></li>`).join('')}</ul></details>`;
   if (L.staplesUsed.length) html += `<details class="fold"><summary>Staples you're assumed to have (${L.staplesUsed.length})</summary><p class="hint">Tap one you're out of and it moves onto the list.</p><div class="chips">${L.staplesUsed.map((s) => { const it = S.ctx.items.get(s.key); return `<button class="chip-btn" data-act="staple-out" data-key="${s.key}">#${it.no} ${esc(it.name)}</button>`; }).join('')}</div></details>`;
   if (buy.some((l) => st.list.checked[C.lineId(l)])) html += `<div class="row-actions"><button class="btn primary block" data-act="bought">${icon('circle-check')} Put checked items in the pantry</button></div>`;
+  html += spendingHtml(L.checkout);
   return html;
 }
 
@@ -662,7 +719,7 @@ on('extra-save', (el) => { const ex = S.state.list.extra.find((x) => x.id === el
 function viewerWeekHtml() {
   const f = S.family;
   if (!f) return `<div class="empty"><h2>Waiting for the plan</h2><p>Enter the family passcode to see this week's meals from the planner's phone.</p><button class="btn primary" data-act="passcode">${icon('key')} Enter passcode</button></div>`;
-  let html = `<div class="page-head"><h1>Week of ${esc(C.fmtDay(C.parseISO(f.week.start)))}</h1><div class="kicker">${esc(C.weekLabel(f.week.start))}, updated ${esc(timeAgo(f.publishedAt))}</div></div>`;
+  let html = `<div class="page-head"><h1>Week of ${esc(C.fmtDay(C.parseISO(f.week.start)))}</h1><div class="kicker">${esc(C.weekLabel(f.week.start))}, updated ${esc(timeAgo(f.publishedAt))}</div></div>${prepCardHtml()}`;
   const todayIdx = Math.floor((Date.now() - C.parseISO(f.week.start).getTime()) / 864e5);
   for (let i = 0; i < 7; i++) {
     const ds = f.week.slots.filter((x) => x.day === i);
