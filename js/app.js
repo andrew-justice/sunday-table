@@ -49,9 +49,15 @@ async function loadBase() {
 }
 
 function registerSW() {
-  if ('serviceWorker' in navigator && location.protocol === 'https:') {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
-  }
+  if (!('serviceWorker' in navigator) || location.protocol !== 'https:') return;
+  const hadWorker = !!navigator.serviceWorker.controller;
+  let told = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadWorker || told) return; // first install: nothing to reload
+    told = true;
+    toast('Sunday Table was updated.', { label: 'Reload', fn: () => location.reload() });
+  });
+  navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 
 // archive a finished week so it informs variety next time

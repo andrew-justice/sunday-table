@@ -1,5 +1,5 @@
 // Sunday Table service worker: works offline after the first visit.
-const VERSION = '2026-12-20.2';
+const VERSION = '2026-12-20.3';
 const CACHE = `sunday-table-${VERSION}`;
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
@@ -14,7 +14,8 @@ const SHELL = [
 const FRESH = ['data/deals.json', 'data/prices.json', 'data/family.enc'];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // cache: 'reload' skips the browser's HTTP cache so a new version never precaches old files
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('sunday-table-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
