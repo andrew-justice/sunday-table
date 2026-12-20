@@ -1,5 +1,5 @@
 // Sunday Table service worker: works offline after the first visit.
-const VERSION = '2026-12-20.3';
+const VERSION = '2026-12-20.4';
 const CACHE = `sunday-table-${VERSION}`;
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',

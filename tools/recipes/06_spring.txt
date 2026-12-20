@@ -1,0 +1,762 @@
+=== Lemon-Herb Chicken with Asparagus and Orzo
+id: lemon-chicken-asparagus-orzo
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, one-pot
+season: spring
+cuisine: Mediterranean
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: spring-2027
+desc: Golden chicken and tender orzo cooked in one pan with asparagus, lemon and parmesan.
+toddler: Chop her chicken and asparagus tips small; the lemony orzo is easy to eat with a spoon.
+ing:
+- 1 1/4 lb chicken_breast | cut into 1-inch pieces
+- 1 tbsp olive_oil
+- 1 tbsp butter
+- 1 shallot | minced
+- 2 clove garlic | minced
+- 1 tsp thyme
+- 1 1/4 cup orzo
+- 3 cup chicken_broth
+- 1 bunch asparagus | trimmed, cut into 1-inch pieces
+- 1 lemon | zested and juiced
+- 1/2 cup parmesan | grated
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- ? 1/4 cup parsley | chopped
+steps:
+1. Season the chicken with the salt, thyme and pepper. Heat the oil in a large, deep skillet over medium-high and brown the chicken 4–5 minutes, turning once. Move to a plate; it finishes cooking later.
+2. Lower the heat to medium, add the butter and shallot and cook 1 minute. Stir in the orzo and garlic and toast 1–2 minutes until the orzo smells nutty.
+3. Add the broth, bring to a boil, then cover and simmer 8 minutes, stirring once or twice.
+4. Stir in the asparagus and chicken, cover and cook 4–5 minutes more until the orzo is tender, the asparagus is bright green and the chicken reaches 165°F.
+5. Off the heat, stir in the lemon zest and juice and the parmesan. Loosen with a splash of broth or water if it's thick, and top with parsley.
+tip: Thin asparagus needs only 3 minutes; thick spears need the full 5.
+
+=== Spring Pea and Ricotta Pasta with Mint
+id: pea-ricotta-pasta
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: pasta
+season: spring
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+set: spring-2027
+desc: Sweet peas, creamy lemon ricotta and fresh mint tossed with pasta in about 20 minutes.
+toddler: Mild and creamy; cut the pasta small and mash a few peas so they're easy to eat.
+ing:
+- 12 oz pasta_short | orecchiette or shells
+- 2 cup peas_frozen
+- 1 cup ricotta
+- 1/2 cup parmesan | grated
+- 1 lemon | zested and juiced
+- 2 tbsp butter
+- 1 clove garlic | minced
+- 1/2 cup mint | chopped
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- ? 1/4 tsp red_pepper_flakes
+steps:
+1. Cook the pasta in a large pot of boiling salted water, adding the peas for the last 2 minutes. Scoop out 1 cup of the pasta water, then drain.
+2. Meanwhile, stir the ricotta, half the parmesan, the lemon zest, salt and pepper together in a big bowl.
+3. Melt the butter in the empty pot over medium-low and cook the garlic 30 seconds.
+4. Return the pasta and peas, add the ricotta mixture and 1/2 cup of the pasta water, and toss until creamy, adding more water as needed.
+5. Stir in the lemon juice and most of the mint. Serve with the remaining parmesan and mint and the pepper flakes.
+tip: Frozen peas are picked at peak sweetness, so they're often better than fresh ones.
+ahead: 3 | Stir the ricotta, half the parmesan, lemon zest, salt and pepper together
+
+=== Salmon with Lemon-Dill Yogurt and Smashed Potatoes
+id: salmon-smashed-potatoes
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: oven, microwave
+method: sheet-pan
+season: spring
+cuisine: American
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: spring-2027
+desc: Crispy smashed potatoes and roasted salmon on one pan, with a cool lemon-dill yogurt sauce and greens.
+toddler: Flake her salmon and check for bones; the soft potato centers are good for little hands.
+ing:
+- 1 1/2 lb salmon_fillet | 4 portions
+- 1 1/2 lb baby_potato | halved if large
+- 3 tbsp olive_oil
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 tsp garlic_powder
+- 3/4 cup greek_yogurt
+- 1 lemon | zested and juiced
+- 1 tsp dill_dried
+- 1 clove garlic | grated
+- 4 cup mixed_greens
+steps:
+1. Heat the oven to 450°F. Put the potatoes in a microwave-safe bowl with 2 tablespoons water, cover and microwave 7–9 minutes until tender when poked.
+2. Oil a sheet pan with 2 tablespoons oil. Spread the potatoes out and press each flat with the bottom of a glass. Brush with the remaining oil and sprinkle with 1/2 teaspoon salt and the garlic powder. Roast 8 minutes.
+3. Season the salmon with the remaining salt and the pepper. Add it to the pan and roast 10–12 minutes until it flakes easily (125–130°F) and the potato edges are crisp.
+4. Meanwhile, stir the yogurt with the lemon zest, half the lemon juice, the dill, grated garlic and a pinch of salt.
+5. Toss the greens with the rest of the lemon juice. Serve the salmon and potatoes with the sauce and greens.
+tip: Press the potatoes thin; more edges means more crunch.
+ahead: 3 | Stir the lemon-dill yogurt sauce
+
+=== Spring Vegetable Fried Rice with Eggs
+id: spring-veg-fried-rice
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop, microwave
+method: stir-fry, skillet
+season: spring
+cuisine: Asian-inspired
+protein: eggs
+spice: 0
+kid: 3
+leftovers: yes
+set: spring-2027
+desc: Asparagus, snap peas and peas stir-fried with rice, scrambled eggs, ginger and soy.
+toddler: Cut the asparagus and snap peas small; the rice and egg are easy toddler food.
+ing:
+- 4 cup rice_frozen | or cold leftover rice
+- 4 egg | beaten
+- 2 tbsp vegetable_oil
+- 1/2 bunch asparagus | trimmed, cut into 1/2-inch pieces
+- 1 cup snap_peas | trimmed and halved
+- 1 cup peas_frozen
+- 4 green_onion | sliced, whites and greens separated
+- 2 clove garlic | minced
+- 1 tbsp ginger | grated
+- 3 tbsp soy_sauce
+- 1 tsp sesame_oil
+- ? 1 tsp sriracha
+steps:
+1. Heat the rice according to the package (or use cold leftover rice) and spread it out so the steam escapes.
+2. Heat 1 tablespoon oil in a large nonstick skillet over medium-high. Scramble the eggs until just set, then move to a plate.
+3. Add the remaining oil, the asparagus and snap peas and stir-fry 3 minutes until bright green. Add the peas, green onion whites, garlic and ginger and cook 1 minute.
+4. Add the rice and soy sauce and stir-fry 3–4 minutes, pressing the rice against the pan so some bits crisp.
+5. Fold in the eggs, sesame oil and green onion tops. Pass sriracha for the grown-ups.
+tip: Cold, day-old rice fries best; freshly cooked rice turns sticky.
+
+=== Garlic Shrimp with Asparagus and Lemon Rice
+id: garlic-shrimp-asparagus
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: skillet
+season: spring
+cuisine: American
+protein: shrimp
+spice: 0
+kid: 2
+leftovers: no
+set: spring-2027
+desc: Buttery garlic shrimp and crisp-tender asparagus spooned over bright lemon rice.
+toddler: Chop her shrimp small and serve it with plenty of the lemony rice.
+ing:
+- 1 1/2 cup rice_white
+- 1 lb shrimp | peeled, deveined and thawed
+- 1 bunch asparagus | trimmed, cut into 2-inch pieces
+- 2 tbsp olive_oil
+- 2 tbsp butter
+- 4 clove garlic | minced
+- 1/4 cup chicken_broth
+- 1 lemon | zested and juiced
+- 3/4 tsp salt
+- 1/4 tsp red_pepper_flakes
+- ? 1/4 cup parsley | chopped
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water and 1/4 teaspoon salt, covered, 15 minutes. Rest 5 minutes and fluff in the lemon zest.
+2. Heat 1 tablespoon oil in a large skillet over medium-high. Cook the asparagus with a pinch of salt 3–4 minutes until crisp-tender. Move to a plate.
+3. Pat the shrimp dry and season with the remaining salt. Add the remaining oil and the shrimp in one layer and cook 1–2 minutes per side until pink. Move to the plate.
+4. Lower the heat, add the butter, garlic and pepper flakes and cook 30 seconds. Add the broth and half the lemon juice and simmer 1 minute.
+5. Return the shrimp and asparagus and toss in the sauce. Serve over the lemon rice with the remaining lemon juice and the parsley.
+tip: Pull the shrimp as soon as they turn pink; they finish cooking in the sauce.
+
+=== Herb-Crusted Pork Tenderloin with Spring Vegetables
+id: herb-pork-tenderloin-spring
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven
+method: sheet-pan
+season: spring
+cuisine: American
+protein: pork
+spice: 0
+kid: 2
+leftovers: yes
+set: spring-2027
+desc: A mustard-and-herb pork tenderloin roasted on one pan with baby potatoes, carrots and asparagus.
+toddler: Slice her pork thin and cut it small; the roasted carrots and potatoes are soft finger food.
+ing:
+- 1 1/4 lb pork_tenderloin | trimmed
+- 1 lb baby_potato | quartered
+- 3 carrot | sliced 1/2 inch thick on an angle
+- 1 bunch asparagus | trimmed
+- 3 tbsp olive_oil
+- 1 tbsp dijon
+- 2 clove garlic | minced
+- 1 tsp thyme
+- 1/4 cup parsley | finely chopped
+- 1 1/4 tsp salt
+- 1/2 tsp black_pepper
+steps:
+1. Heat the oven to 450°F. Toss the potatoes and carrots with 1 1/2 tablespoons oil and 1/2 teaspoon salt on a large sheet pan and roast 8 minutes.
+2. Mix the mustard, garlic, thyme, parsley, 1/2 tablespoon oil, 1/2 teaspoon salt and the pepper, and rub it all over the pork.
+3. Push the vegetables aside and roast the pork in the middle of the pan 12 minutes.
+4. Toss the asparagus with the remaining oil and salt, scatter it over the pan and roast 6–8 minutes more, until the pork reads 145°F in the thickest part.
+5. Rest the pork 5 minutes, then slice and serve with the vegetables and pan juices.
+tip: The thin tail end cooks faster; tuck it under so the tenderloin roasts evenly.
+ahead: 3 | Mix the mustard-herb rub (mustard, garlic, thyme, parsley, 1/2 tablespoon oil, salt, pepper)
+
+=== Chicken Caesar Pasta Salad
+id: chicken-caesar-pasta-salad
+meal: lunch
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: pasta, salad
+season: spring, summer
+cuisine: American
+protein: chicken
+spice: 0
+kid: 2
+leftovers: yes
+set: spring-2027
+desc: A make-ahead lunch of pasta, rotisserie chicken, crisp romaine and parmesan in creamy Caesar dressing.
+toddler: Give her the pasta and chicken with less dressing; cut the lettuce small or leave it out.
+ing:
+- 8 oz pasta_short | rotini or bowties
+- 2 cup chicken_rotisserie | chopped
+- 2 heart romaine | chopped
+- 1 cup cherry_tomato | halved
+- 1/2 cup caesar_dressing
+- 1/2 cup parmesan | grated
+- 1 lemon | juiced
+- 1/4 tsp black_pepper
+steps:
+1. Cook the pasta in boiling salted water until just tender. Drain, rinse under cold water and drain well.
+2. Toss the pasta with the dressing, lemon juice and half the parmesan.
+3. Add the chicken and tomatoes and toss. To pack ahead, stop here and refrigerate.
+4. Just before serving, fold in the romaine and top with the remaining parmesan and the pepper.
+tip: Keep the romaine separate until serving so it stays crisp.
+ahead: 3 | Cook and dress the pasta with the chicken and tomatoes (steps 1–3); add the romaine when serving
+
+=== Lemony White Bean and Tuna Salad
+id: white-bean-tuna-salad
+meal: lunch
+time: 10
+active: 10
+serves: 4
+equip: none
+method: no-cook, salad
+season: spring, summer
+cuisine: Italian
+protein: fish
+spice: 0
+kid: 2
+leftovers: yes
+set: spring-2027
+desc: A no-cook Tuscan-style salad of tuna, creamy white beans, red onion, herbs and lemon, with crusty bread.
+toddler: Mash some beans and tuna together for her and leave out the onion.
+ing:
+- 2 can tuna_can | drained
+- 2 can cannellini_beans | drained and rinsed
+- 1/2 red_onion | thinly sliced
+- 1 cup cherry_tomato | halved
+- 1/4 cup parsley | chopped
+- 1 lemon | zested and juiced
+- 3 tbsp olive_oil
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+- 4 cup mixed_greens
+- 1 baguette | for serving
+steps:
+1. Soak the sliced onion in cold water for 5 minutes to soften its bite, then drain.
+2. Whisk the lemon zest and juice, oil, salt and pepper in a large bowl.
+3. Add the beans, tuna in large flakes, the onion, tomatoes and parsley and toss gently.
+4. Serve over the greens with sliced bread.
+tip: Oil-packed tuna makes this richer; drain it well either way.
+ahead: 2 | Make the salad (steps 1–3); add the greens when serving
+
+=== Smoked Salmon Pasta with Peas and Lemon Cream
+id: smoked-salmon-pea-pasta
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: pasta
+season: spring
+cuisine: American
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: spring-2027
+desc: Silky lemon cream sauce with ribbons of smoked salmon, sweet peas and dill.
+toddler: Smoked salmon is salty, so give her mostly pasta and peas with a few small pieces of salmon.
+ing:
+- 12 oz spaghetti
+- 1 1/2 cup peas_frozen
+- 2 tbsp butter
+- 1 shallot | minced
+- 3/4 cup heavy_cream
+- 1 lemon | zested and juiced
+- 4 oz smoked_salmon | torn into strips
+- 1 tsp dill_dried
+- 1/4 cup parmesan | grated
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+steps:
+1. Cook the spaghetti in boiling salted water, adding the peas for the last 2 minutes. Save 1 cup of the pasta water, then drain.
+2. Meanwhile, melt the butter in a large skillet over medium and cook the shallot 2 minutes until soft.
+3. Add the cream and lemon zest and simmer 2 minutes until slightly thickened.
+4. Add the pasta, peas, parmesan, dill and 1/3 cup pasta water and toss until glossy, adding more water if needed.
+5. Off the heat, fold in the smoked salmon and lemon juice. Season with the salt and pepper and serve.
+tip: Add the salmon off the heat so it stays silky instead of cooking through.
+
+=== Flank Steak with Chimichurri and Roasted Potatoes
+id: flank-steak-chimichurri
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: oven, stovetop
+method: skillet
+season: spring, summer
+cuisine: Argentine
+protein: beef
+spice: 1
+kid: 2
+leftovers: yes
+set: spring-2027
+desc: Seared flank steak sliced thin under a bright parsley-garlic chimichurri, with crispy roasted potatoes.
+toddler: Slice her steak very thin across the grain and cut it small; go light on the chimichurri.
+ing:
+- 1 1/2 lb flank_steak
+- 1 1/2 lb baby_potato | halved
+- 3 tbsp olive_oil
+- 1 1/4 tsp salt
+- 1/2 tsp black_pepper
+- 1 cup parsley | finely chopped
+- 3 clove garlic | minced
+- 1/3 cup olive_oil | for the chimichurri
+- 2 tbsp red_wine_vinegar
+- 1 tsp oregano
+- 1/4 tsp red_pepper_flakes
+steps:
+1. Heat the oven to 450°F. Toss the potatoes with 2 tablespoons oil and 1/2 teaspoon salt on a sheet pan and roast cut-side down 20–25 minutes until golden.
+2. Make the chimichurri: stir the parsley, garlic, 1/3 cup oil, vinegar, oregano, pepper flakes and 1/4 teaspoon salt in a bowl.
+3. Pat the steak dry and season with the remaining salt and the pepper. Heat the remaining oil in a large skillet over high until shimmering.
+4. Sear the steak 4–5 minutes per side for medium-rare (130°F), or a little longer for medium. Rest 5 minutes.
+5. Slice thinly across the grain and serve with the potatoes, spooning chimichurri over the top.
+tip: In summer, grill the steak over high heat for the same time.
+ahead: 3 | Make the chimichurri (step 2)
+
+=== Chicken Piccata with Spaghetti
+id: chicken-piccata
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet, pasta
+season: spring
+cuisine: Italian-American
+protein: chicken
+spice: 0
+kid: 2
+leftovers: no
+set: spring-2027
+desc: Thin chicken cutlets in a lemony butter sauce with capers, over spaghetti with a little parmesan.
+toddler: Leave the capers off hers and cut the chicken and pasta into small pieces.
+ing:
+- 1 1/2 lb chicken_breast | 2 large breasts
+- 1/3 cup flour
+- 1 tsp salt
+- 1/4 tsp black_pepper
+- 2 tbsp olive_oil
+- 3 tbsp butter
+- 2 clove garlic | minced
+- 3/4 cup chicken_broth
+- 1 lemon | juiced
+- 2 tbsp capers | drained
+- 8 oz spaghetti
+- 1/4 cup parmesan | grated
+- ? 1/4 cup parsley | chopped
+steps:
+1. Bring a pot of salted water to a boil and cook the spaghetti.
+2. Slice each breast in half horizontally to make 4 thin cutlets. Season with the salt and pepper and dredge in the flour, shaking off the extra.
+3. Heat the oil and 1 tablespoon butter in a large skillet over medium-high. Cook the cutlets 3 minutes per side until golden and 165°F. Move to a plate.
+4. Lower the heat to medium, add the garlic for 30 seconds, then the broth, lemon juice and capers, scraping up the browned bits. Simmer 3 minutes until reduced by about a third.
+5. Swirl in the remaining butter and return the chicken to coat. Serve over the spaghetti tossed with a spoonful of the sauce and the parmesan, with parsley on top.
+tip: Cutlets about 1/2 inch thick cook evenly and stay juicy.
+
+=== Turkey Meatball Pitas with Tzatziki
+id: turkey-meatball-pitas
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: oven
+method: bake, sandwich
+season: spring, summer
+cuisine: Greek
+protein: turkey
+spice: 0
+kid: 3
+leftovers: yes
+set: spring-2027
+desc: Oregano-scented turkey meatballs baked hot and tucked into warm pitas with tzatziki, cucumber and tomato.
+toddler: Halve the meatballs and serve them with pita strips and a little tzatziki for dipping.
+ing:
+- 1 lb ground_turkey
+- 1/3 cup panko
+- 1 egg
+- 1/4 cup feta | crumbled
+- 2 clove garlic | minced
+- 1 tsp oregano
+- 3/4 tsp salt
+- 1 tbsp olive_oil
+- 1 cucumber | half grated, half diced
+- 3/4 cup greek_yogurt
+- 1/2 lemon | juiced
+- 1/2 tsp dill_dried
+- 2 tomato | diced
+- 1/4 red_onion | thinly sliced
+- 4 pita
+steps:
+1. Heat the oven to 425°F and line a sheet pan with parchment.
+2. Mix the turkey, panko, egg, feta, 1 clove garlic, the oregano and 1/2 teaspoon salt just until combined. Roll into 16 meatballs, set them on the pan and brush with the oil.
+3. Bake 15–18 minutes until browned and 165°F inside. Warm the pitas in the oven for the last 3 minutes.
+4. Meanwhile, squeeze the grated cucumber dry in a towel and stir it into the yogurt with the remaining garlic, the lemon juice, dill and remaining salt.
+5. Fill the pitas with meatballs, tzatziki, diced cucumber, tomato and red onion.
+tip: Wet your hands with cold water so the meatball mixture doesn't stick.
+ahead: 1 | Mix and roll the meatballs; cover and refrigerate
+ahead: 3 | Make the tzatziki (step 4)
+
+=== Green Goddess Pasta Salad with Peas and Feta
+id: green-goddess-pasta-salad
+meal: lunch
+time: 20
+active: 15
+serves: 4
+equip: stovetop, blender
+method: pasta, salad
+season: spring, summer
+cuisine: American
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+set: spring-2027
+desc: Pasta, peas, cucumber and feta in a herby yogurt green goddess dressing; packs well for lunch.
+toddler: Give her pasta, peas and cucumber with a little of the dressing.
+ing:
+- 8 oz pasta_short | shells or rotini
+- 1 cup peas_frozen
+- 1/2 cup greek_yogurt
+- 2 tbsp mayo
+- 1/2 cup parsley | leaves
+- 1/2 cup basil | leaves
+- 2 green_onion | chopped
+- 1 lemon | juiced
+- 1 clove garlic
+- 1/2 tsp salt
+- 1 cucumber | diced
+- 1/2 cup feta | crumbled
+steps:
+1. Cook the pasta in boiling salted water, adding the peas for the last minute. Drain, rinse cold and drain well.
+2. Blend the yogurt, mayo, parsley, basil, green onions, lemon juice, garlic and salt until smooth and green.
+3. Toss the pasta and peas with the dressing, cucumber and feta.
+4. Serve right away or chill up to 3 days, stirring in a splash of water if it thickens.
+tip: Any soft herbs work in the dressing; dill and chives are great too.
+ahead: 4 | Blend the green goddess dressing (step 2)
+
+=== Creamy Pea and Mint Soup with Grilled Cheese
+id: pea-mint-soup-grilled-cheese
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: stovetop, blender
+method: soup, sandwich
+season: spring
+cuisine: British-inspired
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: spring-2027
+desc: A bright green, velvety pea soup with mint, served with crisp cheddar grilled cheese for dunking.
+toddler: Cool her soup and cut the sandwich into strips for dipping.
+ing:
+- 2 tbsp butter
+- 1 yellow_onion | diced
+- 2 clove garlic | minced
+- 2 cup vegetable_broth
+- 4 cup peas_frozen
+- 1/2 cup mint | leaves
+- 1/4 cup heavy_cream
+- 1/4 tsp salt
+- 8 slice sandwich_bread
+- 8 slice cheddar
+- 2 tbsp butter | softened, for the sandwiches
+steps:
+1. Melt 2 tablespoons butter in a pot over medium. Cook the onion 5 minutes until soft, then the garlic for 30 seconds.
+2. Add the broth and 1 cup water and bring to a boil. Add the peas and simmer 3–4 minutes until just tender and still bright green.
+3. Off the heat, add the mint and blend until very smooth (vent the blender lid and cover it with a towel). Stir in the cream and salt.
+4. Meanwhile, butter the outsides of the bread, fill with cheddar and cook in a skillet over medium-low 3 minutes per side until golden.
+5. Serve the soup with the sandwiches cut into strips.
+tip: Keep the simmer short; overcooked peas turn the soup olive-drab.
+
+=== Lemon Ricotta Gnocchi with Asparagus
+id: lemon-ricotta-gnocchi
+meal: dinner
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: spring
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+set: spring-2027
+desc: Crisp skillet gnocchi with asparagus in a lemony ricotta sauce, finished with parmesan.
+toddler: Cut the gnocchi and asparagus into small pieces; the sauce is mild and creamy.
+ing:
+- 1 pkg gnocchi | shelf-stable
+- 1 bunch asparagus | trimmed, cut into 1-inch pieces
+- 2 tbsp olive_oil
+- 2 tbsp butter
+- 2 clove garlic | minced
+- 3/4 cup ricotta
+- 1/2 cup parmesan | grated
+- 1 lemon | zested and juiced
+- 1/3 cup water
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- ? 1/4 cup basil | torn
+steps:
+1. Heat 1 tablespoon oil in a large nonstick skillet over medium-high. Cook the asparagus with a pinch of salt 3 minutes until crisp-tender; move to a plate.
+2. Add the remaining oil and the gnocchi and cook 5–6 minutes, stirring now and then, until golden and puffed.
+3. Lower the heat to medium, add the butter and garlic and cook 30 seconds.
+4. Stir the ricotta, half the parmesan, the lemon zest and the water together, add to the pan with the asparagus and toss 1–2 minutes until creamy and hot.
+5. Season with the lemon juice, remaining salt and the pepper, and top with the rest of the parmesan and the basil.
+tip: Shelf-stable gnocchi go straight into the pan; no boiling needed.
+
+=== Shrimp and Snap Pea Stir-Fry with Ginger
+id: shrimp-snap-pea-stirfry
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: stir-fry
+season: spring
+cuisine: Chinese-inspired
+protein: shrimp
+spice: 0
+kid: 2
+leftovers: no
+set: spring-2027
+desc: Quick ginger-garlic shrimp with crunchy snap peas and carrots in a light, glossy sauce over rice.
+toddler: Chop the shrimp and cut the snap peas small, or give her the soft carrots and rice.
+ing:
+- 1 1/2 cup rice_white
+- 1 lb shrimp | peeled, deveined and thawed
+- 2 cup snap_peas | trimmed
+- 2 carrot | thinly sliced
+- 2 tbsp vegetable_oil
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 3 tbsp soy_sauce
+- 1 tbsp honey
+- 1 tbsp rice_vinegar
+- 2 tsp cornstarch
+- 1/3 cup water
+- 1 tsp sesame_oil
+- ? 2 green_onion | sliced
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Whisk the soy sauce, honey, vinegar, cornstarch and water for the sauce.
+3. Heat 1 tablespoon oil in a large skillet over high. Cook the shrimp 1–2 minutes per side until pink; move to a plate.
+4. Add the remaining oil, the snap peas and carrots and stir-fry 3 minutes until crisp-tender. Add the garlic and ginger for 30 seconds.
+5. Stir the sauce, pour it in and bubble 1 minute until glossy. Return the shrimp, toss with the sesame oil and serve over rice with green onions.
+tip: Dry the shrimp well so they sear instead of steaming.
+ahead: 4 | Whisk the stir-fry sauce (soy sauce, honey, vinegar, cornstarch, water) in a jar
+
+=== Spinach-Feta Turkey Burgers with Cucumber Salad
+id: spinach-feta-turkey-burgers
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: spring, summer
+cuisine: Greek-inspired
+protein: turkey
+spice: 0
+kid: 3
+leftovers: no
+set: spring-2027
+desc: Juicy turkey burgers with spinach and feta on toasted buns, with a crunchy cucumber-tomato salad.
+toddler: Serve her burger in small pieces without the bun, with soft cucumber slices.
+ing:
+- 1 lb ground_turkey
+- 2 cup baby_spinach | finely chopped
+- 1/2 cup feta | crumbled
+- 1/4 cup panko
+- 1 clove garlic | minced
+- 1 tsp oregano
+- 1/2 tsp salt
+- 2 tbsp olive_oil
+- 4 burger_bun
+- 1/4 cup greek_yogurt
+- 1 cucumber | sliced
+- 1 cup cherry_tomato | halved
+- 1 tbsp red_wine_vinegar
+steps:
+1. Mix the turkey, spinach, feta, panko, garlic, oregano and salt with your hands just until combined. Shape into 4 patties 3/4 inch thick, pressing a dimple into the center of each.
+2. Heat 1 tablespoon oil in a large skillet over medium-high. Cook the burgers 5–6 minutes per side until browned and 165°F inside.
+3. Meanwhile, toss the cucumber and tomatoes with the vinegar, remaining oil and a pinch of salt.
+4. Toast the buns, spread them with the yogurt and add the burgers. Serve with the cucumber salad.
+tip: In summer, grill them over medium-high heat for the same time.
+ahead: 1 | Mix and shape the patties (step 1); refrigerate them between sheets of parchment
+
+=== Cod in Parchment with Asparagus and Lemon
+id: cod-parchment-asparagus
+meal: dinner
+time: 25
+active: 10
+serves: 4
+equip: oven, stovetop
+method: bake
+season: spring
+cuisine: French-inspired
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: spring-2027
+desc: Cod, asparagus and cherry tomatoes steamed in parchment packets with butter, lemon and thyme, over couscous.
+toddler: Flake her fish, checking for bones, and serve it with the soft couscous.
+ing:
+- 1 1/2 lb cod_fillet | 4 portions
+- 1 bunch asparagus | trimmed
+- 1 cup cherry_tomato | halved
+- 1 lemon | thinly sliced
+- 2 tbsp butter | in small pieces
+- 1 tbsp olive_oil
+- 1 tsp thyme
+- 1 tsp salt
+- 1/4 tsp black_pepper
+- 1 cup couscous
+- ? 1/4 cup parsley | chopped
+steps:
+1. Heat the oven to 425°F. Cut 4 large sheets of parchment, about 15 inches each.
+2. Divide the asparagus among the sheets and lay a piece of cod on each. Season with the thyme, 3/4 teaspoon salt and the pepper, then top with the tomatoes, lemon slices, butter and a drizzle of oil.
+3. Fold the parchment over and crimp the edges tightly to seal. Set the packets on a sheet pan and bake 12–14 minutes until the fish flakes easily.
+4. Meanwhile, bring 1 1/4 cups water and the remaining salt to a boil, stir in the couscous, cover, turn off the heat and let stand 5 minutes. Fluff with a fork.
+5. Open the packets carefully (hot steam) and serve over the couscous with the juices and parsley.
+tip: Foil works if you're out of parchment.
+
+=== Chicken and Asparagus Stir-Fry with Peanuts
+id: chicken-asparagus-stirfry
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: spring
+cuisine: Chinese-inspired
+protein: chicken
+spice: 1
+kid: 2
+leftovers: yes
+set: spring-2027
+desc: Tender chicken and asparagus in a savory-sweet sauce with roasted peanuts, over rice.
+toddler: Leave the peanuts off hers (a choking risk) and cut the chicken and asparagus small.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/4 lb chicken_thigh | boneless, skinless, cut into bite-size pieces
+- 1 tbsp cornstarch
+- 1 bunch asparagus | trimmed, cut into 1 1/2-inch pieces
+- 2 tbsp vegetable_oil
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 3 tbsp soy_sauce
+- 2 tbsp hoisin
+- 1 tbsp rice_vinegar
+- 1/4 cup water
+- 1/2 tsp red_pepper_flakes
+- 1/3 cup peanuts
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Toss the chicken with the cornstarch. Whisk the soy sauce, hoisin, vinegar, water and pepper flakes.
+3. Heat 1 tablespoon oil in a large skillet over high. Stir-fry the chicken 5–6 minutes until browned and cooked through (165°F); move to a plate.
+4. Add the remaining oil and the asparagus and stir-fry 3 minutes, then the garlic and ginger for 30 seconds.
+5. Return the chicken, add the sauce and toss 1 minute until glossy. Stir in the peanuts and serve over rice.
+tip: Snap the woody ends off the asparagus; they break right where the tender part begins.
+ahead: 4 | Whisk the sauce (soy sauce, hoisin, vinegar, water, pepper flakes) in a jar
+
+=== Herbed Egg and Asparagus Toasts
+id: egg-asparagus-toasts
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: sandwich
+season: spring
+cuisine: French-inspired
+protein: eggs
+spice: 0
+kid: 3
+leftovers: no
+set: spring-2027
+desc: Jammy eggs and garlicky asparagus piled on toast spread with lemony herbed ricotta.
+toddler: Cook her egg firm and cut the toast into small squares.
+ing:
+- 6 egg
+- 1 bunch asparagus | trimmed
+- 1 tbsp olive_oil
+- 1 clove garlic | minced
+- 1/2 cup ricotta
+- 1/2 lemon | zested
+- 1/4 cup parsley | chopped
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 4 slice sandwich_bread | thick-cut or country bread
+steps:
+1. Lower the eggs into boiling water and cook 7 minutes for jammy yolks (9 for firm), then move them to ice water.
+2. Meanwhile, cook the asparagus in the oil in a skillet over medium-high 4 minutes, adding the garlic and a pinch of salt for the last minute.
+3. Stir the ricotta with the lemon zest, half the parsley and a pinch of salt. Toast the bread.
+4. Spread the toast with the ricotta, top with the asparagus and the peeled, halved eggs, and finish with the remaining parsley, salt and the pepper.
+tip: Very fresh eggs are hard to peel; eggs a week old peel easily.
+ahead: 5 | Boil the eggs (step 1) and refrigerate them in the shell

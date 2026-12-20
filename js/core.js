@@ -542,6 +542,21 @@ export function generatePlan(state, ctx, opts = {}) {
   const appeal = new Map();
   for (const r of ctx.recipes.values()) appeal.set(r.id, recipeAppeal(r, ctx, state, rnd));
   const evalPlan = () => { applyLeftovers(slots, ctx, state); return planObjective(slots, ctx, state, appeal); };
+  // Local search tries the most appealing recipes plus the cheapest ones (so tight budgets stay reachable),
+  // not the whole pool: keeps planning fast as the library grows.
+  const cap = opts.cap ?? 72;
+  const perServing = (r) => { let c = 0; for (const ing of r.ing) { if (ing.opt) continue; const it = ctx.items.get(ing.k); if (!it || it.free || it.staple) continue; const base = wfmBase(it, ctx, state).regular; if (base == null) continue; const g = ing.g ?? ing.q * (unitGrams(it, ing.u) || 0); c += g * (it.sold === 'lb' ? base / 453.592 : base / (it.pack?.g || 1)); } return c / (r.serves || 4); };
+  const cands = {};
+  for (const m of ['lunch', 'dinner']) {
+    const p = pools[m];
+    if (p.length <= cap) { cands[m] = p; continue; }
+    const byAppeal = [...p].sort((a, b) => appeal.get(b.id) - appeal.get(a.id)).slice(0, Math.round(cap * (opts.share ?? 0.5)));
+    const pick = new Set(byAppeal);
+    const inSeason = p.filter((r) => (r.season || ['all']).some((x) => x === state.settings.season || x === 'all'));
+    const cost = new Map(inSeason.map((r) => [r.id, perServing(r)]));
+    for (const r of inSeason.sort((a, b) => cost.get(a.id) - cost.get(b.id))) { if (pick.size >= cap) break; pick.add(r); }
+    cands[m] = [...pick];
+  }
   // greedy fill: dinners first, then lunches
   const order = slots.filter((x) => !x.pinned).sort((a, b) => (a.meal === b.meal ? a.day - b.day : a.meal === 'dinner' ? -1 : 1));
   for (const sl of order) {
@@ -567,7 +582,7 @@ export function generatePlan(state, ctx, opts = {}) {
         if (sl.leftoverOf) continue;
         const old = sl.rid;
         let best = old, bestO = o;
-        for (const r of pools[sl.meal]) {
+        for (const r of cands[sl.meal]) {
           if (r.id === old) continue;
           sl.rid = r.id;
           const t = evalPlan();
@@ -586,7 +601,7 @@ export function generatePlan(state, ctx, opts = {}) {
   for (let k = 0; k < kicks && free.length > 1; k++) {
     for (let j = 0; j < 3; j++) {
       const sl = free[Math.floor(rnd() * free.length)];
-      const pool = pools[sl.meal];
+      const pool = cands[sl.meal];
       if (pool.length) sl.rid = pool[Math.floor(rnd() * pool.length)].id;
     }
     const o = descend(4);
@@ -595,13 +610,18 @@ export function generatePlan(state, ctx, opts = {}) {
   }
   slots.forEach((x, i) => { x.rid = bestSnap[i]; });
   cur = evalPlan();
+  // The budget is the hard limit: if the shortlist couldn't fit it, search every eligible recipe
+  if (cur.cost > state.settings.budget + 0.5 && Number.isFinite(cap)) {
+    const full = generatePlan(state, ctx, { ...opts, seed, cap: Infinity });
+    if (full.cost < cur.cost) return full;
+  }
   return { start, slots, status: 'draft', seed, cost: cur.cost, created: new Date().toISOString() };
 }
 
 // Cheapest week possible with current settings (used to explain an unreachable budget)
 export function cheapestWeek(state, ctx) {
   const s2 = { ...state, settings: { ...state.settings, budget: 1 } };
-  const wk = generatePlan(s2, ctx, { seed: 7, kicks: 1, start: state.week?.start });
+  const wk = generatePlan(s2, ctx, { seed: 7, kicks: 1, start: state.week?.start, cap: Infinity });
   return wk.cost;
 }
 

@@ -1,0 +1,1156 @@
+=== Thai Red Curry Chicken
+id: thai-red-curry-chicken
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: one-pot
+season: all
+cuisine: Thai
+protein: chicken
+spice: 1
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Tender chicken, green beans and peppers simmered in a creamy coconut red curry with basil and lime, over jasmine rice.
+toddler: The store-bought paste is mild; spoon hers over extra rice and cut the chicken small.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/4 lb chicken_thigh | boneless, skinless, thinly sliced
+- 1 tbsp vegetable_oil
+- 3 tbsp red_curry_paste
+- 1 can coconut_milk
+- 1/2 cup chicken_broth
+- 1 tbsp fish_sauce
+- 1 tbsp brown_sugar
+- 2 cup green_beans | cut into 2-inch pieces
+- 1 bell_pepper | thinly sliced
+- 1/2 cup basil | leaves
+- 1 lime | cut into wedges
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the oil in a wide pot over medium. Fry the curry paste 1 minute, stirring, until fragrant. Add 1/2 cup of the thick cream from the top of the coconut milk and simmer 2 minutes.
+3. Add the chicken and cook 3 minutes, stirring to coat.
+4. Add the remaining coconut milk, the broth, fish sauce, brown sugar and green beans. Simmer 6–8 minutes until the chicken is cooked through and the beans are tender, adding the pepper for the last 2 minutes.
+5. Stir in the basil and serve over the rice with lime wedges.
+tip: Frying the paste in the thick coconut cream first brings out its flavor.
+ahead: 1 | Slice the chicken and refrigerate it covered
+
+=== Pad Thai with Shrimp
+id: pad-thai-shrimp
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Thai
+protein: shrimp
+spice: 1
+kid: 3
+leftovers: no
+set: world-2026
+desc: Chewy rice noodles stir-fried with shrimp, egg and green onion in a sweet-tangy sauce, topped with peanuts, cilantro and lime.
+toddler: Cut her noodles short and the shrimp small, and leave off the peanuts (a choking risk).
+ing:
+- 8 oz rice_noodles
+- 2 tbsp fish_sauce
+- 3 tbsp brown_sugar
+- 2 tbsp rice_vinegar
+- 1 tbsp ketchup
+- 2 lime | 1 juiced, 1 cut into wedges
+- 3 tbsp vegetable_oil
+- 1 lb shrimp | peeled, deveined and thawed
+- 3 clove garlic | minced
+- 1 carrot | cut into thin matchsticks
+- 3 egg | beaten
+- 6 green_onion | cut into 1-inch pieces
+- 1/3 cup peanuts | chopped
+- 1/4 cup cilantro | chopped
+- 1/4 tsp red_pepper_flakes
+steps:
+1. Soak the noodles in very hot tap water 8–10 minutes until bendy but still firm, then drain. Whisk the fish sauce, brown sugar, vinegar, ketchup and lime juice.
+2. Heat 1 tablespoon oil in a large nonstick skillet over high. Cook the shrimp 1–2 minutes per side until pink; move to a plate.
+3. Add 1 tablespoon oil, the garlic and carrot and cook 30 seconds, then push aside and scramble the eggs until just set.
+4. Add the remaining oil, the noodles and sauce, and toss 2–3 minutes until the noodles soak up the sauce and turn tender.
+5. Toss in the shrimp and green onions for 1 minute. Serve topped with the peanuts, cilantro, pepper flakes and lime wedges.
+tip: Pull the noodles from the water while they're still a little firm; they finish softening in the pan.
+ahead: 5 | Whisk the pad thai sauce (fish sauce, brown sugar, vinegar, ketchup and lime juice)
+
+=== Thai Basil Chicken with Fried Eggs
+id: thai-basil-chicken
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Thai
+protein: chicken
+spice: 2
+kid: 2
+leftovers: yes
+set: world-2026
+desc: A Thai street-food favorite: chopped chicken stir-fried hot with garlic, chili and lots of basil, over rice with a crispy fried egg.
+toddler: Scoop her chicken out before the jalapeño goes in (step 3), and cook her egg firm.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/4 lb chicken_thigh | boneless, skinless, finely chopped
+- 2 tbsp soy_sauce
+- 1 tbsp fish_sauce
+- 1 tbsp hoisin
+- 2 tsp brown_sugar
+- 3 tbsp vegetable_oil
+- 4 clove garlic | minced
+- 2 shallot | thinly sliced
+- 1 bell_pepper | thinly sliced
+- 1 jalapeno | thinly sliced
+- 1 cup basil | leaves
+- 4 egg
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes. Whisk the soy sauce, fish sauce, hoisin, brown sugar and 2 tablespoons water.
+2. Heat 1 tablespoon oil in a large skillet over high. Stir-fry the garlic and shallots 30 seconds, then add the chicken and bell pepper and cook 5–6 minutes until the chicken is cooked through.
+3. Add the sauce and jalapeño and toss 1 minute until glossy. Fold in the basil until it just wilts.
+4. In another skillet, fry the eggs in the remaining oil over medium-high until the edges are crisp and the yolks are still runny.
+5. Serve the chicken over the rice, topped with a fried egg.
+tip: Italian basil works well here; Thai holy basil is peppery if you find it.
+
+=== Pork Satay with Peanut Sauce and Cucumber Salad
+id: pork-satay-peanut
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: broiler, stovetop
+method: sheet-pan
+season: all
+cuisine: Thai
+protein: pork
+spice: 1
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Turmeric and coconut-marinated pork broiled until charred at the edges, with a rich peanut sauce, cucumber salad and rice.
+toddler: Cut her pork small; the peanut sauce is mild and good for dipping.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/4 lb pork_tenderloin | sliced into thin strips
+- 1 can coconut_milk
+- 1 tsp curry_powder
+- 1/2 tsp turmeric
+- 1 tbsp fish_sauce
+- 2 tbsp brown_sugar
+- 2 clove garlic | minced
+- 1/3 cup peanut_butter
+- 1 tbsp soy_sauce
+- 1 tsp sriracha
+- 1 lime | juiced
+- 1 cucumber | thinly sliced
+- 1 shallot | thinly sliced
+- 2 tbsp rice_vinegar
+- 1 tsp sugar
+steps:
+1. Heat the broiler with a rack 4 inches from the heat and line a sheet pan with foil. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Toss the pork with 1/3 cup coconut milk, the curry powder, turmeric, fish sauce, 1 tablespoon brown sugar and the garlic. Thread onto skewers or lay flat on the pan.
+3. Simmer the peanut butter, the remaining coconut milk, soy sauce, remaining brown sugar, sriracha and lime juice in a small saucepan 4–5 minutes, whisking, until smooth and slightly thick.
+4. Broil the pork 4–5 minutes per side until charred at the edges and 145°F.
+5. Toss the cucumber and shallot with the vinegar, sugar and a pinch of salt. Serve the satay with the rice, peanut sauce and cucumber salad.
+tip: In summer, grill the skewers over medium-high, 3–4 minutes per side.
+ahead: 1 | Slice and marinate the pork (step 2)
+ahead: 4 | Make the peanut sauce (step 3); thin it with water when reheating
+
+=== Thai Coconut Chicken Noodle Soup
+id: thai-coconut-noodle-soup
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: soup
+season: fall, winter, spring
+cuisine: Thai
+protein: chicken
+spice: 1
+kid: 3
+leftovers: yes
+set: world-2026
+desc: A fragrant coconut and red curry broth with tender chicken, mushrooms, bok choy and rice noodles, finished with lime and herbs.
+toddler: Give her chicken, noodles and mushrooms with a little broth, noodles cut short.
+ing:
+- 6 oz rice_noodles
+- 1 tbsp vegetable_oil
+- 2 tbsp red_curry_paste
+- 1 tbsp ginger | grated
+- 2 clove garlic | minced
+- 3 cup chicken_broth
+- 1 can coconut_milk
+- 1 tbsp fish_sauce
+- 1 tbsp brown_sugar
+- 1 lb chicken_breast | thinly sliced
+- 8 oz mushroom | sliced
+- 3 baby_bok_choy | sliced
+- 2 lime | 1 juiced, 1 cut into wedges
+- 1/4 cup cilantro | chopped
+- 3 green_onion | sliced
+steps:
+1. Soak the noodles in very hot water 8 minutes until tender, then drain.
+2. Heat the oil in a pot over medium. Cook the curry paste, ginger and garlic 1 minute until fragrant.
+3. Add the broth, 1 cup water, the coconut milk, fish sauce and brown sugar and bring to a simmer. Add the mushrooms and chicken and simmer 5–6 minutes until the chicken is cooked through, adding the bok choy for the last 2 minutes.
+4. Stir in the lime juice and taste, adding a splash more fish sauce or lime if needed.
+5. Divide the noodles among bowls, ladle the soup over and top with cilantro, green onions and lime wedges.
+tip: Store leftover noodles separately so they don't soak up all the broth.
+
+=== Thai Mango and Shrimp Noodle Salad
+id: thai-mango-shrimp-salad
+meal: both
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: salad
+season: spring, summer
+cuisine: Thai
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: A bright, crunchy salad of mango, cucumber, cabbage, mint and rice noodles with garlicky shrimp, peanuts and a sweet-sour lime dressing.
+toddler: Chop her shrimp and mango small; leave off the peanuts and dressing with jalapeño.
+ing:
+- 4 oz rice_noodles
+- 2 lime | juiced
+- 2 tbsp fish_sauce
+- 1 tbsp brown_sugar
+- 1/2 jalapeno | minced
+- 1 lb shrimp | peeled, deveined and thawed
+- 1 tbsp vegetable_oil
+- 2 clove garlic | minced
+- 2 mango | cut into thin strips
+- 1 cucumber | cut into thin strips
+- 3 cup coleslaw_mix
+- 1/2 cup mint | leaves
+- 1/2 cup cilantro | leaves
+- 1/3 cup peanuts | chopped
+steps:
+1. Soak the noodles in very hot water 8 minutes, then drain, rinse cold and snip into shorter lengths.
+2. Whisk the lime juice, fish sauce, brown sugar and jalapeño until the sugar dissolves.
+3. Cook the shrimp with the garlic in the oil over medium-high 1–2 minutes per side until pink.
+4. Toss the noodles, mango, cucumber, coleslaw mix and herbs with most of the dressing.
+5. Top with the shrimp and peanuts and drizzle with the rest of the dressing.
+tip: Slightly firm mangoes are easier to cut into strips than very ripe ones.
+ahead: 5 | Whisk the lime dressing (step 2)
+
+=== Vietnamese Pork Patty Noodle Bowls
+id: vietnamese-pork-noodle-bowls
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet, bowl
+season: spring, summer
+cuisine: Vietnamese
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+set: world-2026
+desc: Caramelized little pork patties over cool rice noodles with lettuce, cucumber, carrots and herbs, with a sweet-tangy fish sauce dressing (inspired by bún chả).
+toddler: Cut her patties and noodles small, give her cucumber sticks, leave off the peanuts and use just a drizzle of the salty sauce.
+ing:
+- 8 oz rice_noodles
+- 1 lb ground_pork
+- 2 green_onion | minced
+- 3 clove garlic | minced, 2 for the pork, 1 for the sauce
+- 3 tbsp fish_sauce | 1 for the pork, 2 for the sauce
+- 1 tbsp brown_sugar
+- 1/4 tsp black_pepper
+- 2 tbsp sugar
+- 1 lime | juiced
+- 1 tbsp vegetable_oil
+- 1 heart romaine | shredded
+- 1 cucumber | cut into thin strips
+- 2 carrot | cut into thin strips
+- 1/2 cup mint | leaves
+- 1/2 cup cilantro | leaves
+- 1/4 cup peanuts | chopped
+steps:
+1. Cook the noodles according to the package, then drain and rinse cold.
+2. Make the sauce: stir 2 tablespoons fish sauce, the sugar, lime juice, 1 clove garlic and 1/3 cup warm water until the sugar dissolves.
+3. Mix the pork with the green onions, remaining garlic, remaining fish sauce, brown sugar and pepper. Shape into 16 small flat patties.
+4. Heat the oil in a large skillet over medium-high and cook the patties 3–4 minutes per side until well browned and 160°F inside.
+5. Fill bowls with lettuce, noodles, cucumber, carrots and herbs. Top with the patties and peanuts and spoon the sauce over.
+tip: The dipping sauce, nước chấm, keeps a week in the fridge and is great on rice bowls too.
+ahead: 5 | Make the dipping sauce (step 2)
+ahead: 1 | Mix and shape the pork patties (step 3)
+
+=== Bánh Mì Pork Rice Bowls
+id: banh-mi-rice-bowls
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, bowl
+season: all
+cuisine: Vietnamese
+protein: pork
+spice: 1
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Caramelized garlic pork over rice with quick-pickled carrots, radishes and cucumber, cilantro, jalapeño and sriracha mayo.
+toddler: Cut her pork small and serve it with rice and a few pickles; skip the jalapeño and sriracha mayo.
+ing:
+- 1 1/2 cup rice_white
+- 5 tbsp rice_vinegar
+- 1 tbsp sugar
+- 1/2 tsp salt
+- 2 carrot | cut into thin strips
+- 4 radish | thinly sliced
+- 1 cucumber | thinly sliced
+- 1 1/4 lb pork_tenderloin | thinly sliced
+- 1 tbsp fish_sauce
+- 1 tbsp soy_sauce
+- 1 tbsp brown_sugar
+- 2 clove garlic | minced
+- 1 tbsp vegetable_oil
+- 3 tbsp mayo
+- 1 tsp sriracha
+- 1/2 cup cilantro | leaves
+- 1 jalapeno | thinly sliced
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Quick-pickle: stir the vinegar, sugar and salt with 2 tablespoons warm water until dissolved. Add the carrots, radishes and cucumber and let sit at least 15 minutes.
+3. Toss the pork with the fish sauce, soy sauce, brown sugar and garlic.
+4. Heat the oil in a large skillet over high and cook the pork in two batches, 2–3 minutes per side, until caramelized and 145°F.
+5. Stir the mayo and sriracha. Build bowls of rice, pork, drained pickles, cilantro and jalapeño, drizzled with the sriracha mayo.
+tip: The quick pickles keep a week in the fridge; double them for sandwiches.
+ahead: 5 | Make the quick pickles (step 2)
+ahead: 1 | Slice and marinate the pork (step 3)
+
+=== Vietnamese Caramel Chicken
+id: vietnamese-caramel-chicken
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: stovetop, microwave
+method: skillet
+season: all
+cuisine: Vietnamese
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Chicken thighs simmered in a glossy, savory-sweet caramel sauce with ginger, garlic and fish sauce, with rice, broccoli and cucumber.
+toddler: Cut her chicken small; the sauce is sweet and mild, so a spoonful over rice is perfect.
+ing:
+- 1 1/2 cup rice_white
+- 1 tbsp vegetable_oil
+- 1 shallot | thinly sliced
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1/3 cup brown_sugar
+- 1 1/2 lb chicken_thigh | boneless, skinless, cut into 1 1/2-inch pieces
+- 2 tbsp fish_sauce
+- 1 tbsp soy_sauce
+- 1/4 tsp black_pepper
+- 1 head broccoli | cut into florets
+- 3 green_onion | sliced
+- 1 cucumber | sliced
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the oil in a large skillet over medium. Cook the shallot, garlic and ginger 1–2 minutes until fragrant. Add the brown sugar and 2 tablespoons water and cook 2 minutes, stirring, until bubbling and slightly darker.
+3. Add the chicken, fish sauce, soy sauce, pepper and 1/3 cup water. Simmer uncovered, stirring now and then, 12–15 minutes until the chicken reaches 175°F and the sauce is thick and glossy.
+4. Meanwhile, microwave the broccoli in a covered bowl with 2 tablespoons water 3–4 minutes until bright and tender.
+5. Serve the chicken and sauce over the rice with the broccoli, green onions and cucumber.
+tip: If the sauce gets too thick before the chicken is done, add a splash of water.
+
+=== Beef Bulgogi Lettuce Wraps
+id: bulgogi-lettuce-wraps
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Korean
+protein: beef
+spice: 1
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Thin-sliced steak in a sweet soy, garlic and sesame marinade, seared fast and wrapped in butter lettuce with rice, kimchi and gochujang sauce.
+toddler: Cut her beef small and serve it with rice and cucumber; skip the kimchi and sauce.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/4 lb sirloin_steak | very thinly sliced
+- 1/4 cup soy_sauce
+- 2 tbsp brown_sugar
+- 1 tbsp sesame_oil
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1/2 apple | grated
+- 1/4 tsp black_pepper
+- 1 tbsp vegetable_oil
+- 4 green_onion | cut into 1-inch pieces
+- 2 tbsp gochujang
+- 1 tbsp honey
+- 1 head lettuce_butter | leaves separated
+- 1 cup kimchi
+- 1 cucumber | sliced
+- 1 tsp sesame_seeds
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Toss the beef with the soy sauce, brown sugar, sesame oil, garlic, ginger, grated apple and pepper; let it sit 10 minutes.
+3. Stir the gochujang, honey and 1 tablespoon water for the sauce.
+4. Heat the oil in a large skillet over high. Cook the beef in two batches 2–3 minutes until browned and caramelized at the edges, adding the green onions with the last batch.
+5. Serve the beef and rice in lettuce cups with kimchi, cucumber, sesame seeds and the gochujang sauce.
+tip: Freeze the steak 15 minutes first and it slices paper-thin easily.
+ahead: 1 | Slice and marinate the beef (step 2)
+
+=== Kimchi Fried Rice with Fried Eggs
+id: kimchi-fried-rice
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Korean
+protein: eggs
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: Tangy kimchi stir-fried with rice, peas and a little gochujang until crispy in spots, topped with runny fried eggs and sesame.
+toddler: Kimchi is spicy and sour; give her plain rice and peas with a firmly cooked egg.
+ing:
+- 4 cup rice_frozen | or day-old rice
+- 2 tbsp vegetable_oil
+- ? 4 slice bacon | chopped
+- 1/2 yellow_onion | diced
+- 1 1/2 cup kimchi | chopped, with its juice
+- 2 clove garlic | minced
+- 1 cup peas_frozen
+- 1 tbsp gochujang
+- 1 tbsp soy_sauce
+- 1 tsp sugar
+- 1 tsp sesame_oil
+- 4 egg
+- 3 green_onion | sliced
+- 1 tsp sesame_seeds
+steps:
+1. Heat the rice according to the package and spread it out to let the steam escape.
+2. Heat 1 tablespoon oil in a large skillet over medium-high (or cook the bacon until crisp, if using). Cook the onion 3 minutes, then add the kimchi and garlic and cook 3–4 minutes until the kimchi softens and browns a little.
+3. Add the rice, peas, gochujang, soy sauce, sugar and 2–3 tablespoons of the kimchi juice. Stir-fry 4–5 minutes, pressing the rice against the pan so it crisps.
+4. Meanwhile, fry the eggs in the remaining oil in a nonstick skillet until the whites are set and the yolks are runny.
+5. Stir the sesame oil into the rice and serve topped with the eggs, green onions and sesame seeds.
+tip: Older, sourer kimchi makes the best fried rice.
+
+=== Gochujang Chicken with Sesame Broccoli
+id: gochujang-chicken-broccoli
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven, stovetop
+method: sheet-pan
+season: all
+cuisine: Korean
+protein: chicken
+spice: 1
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Sticky sweet-spicy gochujang chicken thighs and broccoli roasted on one pan, over rice with sesame and green onion.
+toddler: Gochujang is spicy, so toss a few pieces of her chicken in a little honey and soy sauce instead.
+ing:
+- 1 1/2 cup rice_white
+- 3 tbsp gochujang
+- 2 tbsp honey
+- 2 tbsp soy_sauce
+- 1 tbsp rice_vinegar
+- 1 tbsp sesame_oil
+- 2 clove garlic | grated
+- 1 tbsp ginger | grated
+- 1 1/2 lb chicken_thigh | boneless, skinless
+- 1 head broccoli | cut into florets
+- 2 tbsp vegetable_oil
+- 1/2 tsp salt
+- 3 green_onion | sliced
+- 2 tsp sesame_seeds
+steps:
+1. Heat the oven to 425°F and line a sheet pan with foil. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Whisk the gochujang, honey, soy sauce, vinegar, sesame oil, garlic and ginger. Toss the chicken with half of it.
+3. Toss the broccoli with the oil and salt. Put the chicken in the middle of the pan with the broccoli around it and roast 18 minutes.
+4. Brush the chicken with the remaining sauce and roast 3–4 minutes more, until 175°F and sticky, with the broccoli browned at the edges.
+5. Slice the chicken and serve over rice with the broccoli, green onions and sesame seeds.
+tip: Lining the pan with foil makes cleanup easy; the glaze gets sticky.
+ahead: 5 | Whisk the gochujang sauce (step 2)
+
+=== Spicy Korean Pork Stir-Fry
+id: spicy-pork-stir-fry
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Korean
+protein: pork
+spice: 2
+kid: 1
+leftovers: yes
+set: world-2026
+desc: Thin-sliced pork stir-fried with onion and zucchini in a fiery-sweet gochujang sauce, with rice and lettuce leaves for wrapping (inspired by jeyuk bokkeum).
+toddler: This one is spicy: set aside a few pork slices before saucing and cook them with a splash of soy sauce for her.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/4 lb pork_chop | boneless, sliced very thin
+- 3 tbsp gochujang
+- 1 tbsp soy_sauce
+- 1 tbsp brown_sugar
+- 1 tbsp sesame_oil
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1/2 tsp red_pepper_flakes
+- 1 tbsp vegetable_oil
+- 1 yellow_onion | sliced
+- 1 zucchini | halved and sliced
+- 4 green_onion | cut into 2-inch pieces
+- 1 heart romaine | leaves separated
+- 1 tsp sesame_seeds
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Mix the gochujang, soy sauce, brown sugar, sesame oil, garlic, ginger and pepper flakes, and toss with the pork.
+3. Heat the oil in a large skillet over high. Stir-fry the onion and zucchini 3 minutes, then push them aside.
+4. Add the pork with all its sauce and stir-fry 5–6 minutes until cooked through and sticky, adding the green onions for the last minute.
+5. Sprinkle with sesame seeds and serve with the rice and lettuce leaves for wrapping.
+tip: For less heat, leave out the pepper flakes; the gochujang still brings plenty.
+ahead: 1 | Slice the pork and toss it with the sauce (step 2)
+
+=== Chicken Katsu with Cabbage Salad
+id: chicken-katsu
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Japanese
+protein: chicken
+spice: 0
+kid: 3
+leftovers: no
+set: world-2026
+desc: Crispy panko-crusted chicken cutlets with a tangy-sweet katsu sauce, crunchy cabbage salad and rice.
+toddler: Katsu strips are perfect finger food; cut them small and give her a little sauce for dipping.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/2 lb chicken_breast | 2 large breasts
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 1/3 cup flour
+- 2 egg | beaten
+- 1 1/2 cup panko
+- 1/3 cup vegetable_oil
+- 3 tbsp ketchup
+- 1 tbsp worcestershire
+- 1 tbsp soy_sauce
+- 2 tsp sugar | 1 for the sauce, 1 for the salad
+- 4 cup coleslaw_mix
+- 2 tbsp rice_vinegar
+- 1 tsp sesame_oil
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Slice each breast in half horizontally and pound to an even 1/2 inch. Season with the salt and pepper, then coat each cutlet in flour, then egg, then panko, pressing so it sticks.
+3. Heat the oil in a large skillet over medium-high until a crumb of panko sizzles. Fry the cutlets in two batches, 3–4 minutes per side, until deep golden and 165°F. Drain on a rack or paper towels.
+4. Stir the ketchup, Worcestershire, soy sauce and 1 teaspoon sugar for the katsu sauce. Toss the coleslaw mix with the vinegar, sesame oil, remaining sugar and a pinch of salt.
+5. Slice the katsu into strips and serve with the rice, cabbage salad and sauce.
+tip: Rest the cutlets on a rack instead of a plate so the bottoms stay crunchy.
+ahead: 1 | Bread the cutlets (step 2) and refrigerate them uncovered on a rack
+ahead: 7 | Stir the katsu sauce (ketchup, Worcestershire, soy sauce and 1 teaspoon sugar)
+
+=== Miso-Glazed Salmon with Bok Choy
+id: miso-salmon-bok-choy
+meal: dinner
+time: 25
+active: 10
+serves: 4
+equip: oven, stovetop
+method: sheet-pan
+season: all
+cuisine: Japanese
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: world-2026
+desc: Salmon roasted under a sweet-savory miso glaze alongside tender baby bok choy, served with rice, sesame and green onion.
+toddler: Flake her salmon over rice, checking for bones, and chop the bok choy small.
+ing:
+- 1 1/2 cup rice_white
+- 3 tbsp miso
+- 2 tbsp honey
+- 1 tbsp soy_sauce
+- 1 tbsp rice_vinegar
+- 1 tbsp ginger | grated
+- 1 1/2 lb salmon_fillet | 4 portions
+- 1 1/2 lb baby_bok_choy | halved lengthwise
+- 1 tbsp vegetable_oil
+- 1 tsp sesame_oil
+- 1/4 tsp salt
+- 2 green_onion | sliced
+- 1 tsp sesame_seeds
+steps:
+1. Heat the oven to 425°F and line a sheet pan with foil. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Whisk the miso, honey, soy sauce, vinegar and ginger.
+3. Toss the bok choy with the oil, sesame oil and salt and lay it cut-side down on the pan. Set the salmon in the middle and spread the miso glaze over the tops.
+4. Roast 10–12 minutes until the salmon flakes easily (125–130°F) and the bok choy is tender with browned edges.
+5. Serve with the rice, green onions and sesame seeds.
+tip: For a deeper glaze, run the pan under the broiler for the last 1–2 minutes, watching closely.
+ahead: 7 | Whisk the miso glaze (step 2)
+
+=== Japanese Chicken Curry
+id: japanese-chicken-curry
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: one-pot
+season: all
+cuisine: Japanese
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: world-2026
+desc: A mild, gently sweet Japanese-style curry of chicken, potatoes and carrots in a thick, glossy gravy, over rice.
+toddler: Very mild and a little sweet; mash her potatoes and carrots a bit and cut the chicken small.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/4 lb chicken_thigh | boneless, skinless, cut into bite-size pieces
+- 1 tbsp vegetable_oil
+- 1 yellow_onion | sliced
+- 2 carrot | cut into bite-size chunks
+- 12 oz baby_potato | quartered
+- 3 cup chicken_broth
+- 3 tbsp butter
+- 3 tbsp flour
+- 4 tsp curry_powder
+- 2 tbsp ketchup
+- 1 tbsp soy_sauce
+- 1 tbsp honey
+- 1 tsp worcestershire
+- 1/4 tsp salt
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the oil in a pot over medium-high and brown the chicken 4 minutes. Add the onion and carrots and cook 3 minutes.
+3. Add the potatoes and broth, bring to a boil, then cover and simmer 12–15 minutes until the vegetables are tender.
+4. Meanwhile, melt the butter in a small skillet over medium-low. Whisk in the flour and cook 3–4 minutes until light brown, then stir in the curry powder for 30 seconds and take it off the heat.
+5. Whisk a ladle of the broth into the roux until smooth, then stir it into the pot with the ketchup, soy sauce, honey, Worcestershire and salt. Simmer 3–4 minutes until thick and glossy, and serve over the rice.
+tip: It thickens as it sits; loosen leftovers with a splash of water.
+
+=== Miso Noodle Soup with Tofu and Soft Eggs
+id: miso-noodle-soup
+meal: both
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: soup
+season: fall, winter, spring
+cuisine: Japanese
+protein: tofu
+spice: 0
+kid: 3
+leftovers: no
+set: world-2026
+desc: A soothing ginger-miso broth with noodles, tofu, mushrooms and spinach, topped with jammy soft-boiled eggs.
+toddler: Cut her noodles short and the tofu small, and let her bowl cool well.
+ing:
+- 4 egg
+- 8 oz lo_mein
+- 1 tbsp ginger | grated
+- 4 oz mushroom | sliced
+- 14 oz tofu_firm | cut into small cubes
+- 1 tbsp soy_sauce
+- 5 tbsp miso
+- 4 cup baby_spinach
+- 4 green_onion | sliced
+- 1 tsp sesame_oil
+steps:
+1. Lower the eggs into boiling water and cook 7 minutes, then move them to ice water. Cook the noodles in the same water according to the package, then drain and rinse.
+2. Bring 6 cups water, the ginger and mushrooms to a simmer in a pot and cook 3 minutes.
+3. Add the tofu and soy sauce and simmer 2 minutes.
+4. Turn the heat to low. Whisk the miso with a ladle of the hot broth until smooth, stir it into the pot, and add the spinach until it wilts. Don't let it boil once the miso is in.
+5. Divide the noodles among bowls, ladle the soup over and top with the halved eggs, green onions and a few drops of sesame oil.
+tip: Boiling miso dulls its flavor, so keep the soup just below a simmer after adding it.
+
+=== Okonomiyaki (Japanese Cabbage Pancakes)
+id: okonomiyaki
+meal: both
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Japanese
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+set: world-2026
+desc: Savory cabbage pancakes with bacon and green onion, brushed with a tangy-sweet sauce and drizzled with mayo.
+toddler: Cut her wedges into strips; the sauce is sweet and mild.
+ing:
+- 1 cup flour
+- 4 egg
+- 4 tsp soy_sauce | 1 tablespoon for the batter, 1 teaspoon for the sauce
+- 6 cup coleslaw_mix
+- 4 green_onion | sliced
+- 6 slice bacon | halved
+- 2 tbsp vegetable_oil
+- 3 tbsp ketchup
+- 1 tbsp worcestershire
+- 1 tbsp honey
+- 3 tbsp mayo
+- 1 tsp sesame_seeds
+steps:
+1. Whisk the flour, eggs, 3/4 cup water and 1 tablespoon soy sauce into a smooth batter. Fold in the cabbage and most of the green onions.
+2. Heat 1 tablespoon oil in a large nonstick skillet over medium. Add half the batter, spread it into a 9-inch round about 3/4 inch thick, and lay half the bacon on top.
+3. Cook 5–6 minutes until golden underneath. Slide it onto a plate, flip it back into the pan bacon-side down and cook 5–6 minutes more until the bacon is crisp and the center is set. Repeat with the remaining oil, batter and bacon.
+4. Stir the ketchup, Worcestershire, honey and remaining soy sauce for the sauce.
+5. Cut into wedges, brush with the sauce, drizzle with mayo and sprinkle with the remaining green onions and sesame seeds.
+tip: Two skillets side by side get dinner on the table twice as fast.
+
+=== Kung Pao Chicken
+id: kung-pao-chicken
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Chinese
+protein: chicken
+spice: 2
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Juicy chicken stir-fried with peppers, celery, chili and garlic in a glossy sweet-tangy sauce with roasted peanuts.
+toddler: Take out a few pieces of chicken before the chili goes in (step 4) and toss them with a little sauce; skip the peanuts.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/4 lb chicken_thigh | boneless, skinless, cut into 3/4-inch pieces
+- 3 tbsp soy_sauce | 1 for the chicken, 2 for the sauce
+- 5 tsp cornstarch | 1 tablespoon for the chicken, 2 teaspoons for the sauce
+- 1 tbsp rice_vinegar
+- 1 tbsp hoisin
+- 1 tbsp brown_sugar
+- 2 tbsp vegetable_oil
+- 1/2 tsp red_pepper_flakes
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1 bell_pepper | diced
+- 2 stalk celery | sliced
+- 4 green_onion | sliced
+- 1/2 cup peanuts
+- 1 tsp sesame_oil
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Toss the chicken with 1 tablespoon soy sauce and 1 tablespoon cornstarch. Whisk the remaining soy sauce and cornstarch with the vinegar, hoisin, brown sugar and 1/3 cup water.
+3. Heat 1 tablespoon oil in a large skillet over high. Stir-fry the chicken 5–6 minutes until browned and cooked through, then move to a plate.
+4. Add the remaining oil, pepper flakes, garlic and ginger for 30 seconds, then the bell pepper and celery for 2–3 minutes.
+5. Return the chicken, add the sauce and toss 1 minute until glossy. Stir in the peanuts, green onions and sesame oil, and serve over the rice.
+tip: Use half the pepper flakes for a milder version; the sweet-tangy sauce carries it.
+
+=== Garlic Green Beans with Pork
+id: garlic-green-beans-pork
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Chinese
+protein: pork
+spice: 1
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Blistered, wrinkly green beans tossed with crispy garlicky ground pork in a savory soy-hoisin sauce, over rice (inspired by Sichuan dry-fried beans).
+toddler: Cut her green beans into small pieces; the pepper flakes go only on the grown-ups' plates.
+ing:
+- 1 1/2 cup rice_white
+- 1 lb green_beans | trimmed
+- 2 tbsp vegetable_oil
+- 12 oz ground_pork
+- 4 clove garlic | minced
+- 1 tbsp ginger | grated
+- 2 tbsp soy_sauce
+- 1 tbsp hoisin
+- 1 tsp sugar
+- 1 tsp rice_vinegar
+- 1 tsp sesame_oil
+- 2 green_onion | sliced
+- 1/4 tsp red_pepper_flakes
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes. Pat the beans very dry.
+2. Heat 1 tablespoon oil in a large skillet over medium-high. Cook the beans in a single layer 6–8 minutes, turning now and then, until blistered and wrinkled in spots. Move to a plate.
+3. Add the remaining oil and the pork and cook, breaking it up, 5–6 minutes until browned and a little crisp.
+4. Add the garlic and ginger for 30 seconds, then the soy sauce, hoisin, sugar and vinegar.
+5. Return the beans and toss 1–2 minutes to coat. Drizzle with the sesame oil, top with green onions and serve over rice, with pepper flakes for the grown-ups.
+tip: Dry beans blister; wet ones steam, so pat them well.
+
+=== Hot and Sour Soup with Pork and Tofu
+id: hot-sour-soup
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: soup
+season: fall, winter, spring
+cuisine: Chinese
+protein: pork
+spice: 1
+kid: 1
+leftovers: yes
+set: world-2026
+desc: A peppery, tangy broth with silky egg ribbons, mushrooms, tofu, carrots and a little ground pork, finished with sesame oil.
+toddler: Ladle her bowl before the pepper and sriracha go in (step 5).
+ing:
+- 8 oz ground_pork
+- 1 tbsp vegetable_oil
+- 8 oz mushroom | sliced
+- 1 carrot | cut into thin matchsticks
+- 1 tbsp ginger | grated
+- 2 clove garlic | minced
+- 4 cup chicken_broth
+- 2 tbsp soy_sauce
+- 4 tbsp rice_vinegar
+- 1 tsp sugar
+- 14 oz tofu_firm | cut into thin strips
+- 3 tbsp cornstarch
+- 2 egg | beaten
+- 1 tsp sesame_oil
+- 1/2 tsp black_pepper
+- 1 tsp sriracha
+- 4 green_onion | sliced
+steps:
+1. Heat the oil in a pot over medium-high and brown the pork 4–5 minutes, breaking it up. Add the mushrooms, carrot, ginger and garlic and cook 3 minutes.
+2. Add the broth, 2 cups water, the soy sauce, vinegar and sugar and bring to a boil. Add the tofu and simmer 3 minutes.
+3. Whisk the cornstarch with 1/4 cup cold water, stir it into the soup and simmer 1–2 minutes until slightly thickened.
+4. Turn the heat to low and slowly drizzle in the eggs while gently stirring in one direction to make ribbons.
+5. Off the heat, stir in the sesame oil. Ladle the toddler's bowl, then stir the pepper and sriracha into the pot and top with green onions.
+tip: The vinegar fades as it sits; add a splash more when reheating.
+
+=== Dan Dan Noodles
+id: dan-dan-noodles
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Chinese
+protein: pork
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: Chewy noodles in a nutty sesame-peanut sauce with crispy savory pork, bok choy and a drizzle of quick chili oil.
+toddler: Leave the chili oil off hers, cut the noodles short and skip the peanuts.
+ing:
+- 12 oz lo_mein
+- 3 baby_bok_choy | quartered
+- 2 tbsp vegetable_oil
+- 12 oz ground_pork
+- 2 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1 tbsp hoisin
+- 3 tbsp soy_sauce | 1 for the pork, 2 for the sauce
+- 2 tbsp tahini
+- 1 tbsp peanut_butter
+- 1 tbsp rice_vinegar
+- 2 tsp sugar
+- 1 tbsp sesame_oil
+- 1/2 tsp red_pepper_flakes
+- 3 green_onion | sliced
+- 2 tbsp peanuts | chopped
+steps:
+1. Cook the noodles according to the package, adding the bok choy for the last minute. Save 1/2 cup of the cooking water, then drain.
+2. Heat 1 tablespoon oil in a skillet over medium-high. Cook the pork, breaking it up, 6–8 minutes until browned and crisp in spots. Add the garlic, ginger, hoisin and 1 tablespoon soy sauce and cook 1 minute.
+3. Whisk the tahini, peanut butter, remaining soy sauce, vinegar, sugar, sesame oil and 1/4 cup of the hot noodle water until smooth.
+4. For quick chili oil, warm the pepper flakes in the remaining oil in a small pan 1 minute. Toss the noodles with the sesame sauce, loosening with more noodle water.
+5. Divide into bowls and top with the pork, bok choy, green onions and peanuts, with chili oil drizzled over the grown-ups' bowls.
+tip: Tahini stands in for Chinese sesame paste and works beautifully.
+
+=== Saag Paneer
+id: saag-paneer
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, blender
+method: one-pot
+season: all
+cuisine: Indian
+protein: vegetarian
+spice: 1
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Golden paneer in a creamy, garlicky spinach sauce warmed with cumin and garam masala, with warm naan.
+toddler: With the seeds out, the jalapeño adds only gentle warmth; give her extra naan and cut the paneer small.
+ing:
+- 12 oz paneer | cut into 3/4-inch cubes
+- 1 tbsp vegetable_oil
+- 1 tbsp butter
+- 1 yellow_onion | finely chopped
+- 4 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1 jalapeno | seeded and minced
+- 1 tsp cumin
+- 1 tsp coriander
+- 1/2 tsp turmeric
+- 1 lb baby_spinach
+- 1/3 cup heavy_cream
+- 1 tsp garam_masala
+- 1/2 tsp salt
+- 4 naan
+steps:
+1. Heat the oil in a large skillet over medium-high and brown the paneer 4–5 minutes, turning, until golden on a few sides. Move to a plate.
+2. Lower the heat to medium, add the butter and onion and cook 5 minutes until soft. Add the garlic, ginger, jalapeño, cumin, coriander and turmeric and cook 1 minute.
+3. Add the spinach by handfuls with 1/4 cup water, stirring until it all wilts, 3–4 minutes.
+4. Blend until mostly smooth, return to the pan and stir in the cream, garam masala and salt. Simmer 2 minutes.
+5. Fold in the paneer and warm through 2 minutes. Serve with warm naan.
+tip: Leave the sauce a little textured; it doesn't need to be perfectly smooth.
+
+=== Tadka Dal with Rice
+id: tadka-dal
+meal: both
+time: 30
+active: 10
+serves: 4
+equip: stovetop
+method: one-pot
+season: all
+cuisine: Indian
+protein: vegetarian
+spice: 1
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Creamy red lentils simmered with turmeric and tomato, finished with a sizzling butter tadka of onion, garlic, cumin and chili, over rice.
+toddler: Scoop her dal before the tadka goes in; dal and rice are great toddler food.
+ing:
+- 1 1/2 cup red_lentils | rinsed
+- 1/2 tsp turmeric
+- 2 tomato | chopped
+- 3 cup baby_spinach
+- 1 tsp salt
+- 1 1/2 cup rice_white
+- 3 tbsp butter
+- 1/2 yellow_onion | thinly sliced
+- 4 clove garlic | thinly sliced
+- 1 tbsp ginger | grated
+- 1 tsp cumin
+- 1/4 tsp red_pepper_flakes
+- 1 tsp garam_masala
+- 1 lemon | juiced
+- 1/4 cup cilantro | chopped
+steps:
+1. Simmer the lentils with 4 cups water, the turmeric and tomatoes, partly covered, 20 minutes, stirring now and then, until soft and creamy. Stir in the spinach and salt.
+2. Meanwhile, start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+3. For the tadka, melt the butter in a small skillet over medium and cook the onion 5–6 minutes until golden. Add the garlic, ginger, cumin and pepper flakes and cook 1 minute until fragrant.
+4. Pour the sizzling tadka into the dal with the garam masala and lemon juice and stir.
+5. Serve over the rice, topped with cilantro.
+tip: Dal thickens as it cools; stir in hot water to loosen leftovers.
+
+=== Keema Matar (Spiced Turkey with Peas)
+id: keema-matar
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Indian
+protein: turkey
+spice: 1
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Ground turkey simmered with onion, tomato, ginger, garlic, garam masala and sweet peas, with warm naan and cucumber raita.
+toddler: The raita cools any heat; leave the jalapeño out if she's sensitive.
+ing:
+- 2 tbsp vegetable_oil
+- 1 yellow_onion | finely chopped
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1 jalapeno | seeded and minced
+- 1 1/2 tsp garam_masala
+- 1 tsp cumin
+- 1 tsp coriander
+- 1/2 tsp turmeric
+- 1 1/4 lb ground_turkey
+- 1 can diced_tomato
+- 1 tsp salt
+- 1 1/2 cup peas_frozen
+- 1 cup greek_yogurt
+- 1 cucumber | half grated, half sliced
+- 1/4 cup cilantro | chopped
+- 4 naan
+steps:
+1. Heat the oil in a large skillet over medium and cook the onion 6 minutes until golden at the edges.
+2. Add the garlic, ginger, jalapeño and spices and cook 1 minute.
+3. Add the turkey and cook, breaking it up, 5–6 minutes until no longer pink.
+4. Add the tomatoes and 3/4 teaspoon salt and simmer 8 minutes until thick. Stir in the peas and cook 3 minutes more.
+5. Squeeze the grated cucumber dry and stir it into the yogurt with the remaining salt for raita. Warm the naan and serve with the keema, raita, sliced cucumber and cilantro.
+tip: Keema freezes well; make a double batch for an easy night.
+ahead: 3 | Make the raita (yogurt, grated cucumber and salt)
+
+=== Tandoori Shrimp with Mint Yogurt and Cumin Rice
+id: tandoori-shrimp
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: broiler, stovetop
+method: sheet-pan
+season: spring, summer
+cuisine: Indian
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: Yogurt-and-spice marinated shrimp broiled with peppers and onion until charred at the edges, with fragrant cumin rice and a cool mint yogurt.
+toddler: Chop her shrimp small; the yogurt keeps it mild, and the mint yogurt is good for dipping.
+ing:
+- 1 tbsp butter
+- 1 1/2 cup rice_white
+- 2 tsp cumin | 1 for the rice, 1 for the shrimp
+- 3/4 tsp salt
+- 1 1/4 cup greek_yogurt | 1/2 cup for the marinade, 3/4 cup for the sauce
+- 1 lemon | juiced
+- 2 clove garlic | grated
+- 1 tbsp ginger | grated
+- 1 1/2 tsp garam_masala
+- 2 tsp paprika
+- 1/2 tsp turmeric
+- 1/4 tsp red_pepper_flakes
+- 1 1/4 lb shrimp | large, peeled, deveined and thawed
+- 1 red_onion | cut into wedges
+- 1 bell_pepper | cut into chunks
+- 1 tbsp vegetable_oil
+- 1/2 cup mint | chopped
+- 1/2 cucumber | diced
+steps:
+1. Melt the butter in a saucepan, stir in the rice and 1 teaspoon cumin for 1 minute, then add 2 1/4 cups water and 1/4 teaspoon salt. Simmer covered 15 minutes; rest 5 minutes.
+2. Heat the broiler with a rack 4 inches from the heat. Line a sheet pan with foil and oil it.
+3. Stir 1/2 cup yogurt with half the lemon juice, the garlic, ginger, garam masala, paprika, turmeric, remaining cumin, pepper flakes and 1/4 teaspoon salt. Toss with the shrimp.
+4. Toss the onion and pepper with the oil and a pinch of salt and broil 5 minutes. Add the shrimp in a single layer and broil 4–6 minutes, turning once, until charred at the edges and pink.
+5. Stir the remaining yogurt with the mint, cucumber, remaining lemon juice and salt. Serve the shrimp and vegetables with the cumin rice and mint yogurt.
+tip: Marinate no more than 30 minutes; the yogurt and lemon soften shrimp if left longer.
+
+=== Aloo Matar with Chickpeas
+id: aloo-matar
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: one-pot
+season: all
+cuisine: Indian
+protein: vegetarian
+spice: 1
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Tender potatoes, sweet peas and chickpeas in a gently spiced tomato-onion gravy, with yogurt, cilantro and warm naan.
+toddler: Mash some potato and peas for her; the yogurt cools any heat.
+ing:
+- 2 tbsp vegetable_oil
+- 1 yellow_onion | finely chopped
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1 tsp cumin
+- 1 tsp coriander
+- 1/2 tsp turmeric
+- 1/4 tsp red_pepper_flakes
+- 1 can diced_tomato
+- 1 1/2 lb baby_potato | cut into 3/4-inch pieces
+- 3/4 tsp salt
+- 1 can chickpeas | drained and rinsed
+- 1 1/2 cup peas_frozen
+- 1 1/2 tsp garam_masala
+- 1/2 cup greek_yogurt
+- 1/4 cup cilantro | chopped
+- 4 naan
+steps:
+1. Heat the oil in a large pot over medium and cook the onion 6 minutes until golden.
+2. Add the garlic, ginger, cumin, coriander, turmeric and pepper flakes and cook 1 minute.
+3. Add the tomatoes, potatoes, salt and 1 1/2 cups water. Cover and simmer 15–18 minutes until the potatoes are tender.
+4. Stir in the chickpeas, peas and garam masala and simmer uncovered 3–4 minutes, mashing a few potatoes to thicken the gravy.
+5. Serve topped with yogurt and cilantro, with warm naan.
+tip: Cut the potatoes small and even so they cook in time.
+
+=== Masala Omelette Wraps
+id: masala-omelette-wraps
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: all
+cuisine: Indian
+protein: eggs
+spice: 1
+kid: 3
+leftovers: no
+set: world-2026
+desc: Fluffy Indian-style omelettes with onion, tomato, cilantro and a little chili, cooked right onto warm tortillas and rolled with mint yogurt.
+toddler: Beat her egg separately with a little onion and tomato and no jalapeño, and cut her wrap into rounds.
+ing:
+- 8 egg
+- 1/2 red_onion | finely chopped
+- 1 tomato | seeded and diced
+- 1/2 jalapeno | minced
+- 1/4 cup cilantro | chopped
+- 1/2 tsp turmeric
+- 1/2 tsp cumin
+- 1/2 tsp salt
+- 1/2 cup greek_yogurt
+- 2 tbsp mint | chopped
+- 2 tbsp butter
+- 4 tortilla_flour
+- 1 cucumber | sliced
+steps:
+1. Beat the eggs with the onion, tomato, jalapeño, cilantro, turmeric, cumin and salt.
+2. Stir the yogurt with the mint and a pinch of salt.
+3. Melt 1/2 tablespoon butter in a nonstick skillet over medium. Pour in a quarter of the eggs, tilt to spread and cook 2 minutes until nearly set. Lay a tortilla on top, press, then flip and cook 30 seconds to warm the tortilla.
+4. Slide it out egg-side up, spread with mint yogurt and roll up. Repeat with the rest.
+5. Serve warm with the cucumber slices.
+tip: The tortilla sticks to the egg as it sets, so you get the omelette and the wrap in one step.

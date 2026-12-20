@@ -1,0 +1,887 @@
+=== Falafel-Spiced Chickpea Patties with Tahini Sauce
+id: chickpea-falafel-patties
+meal: both
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: all
+cuisine: Middle Eastern
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Crispy pan-fried patties of chickpeas, herbs, garlic and cumin tucked into warm pitas with tahini sauce, tomato and cucumber.
+toddler: The patties are good finger food; break them up and give her a little tahini sauce and cucumber sticks.
+ing:
+- 2 can chickpeas | drained, rinsed and patted dry
+- 1/2 cup parsley | finely chopped
+- 1/4 cup cilantro | finely chopped
+- 3 green_onion | finely chopped
+- 3 clove garlic | minced, 2 for the patties, 1 for the sauce
+- 1 tsp cumin
+- 1 tsp coriander
+- 3/4 tsp salt
+- 1 egg
+- 1/3 cup flour
+- 1/4 cup vegetable_oil
+- 1/4 cup tahini
+- 1 lemon | juiced
+- 4 pita
+- 2 tomato | sliced
+- 1 cucumber | sliced
+- 1/4 red_onion | thinly sliced
+steps:
+1. Mash the chickpeas in a large bowl with a potato masher until mostly broken down but still a little chunky. Stir in the parsley, cilantro, green onions, 2 cloves garlic, the cumin, coriander, 1/2 teaspoon salt, the egg and flour until the mixture holds together.
+2. Shape into 12 patties about 1/2 inch thick.
+3. Heat half the oil in a large nonstick skillet over medium-high. Fry the patties in two batches, 3–4 minutes per side, until deep golden and crisp, adding the remaining oil for the second batch.
+4. Whisk the tahini with the lemon juice, remaining garlic, remaining salt and 3–4 tablespoons water until smooth and pourable.
+5. Warm the pitas and fill with the patties, tomato, cucumber, red onion and tahini sauce.
+tip: Pat the chickpeas very dry; wet chickpeas make soft patties.
+ahead: 1 | Mix and shape the patties (steps 1–2) and refrigerate them on a plate
+ahead: 4 | Whisk the tahini sauce (step 4)
+
+=== Moroccan Vegetable Couscous with Chickpeas
+id: moroccan-vegetable-couscous
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: one-pot
+season: fall, winter, spring
+cuisine: Moroccan
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+set: world-2026
+desc: A fragrant, gently sweet stew of carrots, butternut squash, zucchini and chickpeas spiced with cumin, cinnamon and ginger, over fluffy couscous.
+toddler: Mash some squash, carrot and chickpeas into her couscous; leave off the almonds (a choking risk).
+ing:
+- 2 tbsp olive_oil
+- 1 yellow_onion | chopped
+- 2 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1 tsp cumin
+- 1 tsp coriander
+- 1 tsp paprika
+- 1/2 tsp cinnamon
+- 1/2 tsp turmeric
+- 2 carrot | sliced 1/2 inch thick
+- 2 cup butternut_squash | 3/4-inch cubes
+- 1 can diced_tomato
+- 2 cup vegetable_broth
+- 1 tbsp honey
+- 3/4 tsp salt
+- 1 can chickpeas | drained and rinsed
+- 1 zucchini | cut into 3/4-inch pieces
+- 1 1/2 cup couscous
+- 1 tbsp butter
+- 1/2 cup greek_yogurt
+- 1/4 cup cilantro | chopped
+- 1/4 cup almonds_sliced | toasted
+- 1 lemon | cut into wedges
+steps:
+1. Heat the oil in a large pot over medium and cook the onion 5 minutes. Add the garlic, ginger and spices and cook 1 minute.
+2. Add the carrots, squash, tomatoes, broth, honey and 1/2 teaspoon salt. Bring to a boil, then cover and simmer 12 minutes.
+3. Add the chickpeas and zucchini and simmer uncovered 6–8 minutes until all the vegetables are tender.
+4. Meanwhile, bring 1 3/4 cups water, the butter and remaining salt to a boil. Stir in the couscous, cover, turn off the heat and let stand 5 minutes, then fluff.
+5. Serve the stew over the couscous, topped with yogurt, cilantro and almonds, with lemon wedges.
+tip: Toast the almonds in a dry skillet for 2–3 minutes while the stew simmers.
+
+=== Moroccan-Spiced Salmon with Carrots and Chickpeas
+id: moroccan-salmon-sheet-pan
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven
+method: sheet-pan
+season: fall, winter, spring
+cuisine: Moroccan
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: world-2026
+desc: Salmon rubbed with cumin, paprika and a touch of cinnamon, roasted on one pan with carrots and crispy chickpeas, with lemon-herb yogurt and warm pita.
+toddler: Flake her salmon, checking for bones, and give her soft carrots; mash a few chickpeas, since crisp whole ones are a choking risk.
+ing:
+- 1 tsp cumin
+- 1 tsp paprika
+- 1 tsp coriander
+- 1/4 tsp cinnamon
+- 1 tsp salt
+- 6 carrot | cut into sticks
+- 1 can chickpeas | drained, rinsed and patted dry
+- 3 tbsp olive_oil
+- 1 1/2 lb salmon_fillet | 4 portions
+- 1 tbsp honey
+- 3/4 cup greek_yogurt
+- 1 lemon | zested and juiced
+- 1/4 cup parsley | chopped
+- 4 pita
+steps:
+1. Heat the oven to 425°F. Mix the spices with 3/4 teaspoon salt.
+2. Toss the carrots and chickpeas with 2 tablespoons oil and half the spice mix on a large sheet pan and roast 12 minutes.
+3. Brush the salmon with the remaining oil and the honey and sprinkle with the rest of the spice mix. Push the vegetables aside, add the salmon and roast 10–12 minutes until it flakes easily (125–130°F) and the chickpeas are crisp.
+4. Stir the yogurt with the lemon zest, half the lemon juice, half the parsley and the remaining salt.
+5. Warm the pitas in the oven for the last 3 minutes. Serve the salmon, carrots and chickpeas with the yogurt sauce, the remaining lemon juice and parsley.
+tip: Dry chickpeas get crisp in the oven; wet ones stay soft.
+ahead: 4 | Stir the lemon-herb yogurt (step 4)
+
+=== Turkish Eggs with Garlic Yogurt and Chili Butter
+id: turkish-eggs
+meal: both
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Turkish
+protein: eggs
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: Soft poached eggs on cool garlicky yogurt with sizzling paprika-chili butter and dill, with crusty bread for dragging through it all (çılbır).
+toddler: Cook her eggs until the yolks are firm and leave the chili out of her butter.
+ing:
+- 1 1/2 cup greek_yogurt | at room temperature
+- 1 clove garlic | grated
+- 3/4 tsp salt
+- 1 tbsp apple_cider_vinegar
+- 8 egg
+- 3 tbsp butter
+- 1 tsp paprika
+- 1/4 tsp red_pepper_flakes
+- 1/2 tsp dill_dried
+- 1 baguette | sliced
+- 1 cucumber | sliced
+- 1 cup cherry_tomato | halved
+steps:
+1. Stir the yogurt with the garlic and 1/4 teaspoon salt and spread it into 4 shallow bowls.
+2. Bring a wide pan of water to a gentle simmer with the vinegar. Crack the eggs into small cups and slip them into the water 4 at a time. Poach 3–4 minutes until the whites are set and the yolks runny, then lift out with a slotted spoon.
+3. Melt the butter in a small pan over medium until foamy, then stir in the paprika, pepper flakes and a pinch of salt and take it off the heat.
+4. Set 2 eggs on each bowl of yogurt, spoon the spiced butter over and sprinkle with the dill and remaining salt.
+5. Serve with the bread, cucumber and tomatoes.
+tip: Room-temperature yogurt keeps the eggs warm; take it out of the fridge when you start.
+
+=== Shrimp Saganaki with Orzo
+id: shrimp-saganaki
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: skillet
+season: spring, summer, fall
+cuisine: Greek
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: Shrimp simmered in a garlicky tomato sauce with oregano and a little chili, finished with melting feta and served over orzo.
+toddler: Chop her shrimp small and serve it with orzo and a little sauce.
+ing:
+- 1 cup orzo
+- 2 tbsp olive_oil
+- 1/2 yellow_onion | finely chopped
+- 3 clove garlic | sliced
+- 1/4 tsp red_pepper_flakes
+- 1 can diced_tomato
+- 1 tsp oregano
+- 1/2 tsp salt
+- 1 1/4 lb shrimp | peeled, deveined and thawed
+- 3/4 cup feta | crumbled
+- 1/4 cup parsley | chopped
+- 1 lemon | cut into wedges
+steps:
+1. Cook the orzo in boiling salted water 8–9 minutes, then drain and toss with a drizzle of oil.
+2. Heat the oil in a large skillet over medium and cook the onion 4 minutes. Add the garlic and pepper flakes and cook 1 minute.
+3. Add the tomatoes, oregano and salt and simmer 6–8 minutes until slightly thickened.
+4. Nestle the shrimp into the sauce, scatter the feta over, cover and simmer 4–5 minutes until the shrimp are pink and the feta softens.
+5. Sprinkle with parsley and serve over the orzo with lemon wedges.
+tip: Crusty bread is great for soaking up the extra sauce.
+
+=== Fattoush with Chicken
+id: fattoush-chicken
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: oven
+method: salad
+season: spring, summer
+cuisine: Lebanese
+protein: chicken
+spice: 0
+kid: 2
+leftovers: no
+set: world-2026
+desc: A crunchy Lebanese bread salad of romaine, cucumber, tomato, radish, mint and parsley with toasted pita chips and lemon-garlic dressing, topped with chicken.
+toddler: Give her shredded chicken, cucumber and soft pita; radishes and crisp chips can be hard to chew.
+ing:
+- 3 pita | torn into bite-size pieces
+- 5 tbsp olive_oil
+- 3/4 tsp salt
+- 1 lemon | zested and juiced
+- 1 clove garlic | grated
+- 1 tsp oregano
+- 2 heart romaine | chopped
+- 1 cucumber | diced
+- 2 tomato | diced
+- 6 radish | thinly sliced
+- 3 green_onion | sliced
+- 1/2 cup parsley | chopped
+- 1/4 cup mint | chopped
+- 3 cup chicken_rotisserie | shredded
+steps:
+1. Heat the oven to 400°F. Toss the pita with 2 tablespoons oil and 1/4 teaspoon salt on a sheet pan and bake 8–10 minutes until golden and crisp.
+2. Whisk the lemon zest and juice, garlic, oregano, remaining oil and remaining salt.
+3. Toss the romaine, cucumber, tomatoes, radishes, green onions, parsley and mint with most of the dressing.
+4. Add the pita chips and toss once more.
+5. Top with the chicken and drizzle with the rest of the dressing.
+tip: Add the pita chips right before serving so they stay crunchy.
+
+=== Chicken Tinga Tacos
+id: chicken-tinga-tacos
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, tacos
+season: all
+cuisine: Mexican
+protein: chicken
+spice: 1
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Shredded chicken simmered in a smoky chipotle-tomato sauce with onions, piled into warm tortillas with cabbage, avocado, cilantro and sour cream.
+toddler: Mix some of her shredded chicken with sour cream to soften the chipotle's smoky heat.
+ing:
+- 1 tbsp vegetable_oil
+- 1 yellow_onion | thinly sliced
+- 2 clove garlic | minced
+- 1 tsp chipotle_powder
+- 1 tsp oregano
+- 1/2 tsp cumin
+- 1 can tomato_sauce
+- 1/2 cup chicken_broth
+- 1 tsp brown_sugar
+- 1/2 tsp salt
+- 1 1/2 lb chicken_thigh | boneless, skinless
+- 12 tortilla_corn
+- 2 cup coleslaw_mix
+- 1 avocado | sliced
+- 1/4 cup cilantro | chopped
+- 1/2 cup sour_cream
+- 1 lime | cut into wedges
+steps:
+1. Heat the oil in a large skillet over medium and cook the onion 5 minutes until soft. Add the garlic, chipotle, oregano and cumin and cook 1 minute.
+2. Add the tomato sauce, broth, brown sugar and salt and bring to a simmer.
+3. Add the chicken, cover and simmer 15 minutes, turning once, until 175°F.
+4. Shred the chicken with two forks right in the pan and simmer uncovered 2–3 minutes until saucy but not soupy.
+5. Warm the tortillas and fill with the tinga, cabbage, avocado, cilantro and sour cream, with lime wedges.
+tip: Tinga is even better the next day and freezes well.
+ahead: 3 | Make the tinga (steps 1–4) and refrigerate; reheat while the tortillas warm
+
+=== Chorizo and Potato Tacos
+id: chorizo-potato-tacos
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop, microwave
+method: skillet, tacos
+season: all
+cuisine: Mexican
+protein: pork
+spice: 1
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Crispy diced potatoes and spicy chorizo in warm corn tortillas with salsa verde, onion, cilantro, avocado and cheese.
+toddler: Chorizo is spicy; crisp some of the plain potatoes in a little butter for her and serve them with cheese and avocado.
+ing:
+- 1 lb baby_potato | cut into 1/2-inch dice
+- 1 tbsp vegetable_oil
+- 12 oz chorizo | casings removed
+- 1/2 yellow_onion | diced
+- 12 tortilla_corn
+- 1/2 cup salsa_verde
+- 1/4 red_onion | finely diced
+- 1/4 cup cilantro | chopped
+- 1 avocado | sliced
+- 1/2 cup cheese_mexican
+- 1 lime | cut into wedges
+steps:
+1. Microwave the potatoes in a covered bowl with 2 tablespoons water 5 minutes until just tender, then drain.
+2. Heat the oil in a large skillet over medium-high. Cook the chorizo, breaking it up, 5–6 minutes until browned and cooked through. Scoop it out, leaving the fat behind.
+3. Add the potatoes and onion to the pan and cook 6–8 minutes, stirring now and then, until crisp and golden. Return the chorizo and toss.
+4. Warm the tortillas in a dry skillet.
+5. Fill with the chorizo and potatoes and top with salsa verde, red onion, cilantro, avocado and cheese, with lime wedges.
+tip: Leftovers make a great breakfast hash with a fried egg on top.
+
+=== Chilaquiles Verdes with Fried Eggs
+id: chilaquiles-verdes
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Mexican
+protein: eggs
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: Tortilla chips simmered briefly in tangy salsa verde, topped with melted cheese, fried eggs, avocado, sour cream, onion and cilantro.
+toddler: Salsa verde is tangy and mildly spicy; give her egg, cheese, avocado and a few softened chips.
+ing:
+- 1 1/2 cup salsa_verde
+- 1/2 cup chicken_broth
+- 8 egg
+- 1 tbsp vegetable_oil
+- 6 cup tortilla_chips | thick, sturdy chips
+- 1 cup cheese_mexican
+- 1 avocado | sliced
+- 1/2 cup sour_cream
+- 1/4 red_onion | thinly sliced
+- 1/4 cup cilantro | chopped
+steps:
+1. Simmer the salsa verde and broth in a large skillet over medium 3 minutes.
+2. Meanwhile, fry the eggs in the oil in a large nonstick skillet until the whites are set and the yolks are runny.
+3. Add the chips to the salsa and toss gently about 1 minute, until coated but still a little crunchy.
+4. Sprinkle with the cheese, cover and let it melt, about 1 minute.
+5. Serve right away topped with the eggs, avocado, sour cream, onion and cilantro.
+tip: Thick, restaurant-style chips hold up best; thin ones go soggy fast.
+
+=== Cuban-Style Picadillo with Rice
+id: picadillo
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Cuban
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Savory, slightly sweet ground beef simmered with peppers, onion, tomato, cumin, olives and capers, over white rice.
+toddler: Mild and a little sweet; pick out the olives or chop them fine.
+ing:
+- 1 1/2 cup rice_white
+- 1 tbsp olive_oil
+- 1 1/4 lb ground_beef
+- 1 yellow_onion | diced
+- 1 bell_pepper | diced
+- 3 clove garlic | minced
+- 1 tsp cumin
+- 1 tsp oregano
+- 1 can tomato_sauce
+- 1/4 cup kalamata_olives | sliced
+- 1 tbsp capers
+- 1 tbsp red_wine_vinegar
+- 1 tsp brown_sugar
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 1/4 cup parsley | chopped
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the oil in a large skillet over medium-high and brown the beef 5–6 minutes, breaking it up. Spoon off the extra fat.
+3. Add the onion and pepper and cook 5 minutes. Add the garlic, cumin and oregano for 1 minute.
+4. Stir in the tomato sauce, olives, capers, vinegar, brown sugar, salt, pepper and 1/4 cup water and simmer 8–10 minutes until thick.
+5. Serve over the rice, sprinkled with parsley.
+tip: Leftover picadillo makes great tacos or stuffed peppers.
+ahead: 3 | Cook the picadillo (steps 2–4) and refrigerate; reheat while the rice cooks
+
+=== Mojo Pork Chops with Black Beans and Rice
+id: mojo-pork-chops
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Cuban
+protein: pork
+spice: 0
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Pork chops marinated in a bright citrus-garlic mojo and seared golden, with cumin black beans, rice and extra mojo spooned over.
+toddler: Cut her pork small and mash some beans into her rice.
+ing:
+- 1 1/2 cup rice_white
+- 2 mandarin | juiced
+- 2 lime | juiced
+- 4 clove garlic | minced
+- 1 tsp oregano
+- 1 tsp cumin
+- 3 tbsp olive_oil
+- 1 tsp salt
+- 4 pork_chop | boneless
+- 1/2 yellow_onion | finely diced
+- 1 can black_beans | drained and rinsed
+- 1/4 cup cilantro | chopped
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Make the mojo: whisk the mandarin and lime juices, garlic, oregano, 1/2 teaspoon cumin, 1 tablespoon oil and 1/2 teaspoon salt. Pour half over the chops and let them sit 10 minutes; save the rest for serving.
+3. Heat 1 tablespoon oil in a saucepan over medium and cook the onion 4 minutes. Add the beans, remaining cumin, 1/4 teaspoon salt and 1/3 cup water and simmer 5 minutes, mashing a few beans.
+4. Pat the chops dry and season with the remaining salt. Sear in the remaining oil in a skillet over medium-high 4–5 minutes per side to 145°F, then rest 5 minutes.
+5. Serve the chops with the rice and beans, with the reserved mojo spooned over and cilantro on top.
+tip: Mandarins and lime stand in for the sour oranges used in Cuba.
+ahead: 1 | Make the mojo and marinate the chops in half of it (step 2)
+
+=== Lomo Saltado (Peruvian Beef Stir-Fry)
+id: lomo-saltado
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, microwave
+method: stir-fry
+season: all
+cuisine: Peruvian
+protein: beef
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: A Peruvian-Chinese favorite: sirloin strips stir-fried with red onion, tomato, soy sauce and vinegar, tossed with crispy potatoes and served with rice.
+toddler: Cut her beef and potatoes small; the jalapeño strips are easy to pick out.
+ing:
+- 1 cup rice_white
+- 1 lb baby_potato | cut into wedges
+- 3 tbsp vegetable_oil
+- 1 1/4 lb sirloin_steak | cut into thin strips
+- 1 tsp cumin
+- 1/2 tsp salt
+- 1/2 tsp black_pepper
+- 1 red_onion | cut into thick wedges
+- 3 clove garlic | minced
+- 1 jalapeno | seeded and cut into strips
+- 3 tomato | cut into wedges
+- 3 tbsp soy_sauce
+- 2 tbsp red_wine_vinegar
+- 1/4 cup cilantro | chopped
+steps:
+1. Start the rice: rinse, then simmer with 1 1/2 cups water, covered, 15 minutes; rest 5 minutes.
+2. Microwave the potatoes in a covered bowl with 2 tablespoons water 5 minutes, then drain. Crisp them in 1 tablespoon oil in a large skillet over medium-high 8–10 minutes, turning, until golden. Move to a plate.
+3. Season the beef with the cumin, salt and pepper. Add 1 tablespoon oil to the skillet over high and sear the beef in two batches, 1–2 minutes per side. Move to the plate.
+4. Add the remaining oil, the onion, garlic and jalapeño and stir-fry 2 minutes. Add the tomatoes, soy sauce and vinegar and cook 1–2 minutes until the tomatoes just soften into a sauce.
+5. Return the beef and potatoes and toss 1 minute. Sprinkle with cilantro and serve with the rice.
+tip: Keep the heat high and the beef in batches so it sears instead of steaming.
+
+=== Sopa de Fideo with Chicken
+id: sopa-de-fideo
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: soup
+season: fall, winter, spring
+cuisine: Mexican
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: world-2026
+desc: Toasty thin noodles simmered in a tomato-garlic chicken broth with shredded chicken and zucchini, topped with avocado, cheese and lime.
+toddler: Cool hers well; the soft noodles, chicken and avocado are perfect toddler food.
+ing:
+- 2 tbsp vegetable_oil
+- 6 oz spaghetti | broken into 1-inch pieces
+- 1/2 yellow_onion | finely chopped
+- 2 clove garlic | minced
+- 1 can tomato_sauce
+- 3 cup chicken_broth
+- 1/2 tsp cumin
+- 1/2 tsp oregano
+- 1 zucchini | diced
+- 2 cup chicken_rotisserie | shredded
+- 1 avocado | diced
+- 1/2 cup cheese_mexican
+- 1/4 cup cilantro | chopped
+- 1 lime | cut into wedges
+steps:
+1. Heat the oil in a pot over medium and toast the broken noodles, stirring constantly, 3–4 minutes until deep golden.
+2. Add the onion and garlic and cook 2 minutes.
+3. Add the tomato sauce, broth, 2 cups water, cumin and oregano. Bring to a boil and simmer 6–8 minutes until the noodles are tender, adding the zucchini for the last 4 minutes.
+4. Stir in the chicken and heat through 2 minutes. Taste and add salt if needed.
+5. Serve topped with avocado, cheese, cilantro and a squeeze of lime.
+tip: Toasting the noodles first gives the soup its nutty flavor; keep stirring so they brown evenly.
+
+=== Huevos Rancheros
+id: huevos-rancheros
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Mexican
+protein: eggs
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: Crisp-edged corn tortillas topped with creamy black beans, fried eggs, a warm ranchero sauce, avocado and cheese.
+toddler: Give her beans, a firmly cooked egg, avocado and tortilla strips, with the sauce on the side.
+ing:
+- 1 cup salsa
+- 1 can diced_tomato
+- 1 can black_beans | drained and rinsed
+- 1/2 tsp cumin
+- 1/4 tsp salt
+- 2 tbsp vegetable_oil
+- 8 tortilla_corn
+- 8 egg
+- 1/2 cup cheese_mexican
+- 1 avocado | sliced
+- 1/4 cup cilantro | chopped
+steps:
+1. Simmer the salsa and diced tomatoes in a small saucepan 8 minutes until slightly thickened.
+2. Warm the beans with the cumin, salt and 1/4 cup water in another small pot over medium, mashing them until creamy, 4–5 minutes.
+3. Heat 1 tablespoon oil in a large skillet over medium-high and fry the tortillas one or two at a time, 30–60 seconds per side, until crisp at the edges. Drain on paper towels.
+4. Add the remaining oil and fry the eggs in batches to your liking.
+5. Top 2 tortillas per plate with beans, eggs, ranchero sauce, cheese, avocado and cilantro.
+tip: Keep the fried tortillas warm in a low oven while you cook the eggs.
+
+=== Pasta e Fagioli
+id: pasta-e-fagioli
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter, spring
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: world-2026
+desc: A thick, rustic Italian soup of small pasta and creamy white beans in a garlicky tomato broth with spinach, finished with parmesan.
+toddler: Cool hers well; the small pasta, soft beans and vegetables are great toddler food.
+ing:
+- 2 tbsp olive_oil
+- ? 3 slice bacon | chopped
+- 1 yellow_onion | diced
+- 2 carrot | diced
+- 2 stalk celery | diced
+- 3 clove garlic | minced
+- 1 tsp italian_seasoning
+- 1/4 tsp red_pepper_flakes
+- 2 tbsp tomato_paste
+- 3 cup vegetable_broth
+- 2 can cannellini_beans | drained and rinsed
+- 6 oz pasta_short | ditalini or small shells
+- 3 cup baby_spinach
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+- 1/2 cup parmesan | grated
+steps:
+1. Heat the oil in a pot over medium (with the bacon, if using) and cook the onion, carrot and celery 6 minutes.
+2. Add the garlic, Italian seasoning, pepper flakes and tomato paste and cook 1 minute.
+3. Add the broth, 3 cups water and the beans. Mash about a third of the beans against the side of the pot and bring to a boil.
+4. Add the pasta and simmer 9–10 minutes, stirring often, until tender and the soup is thick. Stir in the spinach to wilt.
+5. Season with the salt and pepper and serve topped with parmesan and a drizzle of oil.
+tip: The pasta keeps absorbing liquid; thin leftovers with broth or water.
+
+=== Gambas al Ajillo with Tomato Bread
+id: gambas-al-ajillo
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop, oven
+method: skillet
+season: all
+cuisine: Spanish
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: A Spanish tapas supper: shrimp sizzled in garlicky olive oil with smoked paprika and chili, with tomato-rubbed toast for dipping and a green salad.
+toddler: Chop her shrimp small, skip the chili, and give her bread to dip.
+ing:
+- 1 baguette | split and cut into pieces
+- 1/2 cup olive_oil
+- 6 clove garlic | 5 thinly sliced, 1 halved
+- 2 tomato | halved
+- 3/4 tsp salt
+- 1 1/4 lb shrimp | peeled, deveined and thawed
+- 1/4 tsp red_pepper_flakes
+- 1 tsp smoked_paprika
+- 1 lemon | juiced
+- 1/4 cup parsley | chopped
+- 5 cup mixed_greens
+- 1 tbsp red_wine_vinegar
+steps:
+1. Heat the oven to 425°F. Brush the cut bread with 1 tablespoon oil and toast 6–8 minutes until crisp.
+2. Rub the warm toast with the cut garlic clove, then with the cut sides of the tomatoes, squeezing so the pulp soaks in. Sprinkle with a little salt.
+3. Pat the shrimp dry and season with 1/4 teaspoon salt. Warm 1/3 cup oil with the sliced garlic and pepper flakes in a large skillet over medium-low 3–4 minutes until the garlic is pale golden.
+4. Raise the heat to medium-high, add the shrimp in one layer with the paprika and cook 1–2 minutes per side until pink. Off the heat, add the lemon juice and parsley.
+5. Toss the greens with the vinegar, the remaining oil and salt. Serve the shrimp in its garlicky oil with the tomato bread and salad.
+tip: Don't let the garlic brown; pale gold is sweet, dark brown turns bitter.
+
+=== French Omelettes with Herb Salad
+id: french-omelettes
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: French
+protein: eggs
+spice: 0
+kid: 3
+leftovers: no
+set: world-2026
+desc: Silky, tender French omelettes with herbs and Swiss cheese, with a Dijon-dressed green salad and sliced baguette.
+toddler: Cook hers a little longer so it's fully set, and cut it into strips.
+ing:
+- 1 tbsp dijon
+- 1 tbsp red_wine_vinegar
+- 1 shallot | minced
+- 3 tbsp olive_oil
+- 10 egg
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 1/3 cup parsley | chopped
+- 2 green_onion | green tops finely sliced
+- 3 tbsp butter
+- 4 slice cheese_swiss | torn
+- 5 cup mixed_greens
+- 1 baguette | sliced
+steps:
+1. Whisk the mustard, vinegar, shallot, oil and a pinch of salt for the vinaigrette.
+2. Beat the eggs with the salt, pepper, half the parsley and the green onion tops until no streaks of white remain.
+3. Melt 2 teaspoons butter in an 8-inch nonstick skillet over medium-low. Add a quarter of the eggs and stir constantly with a silicone spatula while shaking the pan, 1–2 minutes, until softly set but still glossy.
+4. Lay a quarter of the cheese down the center, roll the omelette over itself and slide it onto a plate seam-side down. Rub the top with a little butter. Repeat with the rest.
+5. Toss the greens and remaining parsley with the vinaigrette and serve with the omelettes and baguette.
+tip: Low heat and constant stirring make a creamy omelette instead of a browned one.
+ahead: 5 | Whisk the Dijon vinaigrette (step 1)
+
+=== Croque Monsieur with Green Salad
+id: croque-monsieur
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop, oven
+method: sandwich, bake
+season: fall, winter, spring
+cuisine: French
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+set: world-2026
+desc: The French café classic: ham and Swiss on toasted bread with Dijon, topped with creamy béchamel and bubbling cheese, with a simple salad.
+toddler: Cut hers into small squares once it cools a little.
+ing:
+- 8 slice sandwich_bread
+- 2 tbsp butter
+- 2 tbsp flour
+- 1 cup milk
+- 1/4 tsp salt
+- 2 tbsp dijon
+- 8 oz deli_ham
+- 8 slice cheese_swiss
+- 1/4 cup parmesan | grated
+- 4 cup mixed_greens
+- 1 tbsp olive_oil
+- 1 tsp red_wine_vinegar
+steps:
+1. Heat the oven to 450°F. Toast the bread on a sheet pan 4–5 minutes until lightly golden.
+2. Make the béchamel: melt the butter in a small saucepan over medium, whisk in the flour for 1 minute, then slowly whisk in the milk. Simmer 2–3 minutes until thick and season with the salt.
+3. Spread 4 toasts with mustard and layer with the ham and 4 slices of Swiss. Top with the remaining toasts.
+4. Spread the béchamel over the tops and cover with the remaining Swiss, torn, and the parmesan. Bake 8–10 minutes until bubbling and browned in spots.
+5. Toss the greens with the oil and vinegar and serve alongside.
+tip: For deeper browning, finish under the broiler for a minute, watching closely.
+
+=== Cacio e Pepe with Peas
+id: cacio-e-pepe-peas
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: pasta
+season: all
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+set: world-2026
+desc: Rome's famous cheese-and-pepper pasta, made foolproof with a little butter, with sweet peas tossed in and a lemony salad on the side.
+toddler: The sauce itself is mild; add the extra cracked pepper only to the grown-ups' plates.
+ing:
+- 12 oz spaghetti
+- 2 cup peas_frozen
+- 3 tbsp butter
+- 2 tsp black_pepper | coarsely ground, 1 for the sauce, 1 to finish
+- 1 1/4 cup parmesan | finely grated
+- 4 cup mixed_greens
+- 1 lemon | juiced
+- 1 tbsp olive_oil
+steps:
+1. Cook the spaghetti in a large pot of salted water (use a little less water than usual so it's starchier), adding the peas for the last 2 minutes. Save 1 1/2 cups of the pasta water, then drain.
+2. Meanwhile, toast 1 teaspoon pepper in the butter in a large skillet over medium for 1 minute.
+3. Add 3/4 cup pasta water to the skillet, bring to a simmer, then add the pasta and peas and toss.
+4. Off the heat, add the cheese a handful at a time, tossing hard and adding more pasta water as needed, until a creamy sauce coats the pasta.
+5. Toss the greens with the lemon juice and oil. Serve the pasta right away, finished with the remaining pepper for the grown-ups.
+tip: Finely grated cheese melts smoothly; coarse shreds clump.
+
+=== Jerk-Style Chicken with Rice and Peas
+id: jerk-chicken-rice-peas
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: oven, stovetop, blender
+method: sheet-pan
+season: all
+cuisine: Caribbean
+protein: chicken
+spice: 2
+kid: 2
+leftovers: yes
+set: world-2026
+desc: Chicken thighs in a spicy jerk-style paste of thyme, warm spice, garlic and chili, roasted with peppers and onion, with Jamaican-style coconut rice and kidney beans.
+toddler: Jerk paste is spicy; coat a couple pieces of her chicken in just lime juice, thyme and a little soy sauce.
+ing:
+- 1 1/4 cup rice_white
+- 1 can coconut_milk
+- 1 can kidney_beans | drained and rinsed
+- 2 tsp thyme | 1/2 for the rice, 1 1/2 for the paste
+- 1 tsp salt
+- 4 green_onion | chopped
+- 3 clove garlic
+- 1 jalapeno | seeded
+- 1 tbsp ginger | grated
+- 2 lime | 1 juiced, 1 cut into wedges
+- 2 tbsp soy_sauce
+- 1 tbsp brown_sugar
+- 2 tbsp vegetable_oil
+- 1/2 tsp cinnamon
+- 1/2 tsp black_pepper
+- 1 tsp smoked_paprika
+- 1 1/2 lb chicken_thigh | boneless, skinless
+- 2 bell_pepper | cut into strips
+- 1 red_onion | cut into wedges
+steps:
+1. Heat the oven to 450°F. Rinse the rice and bring it to a boil with the coconut milk, 1/4 cup water, the beans, 1/2 teaspoon thyme and 1/2 teaspoon salt. Cover and simmer on low 18 minutes, then rest 5 minutes.
+2. Blend the green onions, garlic, jalapeño, ginger, lime juice, soy sauce, brown sugar, 1 tablespoon oil, remaining thyme, cinnamon, pepper and paprika into a paste. Toss with the chicken.
+3. Toss the peppers and onion with the remaining oil and 1/4 teaspoon salt on a large sheet pan and nestle the chicken in among them.
+4. Roast 18–20 minutes until the chicken is 175°F and charred at the edges.
+5. Serve the chicken and vegetables with the rice and peas and lime wedges.
+tip: Marinate overnight for even more flavor; the paste keeps well.
+ahead: 1 | Blend the jerk paste and marinate the chicken (step 2)
+
+=== New England Fish Chowder
+id: new-england-fish-chowder
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup
+season: fall, winter, spring
+cuisine: American
+protein: fish
+spice: 0
+kid: 3
+leftovers: yes
+set: world-2026
+desc: A creamy, comforting chowder of tender cod, potatoes, onion and bacon in a milky broth with thyme.
+toddler: Flake her fish into small pieces, checking for bones, and let her bowl cool well.
+ing:
+- 4 slice bacon | chopped
+- 1 tbsp butter
+- 1 yellow_onion | diced
+- 2 stalk celery | diced
+- 2 tbsp flour
+- 2 cup chicken_broth
+- 1 lb baby_potato | cut into 1/2-inch dice
+- 1 tsp thyme
+- 1 1/4 lb cod_fillet | cut into 1 1/2-inch chunks
+- 1 1/2 cup milk
+- 1/2 cup heavy_cream
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 2 tbsp parsley | chopped
+steps:
+1. Cook the bacon in a large pot over medium 6 minutes until crisp, then lift it out with a slotted spoon.
+2. Add the butter, onion and celery to the fat and cook 5 minutes. Stir in the flour for 1 minute.
+3. Whisk in the broth and 1 cup water, then add the potatoes and thyme. Simmer 10–12 minutes until the potatoes are nearly tender.
+4. Add the cod, milk and cream and simmer gently, without boiling, 5–6 minutes until the fish flakes.
+5. Season with the salt and pepper and serve topped with the bacon and parsley.
+tip: Stir gently once the fish is in so it stays in nice chunks.
+
+=== Turkey Taco Salad
+id: turkey-taco-salad
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, salad
+season: all
+cuisine: Tex-Mex
+protein: turkey
+spice: 1
+kid: 2
+leftovers: no
+set: world-2026
+desc: Taco-spiced ground turkey and black beans over crisp romaine with tomatoes, corn, cheese, avocado and crushed chips, with a creamy salsa dressing.
+toddler: Give her turkey, beans, corn, cheese and avocado in little piles; skip the lettuce and chips.
+ing:
+- 1 tbsp vegetable_oil
+- 1 lb ground_turkey
+- 2 tsp chili_powder
+- 1 tsp cumin
+- 1/2 tsp garlic_powder
+- 1/2 tsp oregano
+- 1/2 tsp salt
+- 1 can black_beans | drained and rinsed
+- 1/2 cup salsa
+- 1/3 cup sour_cream
+- 1 lime | juiced
+- 3 heart romaine | chopped
+- 1 1/2 cup cherry_tomato | halved
+- 1 cup corn_frozen | thawed
+- 1 cup cheese_mexican
+- 1 avocado | diced
+- 2 cup tortilla_chips | lightly crushed
+steps:
+1. Heat the oil in a large skillet over medium-high and cook the turkey, breaking it up, 6–7 minutes until browned.
+2. Add the spices, salt and 1/3 cup water and simmer 2 minutes. Stir in the beans and heat through 2 minutes.
+3. Whisk the salsa, sour cream and lime juice for the dressing.
+4. Toss the romaine, tomatoes and corn with half the dressing.
+5. Top with the turkey and beans, cheese, avocado and chips, and drizzle with the rest of the dressing.
+tip: Pack the turkey mixture and salad separately for a great lunch the next day.

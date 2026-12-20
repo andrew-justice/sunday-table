@@ -4,7 +4,19 @@ import { S, esc, icon, on, $, toast, sheet, closeSheet, save, commit } from './u
 import { go, recipeHasDeal } from './app.js';
 import { openImport } from './importer.js';
 
-const lib = { q: '', f: new Set() };
+const lib = { q: '', f: new Set(), c: '' };
+
+// Cuisine groups for the library filter, matched against each recipe's cuisine text (first match wins)
+const REGIONS = [
+  ['asian', 'Asian', /thai|vietnam|korea|japan|chinese|asian/i],
+  ['indian', 'Indian', /indian/i],
+  ['med', 'Mediterranean and Middle Eastern', /mediterr|greek|middle east|leban|turk|morocc/i],
+  ['latin', 'Mexican, Latin and Caribbean', /mexic|latin|cuba|peru|argentin|caribb/i],
+  ['italian', 'Italian', /italian/i],
+  ['europe', 'French and European', /french|spanish|british|european|scandinav|polish/i],
+  ['american', 'American and Tex-Mex', /./],
+];
+export function regionOf(r) { return (REGIONS.find(([, , re]) => re.test(r.cuisine || '')) || REGIONS[REGIONS.length - 1])[0]; }
 
 export function recipeCost(r) {
   let c = 0, known = false;
@@ -29,11 +41,15 @@ function findRecipe(id) {
 function itemFor(key) { return S.ctx.items.get(key) || S.family?.items?.[key] || null; }
 
 // ---------------- library ----------------
-const FILTERS = [['dinner', 'Dinner'], ['lunch', 'Lunch'], ['fast', '20 min or less'], ['veg', 'Vegetarian'], ['toddler', 'Toddler favorites'], ['sale', 'On sale'], ['loved', 'Loved'], ['fav', 'Favorites'], ['new', 'New this winter'], ['imported', 'Imported']];
+const FILTERS = [['dinner', 'Dinner'], ['lunch', 'Lunch'], ['fast', '20 min or less'], ['veg', 'Vegetarian'], ['toddler', 'Toddler favorites'], ['season', 'In season'], ['sale', 'On sale'], ['loved', 'Loved'], ['fav', 'Favorites'], ['new', 'New'], ['imported', 'Imported']];
 export function renderRecipes() {
   const st = S.state;
-  let rs = [...S.ctx.recipes.values()];
+  const all = [...S.ctx.recipes.values()];
+  let rs = all;
   const f = lib.f;
+  const season = st.settings?.season || C.seasonFor(new Date());
+  if (lib.c) rs = rs.filter((r) => regionOf(r) === lib.c);
+  if (f.has('season')) rs = rs.filter((r) => (r.season || []).includes(season));
   if (f.has('dinner')) rs = rs.filter((r) => r.meal !== 'lunch');
   if (f.has('lunch')) rs = rs.filter((r) => r.meal !== 'dinner');
   if (f.has('fast')) rs = rs.filter((r) => r.time <= 20);
@@ -42,13 +58,14 @@ export function renderRecipes() {
   if (f.has('sale')) rs = rs.filter((r) => recipeHasDeal(r));
   if (f.has('fav')) rs = rs.filter((r) => st.favorites?.[r.id]);
   if (f.has('loved')) rs = rs.filter((r) => C.ratingStats(st, r.id)?.loved);
-  if (f.has('new')) rs = rs.filter((r) => r.set === 'winter-2026');
+  if (f.has('new')) rs = rs.filter((r) => r.set);
   if (f.has('imported')) rs = rs.filter((r) => r.src === 'import');
   rs.sort((a, b) => a.name.localeCompare(b.name));
   const allowed = (r) => C.allowedRecipe(r, null, st.settings);
   let html = `<div class="page-head"><h1>Recipes</h1><div class="kicker">${S.ctx.recipes.size} recipes, every one 30 minutes or less</div></div>
     <div class="search">${icon('search')}<input type="search" id="libQ" placeholder="Search recipes or ingredients" value="${esc(lib.q)}" aria-label="Search recipes"></div>
-    <div class="chips" style="margin-top:10px">${FILTERS.map(([k, l]) => `<button class="chip-btn" data-act="lib-f" data-k="${k}" aria-pressed="${f.has(k)}">${l}</button>`).join('')}</div>
+    <div class="chips" style="margin-top:10px">${FILTERS.map(([k, l]) => `<button class="chip-btn" data-act="lib-f" data-k="${k}" aria-pressed="${f.has(k)}">${k === 'season' ? `In season (${season})` : l}</button>`).join('')}</div>
+    <div class="lib-cuisine"><select data-change="lib-c" aria-label="Cuisine"><option value="">All cuisines (${all.length})</option>${REGIONS.map(([k, l]) => { const n = all.filter((r) => regionOf(r) === k).length; return n ? `<option value="${k}" ${lib.c === k ? 'selected' : ''}>${l} (${n})</option>` : ''; }).join('')}</select></div>
     ${st.role === 'planner' ? `<div class="row-actions"><button class="btn small" data-act="import-open">${icon('upload')} Import recipes</button></div>` : ''}
     <ul class="rlist" id="libList">`;
   for (const r of rs) {
@@ -56,7 +73,7 @@ export function renderRecipes() {
     const text = (r.name + ' ' + r.cuisine + ' ' + r.ing.map((i) => S.ctx.items.get(i.k)?.name || i.k).join(' ')).toLowerCase();
     html += `<li data-text="${esc(text)}" ${lib.q && !text.includes(lib.q.toLowerCase()) ? 'hidden' : ''}><button data-act="open-recipe" data-id="${esc(r.id)}">
       <div class="meal-name">${esc(r.name)}</div>
-      <div class="meta"><span>${icon('clock')} ${r.time} min</span><span>${esc(r.meal === 'both' ? 'Lunch or dinner' : r.meal === 'lunch' ? 'Lunch' : 'Dinner')}</span>${per != null ? `<span>${C.money(per)}/serving</span>` : ''}${recipeHasDeal(r) ? `<span class="tag deal">${icon('tag')} Sale</span>` : ''}${st.favorites?.[r.id] ? `<span>${icon('star')}</span>` : ''}${C.ratingStats(st, r.id)?.loved ? `<span class="tag ok">${icon('heart')} Loved</span>` : ''}${r.set === 'winter-2026' ? `<span class="tag">New</span>` : ''}${!allowed(r) ? `<span class="tag">Off in your kitchen settings</span>` : ''}${r.src === 'import' ? `<span class="tag">Imported</span>` : ''}</div>
+      <div class="meta"><span>${icon('clock')} ${r.time} min</span><span>${esc(r.meal === 'both' ? 'Lunch or dinner' : r.meal === 'lunch' ? 'Lunch' : 'Dinner')}</span>${per != null ? `<span>${C.money(per)}/serving</span>` : ''}${recipeHasDeal(r) ? `<span class="tag deal">${icon('tag')} Sale</span>` : ''}${st.favorites?.[r.id] ? `<span>${icon('star')}</span>` : ''}${C.ratingStats(st, r.id)?.loved ? `<span class="tag ok">${icon('heart')} Loved</span>` : ''}${!allowed(r) ? `<span class="tag">Off in your kitchen settings</span>` : ''}${r.src === 'import' ? `<span class="tag">Imported</span>` : ''}</div>
     </button></li>`;
   }
   html += `</ul>`;
@@ -73,6 +90,7 @@ export function renderRecipes() {
   return html;
 }
 on('lib-f', (el) => { const k = el.dataset.k; if (lib.f.has(k)) lib.f.delete(k); else lib.f.add(k); S.render(); });
+on('lib-c', (el) => { lib.c = el.value; S.render(); });
 on('open-recipe', (el) => go(`#/recipe/${encodeURIComponent(el.dataset.id)}`));
 on('import-open', () => openImport());
 

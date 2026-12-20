@@ -1,0 +1,1180 @@
+=== Grilled Pork Souvlaki with Pitas and Tzatziki
+id: pork-souvlaki
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: grill
+method: grill, sandwich
+season: spring, summer
+cuisine: Greek
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+set: summer-2027
+desc: Lemon-oregano pork skewers off the grill, wrapped in warm pitas with tzatziki, tomato and onion.
+toddler: Pull her pork off the skewer and cut it small; pita strips and tzatziki make an easy dip.
+ing:
+- 1 1/2 lb pork_tenderloin | trimmed, cut into 1-inch cubes
+- 3 tbsp olive_oil
+- 1 lemon | zested and juiced
+- 3 clove garlic | minced
+- 2 tsp oregano
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 cucumber | half grated, half sliced
+- 1 cup greek_yogurt
+- 1 tsp dill_dried
+- 2 tomato | sliced
+- 1/2 red_onion | thinly sliced
+- 4 pita
+steps:
+1. Toss the pork with 2 tablespoons oil, the lemon zest, half the lemon juice, 2 cloves garlic, the oregano, 3/4 teaspoon salt and the pepper. Let it sit while the grill heats, up to 15 minutes. Soak wooden skewers now if using them.
+2. Heat the grill to medium-high and oil the grates. Thread the pork onto 6–8 skewers.
+3. Make the tzatziki: squeeze the grated cucumber dry in a towel and stir it into the yogurt with the remaining garlic and lemon juice, the dill and remaining salt.
+4. Grill the skewers 10–12 minutes, turning every few minutes, until charred in spots and 145°F inside. Brush the pitas with the remaining oil and grill 30 seconds per side.
+5. Serve the pork in the pitas with tzatziki, tomato, sliced cucumber and red onion.
+tip: Pork tenderloin stays tender on the grill as long as you pull it at 145°F.
+ahead: 1 | Cube the pork and marinate it (step 1) in a covered container
+ahead: 3 | Make the tzatziki (step 3)
+
+=== Grilled Flank Steak Tacos with Charred Corn Salsa
+id: flank-steak-tacos-corn-salsa
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: grill
+method: grill, tacos
+season: summer
+cuisine: Mexican
+protein: beef
+spice: 1
+kid: 2
+leftovers: yes
+set: summer-2027
+desc: Chili-lime flank steak and sweet corn charred on the grill, sliced into warm tortillas with a fresh corn and avocado salsa.
+toddler: Slice her steak thin and cut it small; leave the jalapeño out of her salsa.
+ing:
+- 1 1/2 lb flank_steak
+- 2 tbsp olive_oil
+- 2 lime | zested and juiced
+- 2 tsp chili_powder
+- 1 tsp cumin
+- 1 tsp garlic_powder
+- 1 1/4 tsp salt
+- 3 corn_ear | husked
+- 1/4 red_onion | finely diced
+- 1 jalapeno | seeded and minced
+- 1/2 cup cilantro | chopped
+- 1 avocado | diced
+- 12 tortilla_corn
+- ? 1/2 cup sour_cream
+steps:
+1. Heat the grill to high. Rub the steak with 1 tablespoon oil, the lime zest, chili powder, cumin, garlic powder and 1 teaspoon salt.
+2. Brush the corn with the remaining oil. Grill the corn 8–10 minutes, turning, until charred in spots, and grill the steak alongside 4–6 minutes per side to 130°F for medium-rare. Rest the steak 5 minutes.
+3. Cut the corn off the cobs and toss with the onion, jalapeño, cilantro, avocado, half the lime juice and the remaining salt.
+4. Warm the tortillas on the grill 15–20 seconds per side and wrap them in a towel.
+5. Slice the steak thinly across the grain, squeeze over the remaining lime juice and serve in the tortillas with the corn salsa and sour cream.
+tip: Look for the lines running through flank steak and slice across them; that's what makes it tender.
+ahead: 1 | Rub the steak with the spices (step 1) and refrigerate
+
+=== Grilled Shrimp Skewers with Mango Salsa and Coconut Rice
+id: shrimp-skewers-mango-coconut-rice
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: grill, stovetop
+method: grill
+season: summer
+cuisine: Caribbean
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Smoky garlic-lime shrimp skewers with a juicy mango salsa over creamy coconut rice.
+toddler: Chop her shrimp and mango small; the coconut rice is mild and a little sweet.
+ing:
+- 1 1/2 cup rice_white
+- 1 can coconut_milk
+- 1 1/4 tsp salt
+- 1 1/4 lb shrimp | large, peeled, deveined and thawed
+- 2 tbsp olive_oil
+- 2 clove garlic | minced
+- 1 tsp smoked_paprika
+- 2 lime | zested and juiced
+- 2 mango | diced
+- 1/4 red_onion | finely diced
+- 1/2 jalapeno | minced
+- 1/4 cup cilantro | chopped
+steps:
+1. Rinse the rice and bring it to a boil with the coconut milk, 3/4 cup water and 1/2 teaspoon salt. Cover and simmer on low 18 minutes, then rest 5 minutes off the heat.
+2. Heat the grill to medium-high. Toss the shrimp with the oil, garlic, paprika, lime zest and 1/2 teaspoon salt, and thread onto skewers.
+3. Stir the mango, onion, jalapeño, cilantro, half the lime juice and the remaining salt together.
+4. Grill the shrimp 2–3 minutes per side until pink and opaque.
+5. Fluff the rice, squeeze the remaining lime over the shrimp and serve with the salsa.
+tip: Thread the shrimp onto two parallel skewers so they don't spin when you turn them.
+ahead: 1 | Make the mango salsa (step 3)
+
+=== Grilled Salmon with Cucumber-Tomato Salad and Herbed Couscous
+id: grilled-salmon-couscous
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: grill, stovetop
+method: grill
+season: summer
+cuisine: Mediterranean
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Lemony grilled salmon with a crunchy cucumber-tomato salad and fluffy couscous full of fresh herbs.
+toddler: Flake her salmon, checking for bones, and stir it into some couscous.
+ing:
+- 1 1/2 lb salmon_fillet | 4 skin-on portions
+- 3 tbsp olive_oil
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1/2 tsp garlic_powder
+- 1 cup couscous
+- 1 cucumber | diced
+- 1 1/2 cup cherry_tomato | halved
+- 1/4 red_onion | thinly sliced
+- 1/4 cup parsley | chopped
+- 1/4 cup mint | chopped
+- 1 lemon | zested and juiced
+- 1/4 cup feta | crumbled
+steps:
+1. Heat the grill to medium-high and oil the grates well. Brush the salmon with 1 tablespoon oil and season with 1/2 teaspoon salt, the pepper and garlic powder.
+2. Bring 1 1/4 cups water and 1/4 teaspoon salt to a boil, stir in the couscous, cover, turn off the heat and let stand 5 minutes. Fluff, then stir in half the parsley and mint, the lemon zest and 1 tablespoon oil.
+3. Grill the salmon skin-side down 6–8 minutes, then flip and cook 1–2 minutes more until it flakes easily (125–130°F).
+4. Toss the cucumber, tomatoes, onion, remaining herbs, lemon juice, remaining oil and salt, and top with the feta.
+5. Serve the salmon over the couscous with the salad alongside.
+tip: Leave the salmon alone until it releases from the grates on its own; it sticks if you move it too soon.
+
+=== Grilled Pork Chops with Pineapple Salsa
+id: pork-chops-pineapple-salsa
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: grill, microwave
+method: grill
+season: summer
+cuisine: Latin-inspired
+protein: pork
+spice: 1
+kid: 2
+leftovers: yes
+set: summer-2027
+desc: Brown sugar and chili-rubbed pork chops with a sweet-hot pineapple salsa, grilled zucchini and jasmine rice.
+toddler: Cut her pork small and give her pineapple from the can before the jalapeño goes in.
+ing:
+- 4 pork_chop | boneless, about 1 inch thick
+- 1 tbsp brown_sugar
+- 1 tsp chili_powder
+- 1 tsp smoked_paprika
+- 1/2 tsp garlic_powder
+- 1 tsp salt
+- 2 tbsp olive_oil
+- 1 can pineapple_canned | drained and chopped
+- 1/4 red_onion | finely diced
+- 1/2 jalapeno | minced
+- 1/4 cup cilantro | chopped
+- 1 lime | juiced
+- 2 zucchini | sliced lengthwise into 1/2-inch planks
+- 3 cup rice_frozen
+steps:
+1. Heat the grill to medium-high. Brush the chops with 1 tablespoon oil, then rub with the brown sugar, chili powder, paprika, garlic powder and 3/4 teaspoon salt mixed together.
+2. Stir the pineapple, onion, jalapeño, cilantro and lime juice together.
+3. Brush the zucchini with the remaining oil and sprinkle with the remaining salt.
+4. Grill the chops 4–5 minutes per side until 145°F and the zucchini 3–4 minutes per side until tender and marked. Rest the chops 5 minutes.
+5. Heat the rice according to the package and serve with the chops, zucchini and pineapple salsa.
+tip: Sugar in the rub can scorch; if the chops brown too fast, move them to a cooler part of the grill.
+ahead: 2 | Make the pineapple salsa (step 2)
+
+=== BBQ Chicken Thighs with Grilled Corn and Slaw
+id: bbq-chicken-corn-slaw
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: grill
+method: grill
+season: summer
+cuisine: American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: summer-2027
+desc: Smoky, sticky barbecue chicken with buttery corn on the cob and a tangy, creamy coleslaw.
+toddler: Cut her chicken small and slice the corn off the cob for her.
+ing:
+- 2 lb chicken_thigh | boneless, skinless
+- 1 tsp smoked_paprika
+- 1 tsp garlic_powder
+- 1 tsp salt
+- 1/4 tsp black_pepper
+- 6 tbsp ketchup
+- 2 tbsp brown_sugar
+- 2 tbsp apple_cider_vinegar | 1 for the sauce, 1 for the slaw
+- 1 tbsp worcestershire
+- 4 corn_ear | husked
+- 2 tbsp butter | softened
+- 4 cup coleslaw_mix
+- 3 tbsp mayo
+- 1 tsp honey
+steps:
+1. Heat the grill to medium-high. Season the chicken with the paprika, garlic powder, 3/4 teaspoon salt and the pepper.
+2. Whisk the ketchup, brown sugar, 1 tablespoon vinegar and the Worcestershire for the barbecue sauce. Set aside 1/4 cup for serving.
+3. Grill the chicken and corn 12–14 minutes, turning the corn every few minutes. Brush the chicken with the rest of the sauce in the last 4 minutes and cook until 175°F inside.
+4. Meanwhile, toss the coleslaw mix with the mayo, remaining vinegar, honey and remaining salt.
+5. Brush the corn with the butter and serve with the chicken, the reserved sauce and the slaw.
+tip: Brush on the sauce only at the end; the sugar burns if it goes on too early.
+ahead: 5 | Whisk the barbecue sauce (step 2)
+
+=== Huli Huli Chicken with Grilled Pineapple
+id: huli-huli-chicken
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: grill, stovetop
+method: grill
+season: summer
+cuisine: Hawaiian
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: summer-2027
+desc: Hawaiian-style grilled chicken thighs glazed with sweet soy, ginger and pineapple, with grilled pineapple and rice.
+toddler: Cut her chicken and pineapple small; the sweet glaze usually wins little ones over.
+ing:
+- 1 1/2 cup rice_white
+- 2 lb chicken_thigh | boneless, skinless
+- 1 can pineapple_canned | drained, juice saved
+- 1/4 cup soy_sauce
+- 3 tbsp brown_sugar
+- 2 tbsp ketchup
+- 1 tbsp ginger | grated
+- 2 clove garlic | minced
+- 1 tbsp vegetable_oil
+- 4 green_onion | sliced
+- ? 1 tsp sesame_seeds
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the grill to medium-high. Whisk 1/2 cup of the pineapple juice with the soy sauce, brown sugar, ketchup, ginger and garlic. Pour half over the chicken, and simmer the other half in a small saucepan 4–5 minutes until syrupy.
+3. Thread the pineapple chunks onto skewers and brush with the oil.
+4. Grill the chicken 5–6 minutes per side, brushing with the thickened sauce in the last few minutes, until 175°F. Grill the pineapple 2 minutes per side.
+5. Slice the chicken and serve over the rice with the pineapple, any remaining glaze, the green onions and sesame seeds.
+tip: "Huli" means turn; flip the chicken often so the glaze caramelizes without burning.
+ahead: 1 | Marinate the chicken in half the sauce (step 2) and refrigerate
+
+=== Grilled Sausage and Pepper Sandwiches
+id: sausage-pepper-sandwiches
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: grill
+method: grill, sandwich
+season: summer, fall
+cuisine: Italian-American
+protein: pork
+spice: 0
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Juicy grilled Italian sausages tucked into toasted ciabatta with sweet charred peppers and onions.
+toddler: Cut her sausage lengthwise, then into small pieces (never round coins), with soft peppers on the side.
+ing:
+- 1 lb italian_sausage | 4–5 links
+- 2 bell_pepper | cut into wide strips
+- 1 yellow_onion | cut into 1/2-inch rounds
+- 2 tbsp olive_oil
+- 1 tsp italian_seasoning
+- 1/4 tsp salt
+- 1 tbsp balsamic
+- 4 ciabatta | split
+- ? 1 cup marinara | warmed, for dipping
+steps:
+1. Heat the grill to medium. Toss the peppers and onion rounds with the oil, Italian seasoning and salt, keeping the onion rounds intact.
+2. Grill the sausages 12–15 minutes, turning often, until browned and 160°F inside.
+3. Grill the peppers and onions alongside 8–10 minutes until soft and charred, then toss with the balsamic.
+4. Toast the ciabatta on the grill about 1 minute.
+5. Fill the rolls with the sausages, peppers and onions, and serve with warm marinara for dipping.
+tip: Medium heat keeps the sausages from bursting; if flare-ups start, move them to a cooler spot.
+
+=== Grilled Turkey Kofta with Tahini Sauce
+id: turkey-kofta-tahini
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: grill
+method: grill
+season: spring, summer, fall
+cuisine: Middle Eastern
+protein: turkey
+spice: 0
+kid: 3
+leftovers: yes
+set: summer-2027
+desc: Warm-spiced turkey kofta from the grill with a lemony tahini sauce, chopped salad and warm pita.
+toddler: Cut her kofta into small pieces to dip in a little tahini sauce.
+ing:
+- 1 1/4 lb ground_turkey
+- 1/2 yellow_onion | grated
+- 1/2 cup parsley | finely chopped
+- 3 clove garlic | minced
+- 1 tsp cumin
+- 1 tsp coriander
+- 1 tsp paprika
+- 1/4 tsp cinnamon
+- 1 tsp salt
+- 1/4 cup tahini
+- 1 lemon | juiced
+- 1 cucumber | diced
+- 2 tomato | diced
+- 1/4 red_onion | finely diced
+- 1 tbsp olive_oil
+- 4 pita
+steps:
+1. Heat the grill to medium-high and oil the grates. Squeeze the grated onion to drain its juice, then mix it with the turkey, half the parsley, 2 cloves garlic, the spices and 3/4 teaspoon salt.
+2. With wet hands, shape the mixture into 8 small logs, on flat skewers if you have them.
+3. Whisk the tahini with half the lemon juice, the remaining garlic, a pinch of salt and 3–4 tablespoons water until smooth and pourable.
+4. Grill the kofta 8–10 minutes, turning a few times, until browned and 165°F inside. Warm the pitas on the grill.
+5. Toss the cucumber, tomatoes, red onion, remaining parsley, remaining lemon juice, the oil and remaining salt. Serve with the kofta, pita and tahini sauce.
+tip: Tahini seizes up and thickens at first; keep whisking in water and it turns smooth.
+ahead: 1 | Mix and shape the kofta (steps 1–2) and refrigerate covered
+ahead: 4 | Whisk the tahini sauce (step 3)
+
+=== Grilled Vegetable Flatbreads with Hummus and Feta
+id: grilled-veg-flatbreads
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: grill
+method: grill
+season: summer
+cuisine: Mediterranean
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Charred zucchini, peppers and red onion piled on grilled naan spread with hummus, with lemony chickpeas and feta.
+toddler: Cut her flatbread into strips with soft vegetables; the hummus is good for dipping.
+ing:
+- 2 zucchini | sliced lengthwise into 1/4-inch planks
+- 1 bell_pepper | cut into wide strips
+- 1 red_onion | cut into 1/2-inch rounds
+- 3 tbsp olive_oil
+- 1 tsp oregano
+- 1/2 tsp salt
+- 1 can chickpeas | drained and rinsed
+- 1 lemon | zested and juiced
+- 4 naan
+- 1 cup hummus
+- 1/2 cup feta | crumbled
+- 2 cup mixed_greens
+- ? 1/4 tsp red_pepper_flakes
+steps:
+1. Heat the grill to medium-high. Toss the zucchini, pepper and onion with 2 tablespoons oil, the oregano and 1/4 teaspoon salt.
+2. Grill the vegetables 3–5 minutes per side until tender and charred, then chop into bite-size pieces.
+3. Toss the chickpeas with the lemon zest, half the lemon juice, the remaining oil and salt.
+4. Grill the naan about 1 minute per side until warm and marked.
+5. Spread each naan with hummus and top with the grilled vegetables, chickpeas, greens and feta. Finish with the remaining lemon juice and the pepper flakes.
+tip: A grill basket or a sheet of foil keeps smaller pieces from falling through the grates.
+
+=== Chipotle Turkey Burgers with Avocado
+id: chipotle-turkey-burgers
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: summer, fall
+cuisine: Tex-Mex
+protein: turkey
+spice: 1
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Smoky chipotle turkey burgers with cheddar, avocado and lime-chipotle mayo, with a crunchy lime slaw.
+toddler: Shape a small plain patty for her before the chipotle goes in, and skip the chipotle mayo.
+ing:
+- 1 1/4 lb ground_turkey
+- 1 tsp chipotle_powder
+- 1 tsp cumin
+- 1/2 tsp garlic_powder
+- 3/4 tsp salt
+- 1 tbsp vegetable_oil
+- 4 slice cheddar
+- 1/4 cup mayo
+- 1 lime | zested and juiced
+- 2 avocado | sliced
+- 4 burger_bun
+- 4 leaf romaine
+- 1 tomato | sliced
+- 3 cup coleslaw_mix
+steps:
+1. Mix the turkey with 3/4 teaspoon chipotle powder, the cumin, garlic powder and 1/2 teaspoon salt. Shape into 4 patties 3/4 inch thick with a dimple in the center.
+2. Heat the oil in a large skillet over medium-high and cook the patties 5–6 minutes per side until 165°F. Top with the cheddar for the last minute and cover to melt.
+3. Stir the mayo with the lime zest, half the lime juice and the remaining chipotle powder.
+4. Toss the coleslaw mix with the remaining lime juice, 1 tablespoon of the chipotle mayo and the remaining salt.
+5. Toast the buns, spread with chipotle mayo and build with lettuce, tomato, the burgers and avocado. Serve with the slaw.
+tip: On the grill, cook them over medium-high heat for the same time.
+ahead: 1 | Mix and shape the patties (step 1)
+
+=== Mushroom Swiss Burgers
+id: mushroom-swiss-burgers
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: summer, fall
+cuisine: American
+protein: beef
+spice: 0
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Juicy burgers smothered in garlicky sautéed mushrooms and melted Swiss on toasted buns, with a simple side salad.
+toddler: Cut her burger into small pieces; chop the mushrooms fine or leave them off.
+ing:
+- 1 1/4 lb ground_beef
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 8 oz mushroom | sliced
+- 2 tbsp butter
+- 1/2 yellow_onion | thinly sliced
+- 2 clove garlic | minced
+- 1/2 tsp thyme
+- 1 tbsp worcestershire
+- 4 slice cheese_swiss
+- 4 burger_bun
+- 4 cup mixed_greens
+- 1 tbsp olive_oil
+- 1 tsp balsamic
+steps:
+1. Melt the butter in a large skillet over medium-high. Cook the mushrooms and onion with 1/4 teaspoon salt 7–8 minutes until browned. Add the garlic, thyme and Worcestershire for 1 minute, then move to a bowl.
+2. Shape the beef into 4 patties a little wider than the buns, press a dimple into each and season with the remaining salt and the pepper.
+3. Cook the burgers in the same skillet 4–5 minutes per side until 160°F. Top each with mushrooms and a slice of Swiss, cover and cook 1 minute to melt.
+4. Toast the buns and toss the greens with the oil and balsamic.
+5. Serve the burgers on the buns with the salad.
+tip: On the grill, cook the burgers over medium-high and melt the cheese with the lid down.
+
+=== Caprese Chicken with Balsamic Glaze
+id: caprese-chicken-balsamic
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, oven
+method: skillet
+season: summer
+cuisine: Italian-American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: no
+set: summer-2027
+desc: Seared Italian-seasoned chicken under melting fresh mozzarella, ripe tomatoes, basil and a sticky balsamic glaze, with garlic bread.
+toddler: Cut her chicken, tomato and mozzarella into small pieces.
+ing:
+- 1 1/2 lb chicken_breast | 2 large breasts
+- 2 tbsp olive_oil
+- 1 tsp italian_seasoning
+- 1/2 tsp garlic_powder
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+- 8 oz fresh_mozzarella | sliced
+- 2 tomato | sliced
+- 1/4 cup basil | torn
+- 5 tbsp balsamic
+- 1 tbsp honey
+- 1 baguette | split lengthwise
+- 2 tbsp butter | softened
+- 1 clove garlic | grated
+- 4 cup mixed_greens
+steps:
+1. Heat the oven to 400°F. Mix the butter and garlic, spread it on the baguette and bake 8–10 minutes until golden at the edges.
+2. Simmer the balsamic and honey in a small saucepan 5–6 minutes until reduced by about half and syrupy.
+3. Slice each breast in half horizontally into 4 cutlets and season with the Italian seasoning, garlic powder, salt and pepper. Cook in the oil in a large skillet over medium-high 4–5 minutes per side until 165°F.
+4. Top each cutlet with mozzarella, cover the pan and cook 1–2 minutes until the cheese melts.
+5. Add the tomato slices and basil, drizzle with the glaze, and serve with the garlic bread and greens.
+tip: In summer, grill the cutlets 3–4 minutes per side and melt the cheese with the lid closed.
+ahead: 7 | Simmer the balsamic glaze (step 2); warm it briefly before serving
+
+=== Shrimp Caesar Salad with Garlic Croutons
+id: shrimp-caesar-salad
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, salad
+season: spring, summer
+cuisine: American
+protein: shrimp
+spice: 0
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Garlicky seared shrimp over crisp romaine with skillet croutons, parmesan and creamy Caesar dressing.
+toddler: Chop her shrimp small and give her croutons with a little dressed lettuce.
+ing:
+- 1 1/4 lb shrimp | peeled, deveined and thawed
+- 3 tbsp olive_oil
+- 2 clove garlic | minced
+- 1/2 tsp smoked_paprika
+- 1/4 tsp salt
+- 1/2 baguette | cut into 3/4-inch cubes
+- 3 heart romaine | chopped
+- 1/3 cup caesar_dressing
+- 1/3 cup parmesan | grated
+- 1 lemon | cut into wedges
+steps:
+1. Heat 2 tablespoons oil in a large skillet over medium. Toast the bread cubes, stirring, 6–8 minutes until golden, adding half the garlic and a pinch of salt for the last minute. Move to a bowl.
+2. Pat the shrimp dry and toss with the remaining garlic, the paprika and remaining salt.
+3. Raise the heat to medium-high, add the remaining oil and cook the shrimp 1–2 minutes per side until pink.
+4. Toss the romaine with the dressing and half the parmesan.
+5. Top with the shrimp, croutons and remaining parmesan, with lemon wedges for squeezing.
+tip: In summer, thread the shrimp on skewers and grill them 2 minutes per side.
+
+=== Zucchini, Tomato and Feta Pasta with Mint
+id: zucchini-tomato-feta-pasta
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: pasta, skillet
+season: summer
+cuisine: Mediterranean
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+set: summer-2027
+desc: Golden zucchini and burst cherry tomatoes tossed with pasta, salty feta, lemon and fresh mint.
+toddler: Cut the pasta and zucchini small; the burst tomatoes make a mild sauce.
+ing:
+- 12 oz pasta_short
+- 3 zucchini | quartered lengthwise and sliced
+- 2 cup cherry_tomato
+- 3 tbsp olive_oil
+- 3 clove garlic | sliced
+- 1/4 tsp red_pepper_flakes
+- 1 lemon | zested and juiced
+- 3/4 cup feta | crumbled
+- 1/3 cup mint | chopped
+- 1/4 cup parmesan | grated
+- 1/2 tsp salt
+steps:
+1. Cook the pasta in boiling salted water. Save 1 cup of the pasta water, then drain.
+2. Meanwhile, heat 2 tablespoons oil in a large skillet over medium-high. Cook the zucchini with 1/4 teaspoon salt in a single layer, stirring rarely, 6–7 minutes until golden.
+3. Add the tomatoes, garlic, pepper flakes and remaining oil and cook 4–5 minutes, pressing the tomatoes to burst them.
+4. Add the pasta, lemon zest and juice, parmesan and 1/2 cup of the pasta water and toss until glossy.
+5. Off the heat, fold in the feta and mint and season with the remaining salt.
+tip: Leave the zucchini alone in the pan; that's how it browns instead of steaming.
+
+=== Charred Corn, Black Bean and Avocado Salad
+id: corn-black-bean-avocado-salad
+meal: both
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, salad
+season: summer
+cuisine: Tex-Mex
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+set: summer-2027
+desc: Sweet charred corn, black beans, tomatoes and creamy avocado in a lime-cumin dressing, with tortilla chips for scooping.
+toddler: Mash some beans and avocado for her and cut the tomatoes small.
+ing:
+- 4 corn_ear | kernels cut off
+- 1 tbsp vegetable_oil
+- 2 can black_beans | drained and rinsed
+- 2 avocado | diced
+- 1 1/2 cup cherry_tomato | halved
+- 1/4 red_onion | finely diced
+- 1/2 cup cilantro | chopped
+- 2 lime | juiced
+- 3 tbsp olive_oil
+- 1/2 tsp cumin
+- 1/2 tsp chili_powder
+- 3/4 tsp salt
+- 1/2 cup feta | crumbled
+- 3 cup tortilla_chips
+steps:
+1. Heat the vegetable oil in a large skillet over high. Spread the corn in an even layer and cook 5–6 minutes, stirring only once or twice, until charred in spots. Let it cool a few minutes.
+2. Whisk the lime juice, olive oil, cumin, chili powder and salt in a large bowl.
+3. Add the corn, beans, tomatoes, onion and cilantro and toss.
+4. Fold in the avocado and feta just before serving, with tortilla chips on the side.
+tip: Without the avocado, the salad keeps 3 days in the fridge for lunches.
+ahead: 3 | Char the corn and mix the salad without the avocado and feta (steps 1–3)
+
+=== Blackened Fish Tacos with Mango Slaw
+id: blackened-fish-tacos
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, tacos
+season: spring, summer
+cuisine: Cajun
+protein: fish
+spice: 1
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Spice-crusted cod seared hot and tucked into tortillas with a crunchy mango-lime slaw and cool lime crema.
+toddler: Season one small piece of fish with just salt for her, and flake it, checking for bones.
+ing:
+- 1 1/4 lb cod_fillet
+- 2 tsp smoked_paprika
+- 1 tsp garlic_powder
+- 1 tsp onion_powder
+- 1/2 tsp thyme
+- 1/2 tsp oregano
+- 1/4 tsp chipotle_powder
+- 1 tsp salt
+- 2 tbsp vegetable_oil
+- 3 cup coleslaw_mix
+- 1 mango | diced
+- 1/4 cup cilantro | chopped
+- 2 lime | juiced
+- 1/2 cup sour_cream
+- 12 tortilla_corn
+steps:
+1. Mix the paprika, garlic powder, onion powder, thyme, oregano, chipotle and 3/4 teaspoon salt. Pat the cod dry and coat it all over with the spices.
+2. Toss the coleslaw mix, mango, cilantro, half the lime juice and the remaining salt.
+3. Stir the sour cream with the remaining lime juice.
+4. Heat the oil in a large skillet over medium-high until shimmering. Cook the cod 3–4 minutes per side until deeply browned and flaking easily, then break into large pieces.
+5. Warm the tortillas in a dry skillet and fill with the fish, slaw and lime crema.
+tip: Turn on the range hood; blackening makes some smoke.
+ahead: 5 | Mix the blackening spices (step 1, spices only) in a jar
+
+=== Steak and Potato Salad with Mustard Vinaigrette
+id: steak-potato-salad
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, microwave
+method: skillet, salad
+season: summer
+cuisine: American
+protein: beef
+spice: 0
+kid: 2
+leftovers: yes
+set: summer-2027
+desc: Seared sirloin sliced over greens with warm potatoes, green beans and tomatoes, dressed in a punchy mustard vinaigrette.
+toddler: Cut her steak very thin and small; the potatoes and green beans make good finger food.
+ing:
+- 1 1/4 lb sirloin_steak
+- 1 lb baby_potato | halved
+- 8 oz green_beans | trimmed
+- 1 1/4 tsp salt
+- 1/2 tsp black_pepper
+- 1 tbsp vegetable_oil
+- 1 tbsp dijon
+- 3 tbsp red_wine_vinegar
+- 1/3 cup olive_oil
+- 1 shallot | minced
+- 5 cup mixed_greens
+- 1 cup cherry_tomato | halved
+steps:
+1. Put the potatoes in a microwave-safe bowl with 2 tablespoons water, cover and microwave 6 minutes. Add the green beans, cover and microwave 3–4 minutes more until both are tender. Drain.
+2. Whisk the mustard, vinegar, shallot, olive oil, 1/2 teaspoon salt and a pinch of pepper. Toss half of it with the warm potatoes and beans.
+3. Pat the steak dry and season with the remaining salt and pepper. Sear in the vegetable oil in a skillet over high 4–5 minutes per side to 130°F for medium-rare. Rest 5 minutes, then slice thinly across the grain.
+4. Toss the greens and tomatoes with a little of the remaining dressing.
+5. Top with the potatoes, green beans and steak, and drizzle with the rest of the dressing.
+tip: Dressing the potatoes while they're warm lets them soak up the flavor.
+ahead: 4 | Whisk the mustard vinaigrette (step 2)
+
+=== Gazpacho with Garlic Toasts and Eggs
+id: gazpacho-garlic-toasts
+meal: lunch
+time: 20
+active: 20
+serves: 4
+equip: blender, stovetop
+method: soup
+season: summer
+cuisine: Spanish
+protein: eggs
+spice: 0
+kid: 1
+leftovers: yes
+set: summer-2027
+desc: Chilled blended tomato, cucumber and pepper soup with olive oil and a little vinegar, topped with chopped egg and served with crisp garlic toasts.
+toddler: She may like it best as a dip: a small cup with toast strips and chopped egg.
+ing:
+- 2 1/2 lb tomato | ripe, cored and chopped
+- 1 cucumber | peeled and chopped
+- 1 bell_pepper | red, chopped
+- 1/4 red_onion | chopped
+- 3 clove garlic
+- 3 tbsp red_wine_vinegar
+- 1/2 cup olive_oil
+- 1 tsp salt
+- 4 egg
+- 1 baguette | sliced 1/2 inch thick
+steps:
+1. Lower the eggs into boiling water and cook 10 minutes, then cool them in ice water.
+2. Blend the tomatoes, cucumber, pepper, onion, 2 cloves garlic, the vinegar and salt until very smooth. With the blender running, drizzle in 1/3 cup oil. Chill in the freezer 10 minutes (or the fridge for longer).
+3. Brush the bread with most of the remaining oil and toast in a skillet over medium 2 minutes per side. Rub the toasts with the cut side of the last garlic clove.
+4. Peel and chop the eggs.
+5. Serve the gazpacho cold, topped with chopped egg and a drizzle of the remaining oil, with the garlic toasts.
+tip: The riper the tomatoes, the better the soup; it tastes even better the next day.
+ahead: 2 | Blend the gazpacho (step 2) and refrigerate
+ahead: 5 | Hard-boil the eggs (step 1)
+
+=== Panzanella with White Beans
+id: panzanella-white-beans
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: oven
+method: salad, bake
+season: summer
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Tuscan bread salad of toasted ciabatta, juicy tomatoes, cucumber, white beans and basil in a red wine vinaigrette.
+toddler: Give her soft bread pieces, beans and diced tomato.
+ing:
+- 4 ciabatta | torn into 1-inch pieces
+- 1/2 cup olive_oil
+- 1 tsp salt
+- 2 lb tomato | cut into chunks
+- 1 cucumber | halved and sliced
+- 1/4 red_onion | thinly sliced
+- 1 can cannellini_beans | drained and rinsed
+- 1/2 cup basil | torn
+- 3 tbsp red_wine_vinegar
+- 1 clove garlic | grated
+- 1/4 tsp black_pepper
+- ? 8 oz fresh_mozzarella | torn
+steps:
+1. Heat the oven to 400°F. Toss the bread with 3 tablespoons oil and 1/4 teaspoon salt on a sheet pan and bake 10–12 minutes until golden and crisp at the edges.
+2. Meanwhile, toss the tomatoes with 1/2 teaspoon salt in a large bowl and let them sit 10 minutes to release their juices.
+3. Whisk the vinegar, garlic, remaining oil and salt and the pepper, and pour over the tomatoes.
+4. Add the bread, cucumber, onion, beans and basil and toss. Let it sit 5 minutes so the bread soaks up the juices.
+5. Fold in the mozzarella, if using, and serve.
+tip: Day-old bread works even better here.
+
+=== Mexican Street Corn Chicken Bowls
+id: street-corn-chicken-bowls
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, bowl
+season: summer
+cuisine: Mexican
+protein: chicken
+spice: 1
+kid: 3
+leftovers: yes
+set: summer-2027
+desc: Chili-lime chicken over rice with charred corn tossed elote-style in a creamy lime sauce, plus black beans, avocado, feta and cilantro.
+toddler: Cut her chicken small and serve the corn and beans with a little of the creamy sauce.
+ing:
+- 1 cup rice_white
+- 1 1/2 lb chicken_thigh | boneless, skinless
+- 2 tsp chili_powder
+- 1 tsp cumin
+- 1/2 tsp garlic_powder
+- 3/4 tsp salt
+- 2 tbsp vegetable_oil
+- 4 corn_ear | kernels cut off
+- 2 tbsp mayo
+- 1/4 cup sour_cream
+- 2 lime | juiced
+- 1/2 cup feta | crumbled
+- 1 can black_beans | drained, rinsed and warmed
+- 1 avocado | sliced
+- 1/4 cup cilantro | chopped
+steps:
+1. Start the rice: rinse, then simmer with 1 1/2 cups water, covered, 15 minutes; rest 5 minutes.
+2. Season the chicken with 1 1/2 teaspoons chili powder, the cumin, garlic powder and 1/2 teaspoon salt. Cook in 1 tablespoon oil in a large skillet over medium-high 5–6 minutes per side until 175°F. Rest, then slice.
+3. Wipe out the skillet, add the remaining oil and cook the corn over high 5–6 minutes, stirring only now and then, until charred.
+4. Stir the mayo, sour cream, half the lime juice and the remaining chili powder together, and toss with the warm corn, half the feta and the remaining salt.
+5. Build bowls of rice, chicken, street corn, black beans and avocado, topped with the remaining feta, the cilantro and the rest of the lime.
+tip: Feta stands in for cotija, the salty Mexican cheese used on street corn.
+ahead: 3 | Stir the creamy lime sauce (mayo, sour cream, half the lime juice, the remaining chili powder)
+
+=== Shrimp Cocktail Tostadas
+id: shrimp-cocktail-tostadas
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: oven, stovetop
+method: bake, tacos
+season: summer
+cuisine: Mexican
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Crisp baked tostadas spread with lime-smashed avocado and piled with a zesty Mexican-style shrimp cocktail of tomato, cucumber and cilantro.
+toddler: Chop her shrimp small and give her avocado with broken tostada pieces.
+ing:
+- 8 tortilla_corn
+- 2 tbsp vegetable_oil
+- 1 lb shrimp | peeled, deveined and thawed
+- 4 tbsp ketchup
+- 2 lime | juiced
+- 1 tsp worcestershire
+- 1 tsp sriracha
+- 2 tomato | diced
+- 1 cucumber | diced
+- 1/4 red_onion | finely diced
+- 1/2 jalapeno | minced
+- 1/3 cup cilantro | chopped
+- 2 avocado
+- 3/4 tsp salt
+steps:
+1. Heat the oven to 400°F. Brush the tortillas with the oil on both sides, spread them on two sheet pans and bake 10–12 minutes, flipping once, until crisp and golden.
+2. Meanwhile, cook the shrimp in boiling salted water 2 minutes until pink, then drain, cool in ice water and chop into bite-size pieces.
+3. Stir the ketchup, half the lime juice, the Worcestershire and sriracha together. Add the shrimp, tomatoes, cucumber, onion, jalapeño, cilantro and 1/4 teaspoon salt and toss.
+4. Mash the avocados with the remaining lime juice and salt.
+5. Spread each tostada with avocado and top with the shrimp. Eat right away, while crisp.
+tip: Store-bought tostada shells work too and skip the baking.
+ahead: 1 | Cook, chill and chop the shrimp (step 2)
+
+=== BLT Pasta Salad
+id: blt-pasta-salad
+meal: lunch
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: pasta, salad
+season: summer
+cuisine: American
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+set: summer-2027
+desc: Crisp bacon, juicy cherry tomatoes and crunchy romaine tossed with pasta in a creamy lemon-pepper dressing.
+toddler: Cut the pasta and tomatoes small and crumble the bacon fine.
+ing:
+- 8 oz pasta_short
+- 8 slice bacon
+- 2 cup cherry_tomato | halved
+- 2 heart romaine | chopped
+- 1/3 cup mayo
+- 1/3 cup greek_yogurt
+- 1 lemon | zested and juiced
+- 1/2 tsp garlic_powder
+- 1/2 tsp black_pepper
+- 1/4 tsp salt
+- 3 green_onion | sliced
+steps:
+1. Cook the pasta in boiling salted water until tender. Drain, rinse under cold water and drain well.
+2. Meanwhile, cook the bacon in a skillet over medium 8–10 minutes until crisp. Drain on paper towels and crumble.
+3. Whisk the mayo, yogurt, lemon zest and juice, garlic powder, pepper and salt.
+4. Toss the pasta with the dressing, tomatoes, green onions and most of the bacon.
+5. Just before serving, fold in the romaine and top with the remaining bacon.
+tip: Add the lettuce at the last minute so it stays crunchy.
+ahead: 3 | Make the salad without the romaine (steps 1–4); add it when serving
+
+=== Corn and Zucchini Fritters with Herbed Yogurt
+id: corn-zucchini-fritters
+meal: both
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet
+season: summer
+cuisine: American
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+set: summer-2027
+desc: Golden fritters full of sweet corn, zucchini, green onion and parmesan, with a cool lemon-dill yogurt and a green salad.
+toddler: Fritters are great finger food; cut them into strips once they've cooled.
+ing:
+- 2 zucchini | coarsely grated
+- 1 1/4 tsp salt
+- 2 corn_ear | kernels cut off
+- 3 egg
+- 3/4 cup flour
+- 1/2 cup parmesan | grated
+- 3 green_onion | sliced
+- 1/4 tsp black_pepper
+- 1/4 cup vegetable_oil
+- 3/4 cup greek_yogurt
+- 1 lemon | zested and juiced
+- 1/2 tsp dill_dried
+- 4 cup mixed_greens
+- 1 tbsp olive_oil
+steps:
+1. Toss the zucchini with 1/2 teaspoon salt in a colander and let it sit 5 minutes, then squeeze out as much liquid as you can in a clean towel.
+2. Stir the zucchini, corn, eggs, flour, parmesan, green onions, pepper and 1/2 teaspoon salt into a thick batter.
+3. Heat half the vegetable oil in a large nonstick skillet over medium. Drop in scant 1/4-cup scoops, flatten slightly and cook 3–4 minutes per side until golden. Repeat with the remaining oil and batter.
+4. Stir the yogurt with the lemon zest, half the lemon juice, the dill and a pinch of salt.
+5. Toss the greens with the olive oil, remaining lemon juice and salt, and serve with the fritters and yogurt.
+tip: Squeezing the zucchini really dry is the secret to crisp fritters.
+
+=== Tomato-Ricotta Toasts with a Big Green Salad
+id: tomato-ricotta-toasts
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: none
+method: sandwich
+season: summer
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+set: summer-2027
+desc: Thick toasts spread with lemony ricotta and piled with ripe tomatoes, basil and olive oil, with a crunchy chickpea salad.
+toddler: Cut her toast into small squares and dice the tomato.
+ing:
+- 4 ciabatta | split
+- 1 1/2 cup ricotta
+- 1 lemon | zested and juiced
+- 3/4 tsp salt
+- 1/2 tsp black_pepper
+- 3 tomato | sliced
+- 1/4 cup basil | torn
+- 3 tbsp olive_oil
+- 1 tbsp balsamic
+- 5 cup mixed_greens
+- 1 cucumber | sliced
+- 1 can chickpeas | drained and rinsed
+steps:
+1. Toast the ciabatta halves until golden, in a toaster, skillet or oven.
+2. Stir the ricotta with the lemon zest, 1/4 teaspoon salt and a pinch of pepper.
+3. Spread the toasts thickly with the ricotta and top with the tomato slices. Season with a little salt and pepper and finish with the basil, a drizzle of oil and a few drops of balsamic.
+4. Toss the greens, cucumber and chickpeas with the lemon juice, remaining oil and salt.
+5. Serve the toasts with the salad.
+tip: Salt the tomatoes right before serving so they don't weep onto the toast.
+
+=== Caprese Pasta Salad
+id: caprese-pasta-salad
+meal: lunch
+time: 20
+active: 10
+serves: 4
+equip: stovetop
+method: pasta, salad
+season: summer
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: summer-2027
+desc: Pasta tossed with pesto, fresh mozzarella, sweet cherry tomatoes and basil with a splash of balsamic; it packs well for lunches.
+toddler: Cut the mozzarella and tomatoes into small pieces for her.
+ing:
+- 8 oz pasta_short
+- 1/3 cup pesto
+- 2 tbsp olive_oil
+- 8 oz fresh_mozzarella | cut into small cubes
+- 2 cup cherry_tomato | halved
+- ? 3 oz salami | chopped
+- 1/2 cup basil | torn
+- 1 tbsp balsamic
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+steps:
+1. Cook the pasta in boiling salted water until just tender. Drain, rinse under cold water and drain well.
+2. Toss the pasta with the pesto and olive oil.
+3. Add the mozzarella, tomatoes and salami, if using, and toss.
+4. Season with the balsamic, salt and pepper, and fold in the basil just before serving.
+tip: Cut the mozzarella about the size of the tomatoes so every bite gets both.
+ahead: 3 | Make the pasta salad (steps 1–3); add the basil when serving
+
+=== Chicken Pesto Ciabatta Sandwiches
+id: chicken-pesto-ciabatta
+meal: both
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: sandwich, skillet
+season: spring, summer
+cuisine: Italian-American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: no
+set: summer-2027
+desc: Pressed, toasty ciabatta filled with rotisserie chicken, pesto mayo, melted mozzarella, tomato and spinach, with grapes on the side.
+toddler: Cut her sandwich into strips once it cools a bit, and quarter her grapes lengthwise.
+ing:
+- 4 ciabatta | split
+- 2 cup chicken_rotisserie | sliced or shredded
+- 1/4 cup pesto
+- 2 tbsp mayo
+- 1 cup mozzarella_shredded
+- 2 tomato | sliced
+- 1 cup baby_spinach
+- 1 tbsp olive_oil
+- 2 cup grapes
+steps:
+1. Stir the pesto and mayo together and spread on the cut sides of the ciabatta.
+2. Layer the bottoms with chicken, mozzarella, tomato and spinach, and close the sandwiches.
+3. Brush the outsides with the oil. Cook in a large skillet over medium-low with a heavy pan pressed on top, 3–4 minutes per side, until golden and the cheese melts.
+4. Cut in half and serve with the grapes.
+tip: A cast-iron pan or a foil-wrapped brick makes a good panini press.
+
+=== Shrimp Boil Foil Packets
+id: shrimp-boil-packets
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: oven, microwave
+method: bake
+season: summer
+cuisine: Cajun
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+set: summer-2027
+desc: Shrimp, smoked kielbasa, corn and potatoes baked in foil packets with garlic butter and a Cajun-style spice blend.
+toddler: Chop her shrimp and potatoes small, cut the sausage lengthwise into small pieces, and cut the corn off the cob.
+ing:
+- 1 lb baby_potato | halved
+- 1 1/4 lb shrimp | peeled, deveined and thawed
+- 1 kielbasa | sliced 1/2 inch thick
+- 3 corn_ear | each cut into 3 pieces
+- 4 tbsp butter | melted
+- 4 clove garlic | minced
+- 2 tsp smoked_paprika
+- 1 tsp garlic_powder
+- 1 tsp onion_powder
+- 1 tsp thyme
+- 1/2 tsp oregano
+- 1/4 tsp red_pepper_flakes
+- 1/4 tsp salt
+- 1 lemon | cut into wedges
+- ? 1/4 cup parsley | chopped
+steps:
+1. Heat the oven to 425°F. Microwave the potatoes in a covered bowl with 2 tablespoons water 5–6 minutes until almost tender.
+2. Mix the melted butter with the garlic, paprika, garlic powder, onion powder, thyme, oregano, pepper flakes and salt.
+3. Divide the potatoes, corn, kielbasa and shrimp among 4 large sheets of heavy-duty foil. Drizzle with the spiced butter and fold into tightly sealed packets.
+4. Bake on a sheet pan 12–15 minutes until the shrimp are pink.
+5. Open carefully (hot steam), sprinkle with parsley and serve with lemon wedges.
+tip: On the grill, cook the packets over medium-high heat for the same time.
+
+=== Tuna Niçoise Salad
+id: tuna-nicoise
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: salad
+season: spring, summer
+cuisine: French
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+set: summer-2027
+desc: The classic French composed salad of tuna, eggs, potatoes, green beans, tomatoes and olives with a Dijon vinaigrette.
+toddler: Give her potatoes, green beans and egg as finger food with flaked tuna; leave out the olives or cut them small.
+ing:
+- 1 lb baby_potato | halved
+- 4 egg
+- 8 oz green_beans | trimmed
+- 2 can tuna_can | drained
+- 1 head lettuce_butter | leaves separated
+- 1 cup cherry_tomato | halved
+- 1/3 cup kalamata_olives
+- 1 shallot | minced
+- 1 tbsp dijon
+- 3 tbsp red_wine_vinegar
+- 1/3 cup olive_oil
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+steps:
+1. Put the potatoes in a pot of cold salted water, bring to a boil and cook 10–12 minutes until tender. Lower in the eggs for the last 8 minutes and add the green beans for the last 3.
+2. Meanwhile, whisk the shallot, mustard, vinegar, oil, salt and pepper.
+3. Drain, move the eggs to ice water, and toss the warm potatoes with 2 tablespoons of the dressing.
+4. Peel and halve the eggs.
+5. Arrange the lettuce on a platter with the potatoes, green beans, tuna, eggs, tomatoes and olives, and drizzle with the remaining dressing.
+tip: Oil-packed tuna is traditional and richer; drain it well.
+ahead: 4 | Whisk the Dijon vinaigrette (step 2)
+
+=== Summer Corn Chowder with Bacon
+id: summer-corn-chowder
+meal: both
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: soup
+season: summer, fall
+cuisine: American
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+set: summer-2027
+desc: A sweet, creamy chowder of fresh corn and potatoes with smoky bacon, thyme and green onion.
+toddler: Cool hers and mash a few potato pieces; the sweet corn is usually a favorite.
+ing:
+- 4 slice bacon | chopped
+- 1 yellow_onion | diced
+- 2 stalk celery | diced
+- 2 clove garlic | minced
+- 2 tbsp flour
+- 3 cup chicken_broth
+- 1 lb baby_potato | cut into 1/2-inch dice
+- 5 corn_ear | kernels cut off, cobs saved
+- 1/2 tsp thyme
+- 1 1/2 cup milk
+- 1/4 cup heavy_cream
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 3 green_onion | sliced
+steps:
+1. Cook the bacon in a large pot over medium 6–7 minutes until crisp. Lift it out with a slotted spoon, leaving the fat.
+2. Add the onion and celery and cook 5 minutes until soft. Stir in the garlic and flour for 1 minute.
+3. Slowly whisk in the broth, then add the potatoes, corn, the bare cobs and the thyme. Simmer 12–15 minutes until the potatoes are tender.
+4. Remove the cobs. Stir in the milk and cream and heat through without boiling, mashing some of the potatoes against the side of the pot to thicken.
+5. Season with the salt and pepper and serve topped with the bacon and green onions.
+tip: Simmering the bare cobs in the soup adds a lot of sweet corn flavor.
