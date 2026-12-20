@@ -1,0 +1,28 @@
+name: Weekly sales and prices
+
+on:
+  schedule:
+    - cron: '23 10 * * 3'   # Wednesday ~5:23 AM Eastern, when the new flyer starts
+    - cron: '23 11 * * 0'   # Sunday ~6:23 AM Eastern, before planning
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch Whole Foods flyer and prices
+        run: node tools/fetch_deals.mjs
+      - name: Commit changes
+        if: always()
+        run: |
+          git config user.name "sunday-table-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/deals.json data/prices.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Weekly sales and prices $(date -u +%F)" && git push; fi

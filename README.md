@@ -1,0 +1,42 @@
+# Sunday Table
+
+A weekly meal planner for our family. It plans quick lunches and dinners (30 minutes or less) around the week's Whole Foods sales and a weekly budget. It also builds one shopping list split across Whole Foods, Big Y and Costco, and keeps track of the pantry. It runs as a home-screen web app on both phones and works offline once loaded.
+
+Live app: https://andrew-justice.github.io/sunday-table/
+
+## On the phones
+- **iPhone:** open the link in Safari, tap Share, then **Add to Home Screen**.
+- **Andrew's phone (planner):** choose "I plan our meals", set the budget and servings, then plan the week. Swap anything you don't want, lock the week, and the list is ready.
+- **Megan's phone (viewer):** choose "I'm following the plan" and enter the family passcode. She sees the locked week, the recipes and the list, and can check items off on her own phone.
+
+## What it does
+- **Planner:** fills each lunch and dinner within the budget and gives an edge to sale items, in-season recipes, toddler-friendly meals and food already in the pantry. Pinned meals stay put when you re-plan. Swap shows the best alternatives and what each does to the week's total.
+- **Kitchen and season:** turn off any appliance or cooking style (grill, stir-fry, air fryer and so on). The season setting is changed by hand; winter turns the grill off and summer turns it back on.
+- **Recipes:** 72 original recipes with detailed steps, a cooking mode that keeps the screen on, tappable timers, toddler notes and a per-serving Nutrition Facts label calculated from USDA ingredient data.
+- **Shopping list:** every item has a number (#105 is baby spinach), so `105, 316x2, milk` adds three things. You also get Usuals, per-store tickets, and a **Send to Amazon cart** button that uses Amazon's multi-item cart link with each product's Amazon number (ASIN). Any item can be moved to Big Y or Costco, and you can type in your own prices.
+- **Pantry:** checked-off purchases stock it and cooked meals draw it down. Barcode scanning (Open Food Facts) and manual entry work without AI. Staples such as oil, spices and vinegar are assumed on hand until you switch one off.
+- **Import:** saved recipe web pages import offline from their schema.org data. PDF, Word and text files go through a simple parser you review. With an Anthropic API key, Claude reads whole cookbooks, recognizes pantry photos and writes a new recipe on request.
+- **Themes:** Basil, Saltbox, Market, Blueprint, Night kitchen, or Match phone.
+
+## Family sharing
+The locked week is encrypted on Andrew's phone (AES-256-GCM, with a key derived from the family passcode by PBKDF2) and saved to `data/family.enc` in this repo. The file is public but unreadable without the passcode.
+
+Publishing needs a GitHub fine-grained personal access token. Create it under GitHub Settings → Developer settings → Fine-grained tokens. Give it access to only this repository, with **Contents: Read and write**. Paste it on the planner phone under Settings → Family sharing. The token stays on that phone and is never committed.
+
+## Weekly sales and prices
+`.github/workflows/weekly-sales.yml` runs `tools/fetch_deals.mjs` on Wednesday mornings, when the new flyer starts, and Sunday mornings. It reads the Whole Foods South Windsor (store 10794) sales flyer into `data/deals.json` and current shelf prices for every catalog product into `data/prices.json`, then commits them. You can also run it by hand from the Actions tab.
+
+Big Y and Costco prices start as estimates (Costco sizes and prices from typical warehouse prices; Big Y falls back to the Whole Foods price) until you enter real ones on the list.
+
+## Rebuilding the recipe and ingredient data
+Recipes live in plain text in `tools/recipes/*.txt` and ingredients in `tools/catalog_src.py`. `tools/wfm_harvest.json` holds the Whole Foods product matches and shelf prices from December 2026. To rebuild `data/*.json`, get `usda.sql3` from github.com/alyssaq/usda-sqlite, then:
+
+```
+cd tools
+USDA_DB=/path/to/usda.sql3 python3 build_data.py
+```
+
+Item numbers are fixed in `tools/item_numbers.json`, so adding ingredients never renumbers existing ones.
+
+## Privacy
+Everything is stored on each phone (localStorage). Use Settings → Back up before switching phones. Prices, imported recipes and API keys never leave the phone, except imported recipes that are in a shared week, which travel inside the encrypted family file.

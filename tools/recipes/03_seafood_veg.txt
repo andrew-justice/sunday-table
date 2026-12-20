@@ -1,0 +1,744 @@
+=== Sheet-Pan Salmon with Asparagus and Couscous
+id: sheetpan-salmon-asparagus
+meal: dinner
+time: 25
+active: 10
+serves: 4
+equip: oven, stovetop
+method: sheet-pan
+season: spring, summer
+cuisine: American
+protein: fish
+spice: 0
+kid: 2
+leftovers: yes
+desc: Garlic-butter salmon and asparagus roasted together, with lemony couscous.
+toddler: Flake her salmon carefully and check for pin bones; cut asparagus tips into small pieces.
+ing:
+- 1 bunch asparagus | woody ends snapped off
+- 2 tbsp olive_oil
+- 1 tsp salt | divided
+- 1 1/2 lb salmon_fillet | cut into 4 portions
+- 2 tbsp butter | melted
+- 3 clove garlic | minced
+- 1 lemon | half sliced, half juiced
+- 1 tsp dill_dried
+- 1/4 tsp black_pepper
+- 1 cup couscous
+steps:
+1. Heat the oven to 425°F and line a sheet pan with parchment.
+2. Toss the asparagus with the oil and 1/4 teaspoon salt and spread on the pan. Nestle the salmon in the middle, skin-side down.
+3. Stir the melted butter, garlic, lemon juice, dill, 1/2 teaspoon salt and the pepper together and spoon over the salmon. Lay lemon slices on top.
+4. Roast 12–15 minutes, until the salmon flakes easily and reaches 145°F at the thickest part.
+5. Meanwhile, boil 1 1/4 cups water with the remaining salt, stir in the couscous, cover, turn off the heat and let stand 5 minutes. Fluff and squeeze in any leftover lemon.
+6. Serve the salmon and asparagus over the couscous with the pan juices.
+
+=== Honey-Soy Glazed Salmon with Broccoli
+id: honey-soy-salmon
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven, stovetop
+method: bake
+season: all
+cuisine: Asian-inspired
+protein: fish
+spice: 0
+kid: 3
+leftovers: yes
+desc: Sweet-savory glazed salmon with steamed broccoli and jasmine rice.
+toddler: The glaze makes salmon kid-friendly. Flake it, check for bones and mix with rice.
+ing:
+- 1 1/2 cup rice_white
+- 3 tbsp soy_sauce | low-sodium
+- 2 tbsp honey
+- 1 tbsp rice_vinegar
+- 2 clove garlic | minced
+- 1 tsp ginger | grated
+- 1 tsp sesame_oil
+- 1 1/2 lb salmon_fillet | cut into 4 portions
+- 1 head broccoli | cut into florets
+- 2 green_onion | sliced
+- ? 1 tsp sesame_seeds
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the oven to 400°F and line a baking dish or sheet pan with foil.
+3. Whisk the soy sauce, honey, vinegar, garlic, ginger and sesame oil. Place the salmon in the pan and spoon half the glaze over it.
+4. Bake 12–14 minutes until the salmon flakes and reaches 145°F. Spoon the remaining glaze over the fillets and broil 1–2 minutes to caramelize, watching closely.
+5. Meanwhile, steam the broccoli in a covered pot with 1 inch of water for 4–5 minutes until tender.
+6. Serve salmon over rice with broccoli, topped with green onion and sesame seeds.
+
+=== Shrimp Tacos with Lime Slaw
+id: shrimp-tacos
+meal: dinner
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, tacos
+season: spring, summer
+cuisine: Tex-Mex
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+desc: Quick-seared chili-lime shrimp in corn tortillas with a crunchy, creamy slaw and avocado.
+toddler: Chop her shrimp into small pieces and give it with avocado and a soft tortilla piece.
+ing:
+- 3 cup coleslaw_mix
+- 1/4 cup sour_cream
+- 2 lime | divided
+- 1/2 tsp salt | divided
+- 1 1/4 lb shrimp | peeled and deveined
+- 1 tsp chili_powder
+- 1/2 tsp cumin
+- 1/2 tsp garlic_powder
+- 1 tbsp olive_oil
+- 8 tortilla_corn
+- 1 avocado | sliced
+- ? 1/4 cup cilantro | chopped
+steps:
+1. Make the slaw: stir the sour cream, juice of 1 lime and 1/4 teaspoon salt together, then toss with the coleslaw mix.
+2. Pat the shrimp dry and toss with the chili powder, cumin, garlic powder and remaining salt.
+3. Heat the oil in a large skillet over medium-high. Cook the shrimp in one layer 1–2 minutes per side until pink and just opaque. Squeeze half of the second lime over them.
+4. Warm the tortillas in a dry skillet 30 seconds per side.
+5. Fill the tortillas with shrimp, slaw and avocado. Serve with the remaining lime wedges and cilantro.
+
+=== Garlic-Butter Shrimp Scampi Pasta
+id: shrimp-scampi
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: pasta
+season: all
+cuisine: Italian-American
+protein: shrimp
+spice: 0
+kid: 2
+leftovers: no
+desc: Spaghetti tossed with garlicky butter, lemon, parsley and tender shrimp.
+toddler: Leave the pepper flakes off her plate and chop her shrimp small.
+ing:
+- 12 oz spaghetti
+- 1 lb shrimp | peeled and deveined
+- 1/2 tsp salt
+- 2 tbsp olive_oil
+- 4 tbsp butter
+- 5 clove garlic | thinly sliced
+- ? 1/4 tsp red_pepper_flakes
+- 1/2 cup chicken_broth
+- 1 lemon | zested and juiced
+- 1/4 cup parsley | chopped
+- 1/3 cup parmesan | grated
+steps:
+1. Cook the spaghetti in salted boiling water. Save 1/2 cup pasta water and drain.
+2. Pat the shrimp dry and season with the salt. Heat the oil in a large skillet over medium-high and cook the shrimp 1 minute per side until just pink. Move to a plate.
+3. Lower the heat to medium. Add the butter, garlic and pepper flakes and cook 1–2 minutes until the garlic is fragrant and barely golden.
+4. Add the broth and lemon juice and simmer 2 minutes.
+5. Add the spaghetti, shrimp, lemon zest and parsley and toss, adding pasta water as needed for a silky sauce. Top with parmesan.
+
+=== Lemon-Herb Baked Cod with Couscous and Peas
+id: lemon-baked-cod
+meal: dinner
+time: 25
+active: 10
+serves: 4
+equip: oven, stovetop
+method: bake
+season: all
+cuisine: American
+protein: fish
+spice: 0
+kid: 3
+leftovers: no
+desc: Flaky cod under a crisp lemon-garlic panko crust, with buttery couscous and peas.
+toddler: Mild white fish is a great toddler protein. Flake it into small pieces and check for bones.
+ing:
+- 1 1/2 lb cod_fillet | cut into 4 portions
+- 1 tsp salt | divided
+- 3 tbsp butter | melted, divided
+- 1/2 cup panko
+- 2 clove garlic | minced
+- 1 lemon | zested and juiced
+- 2 tbsp parsley | chopped
+- 1 cup couscous
+- 1 1/4 cup chicken_broth
+- 1 cup peas_frozen
+steps:
+1. Heat the oven to 425°F and grease a baking dish. Pat the cod dry, place it in the dish and season with 1/2 teaspoon salt.
+2. Mix 2 tablespoons melted butter with the panko, garlic, lemon zest, parsley and 1/4 teaspoon salt. Press the crumbs over the fish.
+3. Bake 12–15 minutes until the crumbs are golden and the fish flakes easily (145°F).
+4. Meanwhile, bring the broth, peas and remaining butter to a boil. Stir in the couscous, cover, turn off the heat and let stand 5 minutes. Fluff with a fork.
+5. Squeeze lemon juice over the fish and serve with the couscous.
+
+=== Coconut Shrimp Curry
+id: coconut-shrimp-curry
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: fall, winter
+cuisine: Thai-inspired
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: yes
+desc: Shrimp and spinach in a mild, creamy coconut curry sauce over jasmine rice.
+toddler: Curry powder here is mild. Chop her shrimp and stir it into plenty of rice.
+ing:
+- 1 1/2 cup rice_white
+- 1 tbsp vegetable_oil
+- 1 yellow_onion | diced
+- 2 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1 tbsp curry_powder
+- 1 can coconut_milk
+- 1 can diced_tomato
+- 1/2 tsp salt
+- 1 lb shrimp | peeled and deveined
+- 3 cup baby_spinach
+- 1 lime | juiced
+- ? 1/4 cup cilantro
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the oil in a large skillet over medium. Cook the onion 4–5 minutes until soft. Add the garlic, ginger and curry powder and stir 1 minute.
+3. Add the coconut milk, tomatoes and salt. Simmer 6–8 minutes until slightly thickened.
+4. Add the shrimp and cook 3–4 minutes, stirring, until pink and cooked through. Stir in the spinach until wilted.
+5. Finish with lime juice and serve over rice with cilantro.
+
+=== Crispy Salmon Cakes with Lemon-Dill Yogurt
+id: salmon-cakes
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: American
+protein: fish
+spice: 0
+kid: 3
+leftovers: yes
+desc: Pan-crisped salmon cakes from canned wild salmon, with a cool yogurt sauce and a simple salad.
+toddler: Cut her cake into strips; the yogurt sauce makes a good dip.
+ing:
+- 1 can salmon_canned | 14.75 oz, drained, skin and large bones removed
+- 2 egg
+- 1/2 cup panko
+- 2 green_onion | finely sliced
+- 1 tbsp dijon
+- 1 lemon | zested and juiced
+- 1/4 tsp salt
+- 2 tbsp olive_oil
+- 1/2 cup greek_yogurt
+- 1/2 tsp dill_dried
+- 5 oz mixed_greens
+- 1 tbsp red_wine_vinegar
+steps:
+1. In a bowl, flake the salmon and mix in the eggs, panko, green onions, mustard, lemon zest and salt until it holds together. Shape into 8 patties about 3/4 inch thick.
+2. Heat 1 tablespoon oil in a large nonstick skillet over medium. Cook the cakes 3–4 minutes per side until deep golden and hot through, adding a little more oil for the second batch if needed.
+3. Stir the yogurt, dill, half the lemon juice and a pinch of salt for the sauce.
+4. Toss the greens with the remaining oil, vinegar and the rest of the lemon juice.
+5. Serve the cakes with the sauce and salad.
+
+=== Black Bean and Sweet Potato Tacos
+id: sweet-potato-black-bean-tacos
+meal: both
+time: 30
+active: 10
+serves: 4
+equip: oven
+method: sheet-pan, tacos
+season: fall, winter
+cuisine: Tex-Mex
+protein: vegetarian
+spice: 1
+kid: 3
+leftovers: yes
+desc: Spiced roasted sweet potatoes and black beans in corn tortillas with avocado and feta.
+toddler: Roasted sweet potato cubes and beans are perfect finger food; lightly mash a few beans.
+ing:
+- 2 sweet_potato | cut into 1/2-inch cubes
+- 2 tbsp olive_oil
+- 1 tsp chili_powder
+- 1 tsp cumin
+- 3/4 tsp salt
+- 1 can black_beans | drained and rinsed
+- 8 tortilla_corn
+- 1 avocado | sliced
+- 1/2 cup feta | crumbled
+- 1 lime | cut into wedges
+- ? 1/4 cup cilantro
+- ? 1/2 cup salsa
+steps:
+1. Heat the oven to 425°F. Toss the sweet potatoes with the oil, chili powder, cumin and salt on a sheet pan.
+2. Roast 15 minutes, stir, then add the black beans to the pan and roast 8–10 minutes more until the potatoes are tender and browned.
+3. Warm the tortillas in a dry skillet or wrapped in foil in the oven for the last 5 minutes.
+4. Fill the tortillas with the sweet potato and beans and top with avocado, feta, cilantro, salsa and a squeeze of lime.
+
+=== Spring Pasta Primavera
+id: pasta-primavera
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: pasta
+season: spring, summer
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+desc: Penne with zucchini, peppers, tomatoes and peas in a light lemon-parmesan butter sauce.
+toddler: Cut her vegetables small and quarter the tomatoes; extra parmesan helps.
+ing:
+- 12 oz penne
+- 2 tbsp olive_oil
+- 1 zucchini | halved and sliced
+- 1 bell_pepper | sliced
+- 10 oz cherry_tomato | halved
+- 3 clove garlic | minced
+- 1 cup peas_frozen
+- 2 tbsp butter
+- 1 lemon | zested and juiced
+- 1/2 tsp salt
+- 1/2 cup parmesan | grated
+- ? 1/4 cup basil | torn
+steps:
+1. Cook the penne in salted boiling water. Save 1 cup pasta water and drain.
+2. Meanwhile, heat the oil in a large skillet over medium-high. Cook the zucchini and pepper 4–5 minutes until lightly browned.
+3. Add the tomatoes and garlic and cook 2 minutes until the tomatoes soften. Add the peas for 1 minute.
+4. Lower the heat. Add the pasta, butter, lemon zest and juice, salt and 1/2 cup pasta water, tossing until glossy. Add the parmesan and more pasta water if needed.
+5. Top with basil and serve.
+
+=== Margherita Naan Pizzas with Side Salad
+id: margherita-naan-pizza
+meal: both
+time: 20
+active: 10
+serves: 4
+equip: oven
+method: bake
+season: summer, all
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+desc: Crisp naan topped with marinara, fresh mozzarella, tomatoes and basil, with a balsamic green salad.
+toddler: Cut her pizza into small squares and quarter the tomatoes.
+ing:
+- 4 naan
+- 1 cup marinara
+- 8 oz fresh_mozzarella | sliced and patted dry
+- 6 oz cherry_tomato | halved
+- 2 tbsp olive_oil | divided
+- ? 1/4 cup basil
+- 5 oz mixed_greens
+- 1 tbsp balsamic
+- 1/4 tsp salt
+steps:
+1. Heat the oven to 450°F. Set the naan on a large sheet pan.
+2. Spread each naan with marinara, then top with mozzarella and tomatoes. Drizzle with 1 tablespoon oil.
+3. Bake 8–10 minutes until the cheese bubbles and the edges are crisp.
+4. Meanwhile, toss the greens with the remaining oil, balsamic and salt.
+5. Scatter basil over the pizzas, slice and serve with the salad.
+
+=== Vegetable Lo Mein
+id: veggie-lo-mein
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Chinese-inspired
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: Chewy noodles tossed with mushrooms, cabbage, peppers and carrots in a savory-sweet sauce.
+toddler: Cut her noodles shorter with kitchen scissors and chop the vegetables small.
+ing:
+- 8 oz lo_mein
+- 3 tbsp soy_sauce | low-sodium
+- 1 tbsp hoisin
+- 1 tsp sesame_oil
+- 1 tsp sugar
+- 1 tbsp vegetable_oil
+- 8 oz mushroom | sliced
+- 1 bell_pepper | sliced thin
+- 2 carrot | cut into matchsticks
+- 3 cup coleslaw_mix
+- 2 clove garlic | minced
+- 3 green_onion | cut into 1-inch pieces
+- ? 2 egg | beaten
+steps:
+1. Cook the noodles per the package, drain and rinse briefly with cold water so they don't stick.
+2. Stir the soy sauce, hoisin, sesame oil and sugar together.
+3. Heat the vegetable oil in a large skillet or wok over high. Stir-fry the mushrooms 3 minutes until browned.
+4. Add the pepper, carrots, coleslaw mix and garlic and stir-fry 3 minutes until crisp-tender. If using eggs, push the vegetables aside, scramble the eggs in the empty space and mix in.
+5. Add the noodles, sauce and green onions and toss with tongs 1–2 minutes until evenly coated and hot.
+
+=== 20-Minute Chickpea Curry
+id: chickpea-curry
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, one-pot
+season: fall, winter
+cuisine: Indian-inspired
+protein: vegetarian
+spice: 1
+kid: 2
+leftovers: yes
+desc: Chickpeas and spinach in a fragrant tomato-coconut sauce, with rice or naan.
+toddler: Mash some of her chickpeas (whole ones can be a choking risk for little ones) and mix with rice.
+ing:
+- 1 1/2 cup rice_white
+- 1 tbsp vegetable_oil
+- 1 yellow_onion | diced
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 2 tsp garam_masala
+- 1 tsp cumin
+- 1 tsp turmeric
+- 2 can chickpeas | drained and rinsed
+- 1 can diced_tomato
+- 1 cup coconut_milk
+- 1 tsp salt
+- 3 cup baby_spinach
+- 1 lemon | juiced
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the oil in a large skillet over medium. Cook the onion 5 minutes until soft and golden at the edges.
+3. Add the garlic, ginger, garam masala, cumin and turmeric and stir 1 minute.
+4. Add the chickpeas, tomatoes, coconut milk and salt. Simmer 10 minutes, mashing a few chickpeas to thicken the sauce.
+5. Stir in the spinach until wilted and finish with lemon juice. Serve over rice.
+
+=== Skillet Gnocchi with Tomato and Mozzarella
+id: skillet-gnocchi
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop, broiler
+method: skillet
+season: fall, winter
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: Pan-crisped potato gnocchi in marinara with spinach, under a bubbly mozzarella top.
+toddler: Cut her gnocchi in half and let it cool; the melted cheese stays hot.
+ing:
+- 2 tbsp olive_oil
+- 2 pkg gnocchi | shelf-stable, about 17 oz each
+- 1 jar marinara | 24 oz
+- 3 cup baby_spinach
+- 1 1/2 cup mozzarella_shredded
+- 1/4 cup parmesan | grated
+- ? 1/4 cup basil
+steps:
+1. Heat the broiler with a rack 6 inches from the heat.
+2. Heat the oil in a large oven-safe skillet over medium-high. Add the gnocchi straight from the package and cook 6–8 minutes, stirring occasionally, until golden in spots.
+3. Pour in the marinara and 1/4 cup water and simmer 3 minutes. Stir in the spinach until wilted.
+4. Top with mozzarella and parmesan and broil 2–3 minutes until bubbly and browned in places. Watch closely.
+5. Scatter basil over the top and serve.
+
+=== Quick Minestrone
+id: quick-minestrone
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+desc: A vegetable-packed Italian soup with beans and small pasta, topped with parmesan.
+toddler: Cut the vegetables small, and give her mostly the soft pasta and beans with a little broth.
+ing:
+- 2 tbsp olive_oil
+- 1 yellow_onion | diced
+- 2 carrot | diced
+- 2 stalk celery | diced
+- 3 clove garlic | minced
+- 1 zucchini | diced
+- 1 tsp italian_seasoning
+- 1 can diced_tomato
+- 6 cup vegetable_broth
+- 1 can cannellini_beans | drained and rinsed
+- 4 oz pasta_short | ditalini or small shells
+- 2 cup baby_spinach
+- 1/2 tsp salt
+- 1/2 cup parmesan | grated
+steps:
+1. Heat the oil in a large pot over medium. Cook the onion, carrots and celery 5 minutes until softened. Add the garlic, zucchini and Italian seasoning and cook 2 minutes.
+2. Add the tomatoes and broth, cover and bring to a boil.
+3. Add the beans and pasta and simmer 9–10 minutes until the pasta is tender.
+4. Stir in the spinach and salt until wilted. Taste for seasoning.
+5. Serve topped with parmesan.
+
+=== Shakshuka with Feta and Crusty Bread
+id: shakshuka
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Middle Eastern
+protein: eggs
+spice: 1
+kid: 2
+leftovers: no
+desc: Eggs gently poached in a smoky pepper-tomato sauce, finished with feta and herbs.
+toddler: Cook her egg until the yolk is fully set and give her bread to dip in the sauce.
+ing:
+- 2 tbsp olive_oil
+- 1 yellow_onion | diced
+- 1 bell_pepper | diced
+- 3 clove garlic | minced
+- 1 tsp cumin
+- 1 tsp smoked_paprika
+- 1 can crushed_tomato | 28 oz
+- 1/2 tsp salt
+- 6 egg
+- 1/3 cup feta | crumbled
+- 2 tbsp parsley | chopped
+- 1 baguette
+steps:
+1. Heat the oil in a large skillet over medium. Cook the onion and pepper 6 minutes until soft. Add the garlic, cumin and smoked paprika and stir 1 minute.
+2. Add the crushed tomatoes and salt and simmer 5 minutes until slightly thickened.
+3. Make 6 wells with a spoon and crack an egg into each. Cover and cook on medium-low 6–8 minutes, until the whites are set and the yolks are done to your liking.
+4. Sprinkle with feta and parsley and serve with torn bread.
+
+=== Cheese Tortellini Soup with Spinach
+id: tortellini-spinach-soup
+meal: both
+time: 20
+active: 10
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: Tender cheese tortellini in a creamy tomato broth with spinach, ready in 20 minutes.
+toddler: Cut her tortellini in half and cool it well.
+ing:
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 3 clove garlic | minced
+- 1 tsp italian_seasoning
+- 1 can diced_tomato
+- 4 cup vegetable_broth
+- 2 pkg tortellini | refrigerated cheese, 9 oz each
+- 3 cup baby_spinach
+- 1/2 cup heavy_cream
+- 1/2 tsp salt
+- 1/3 cup parmesan | grated
+steps:
+1. Heat the oil in a large pot over medium. Cook the onion 4 minutes until soft. Add the garlic and Italian seasoning for 30 seconds.
+2. Add the tomatoes and broth, cover and bring to a boil.
+3. Add the tortellini and simmer per the package, usually 5–7 minutes, until tender.
+4. Stir in the spinach, cream and salt until the spinach wilts.
+5. Serve topped with parmesan.
+
+=== Black Bean Burgers
+id: black-bean-burgers
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: American
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+desc: Crisp-edged, smoky black bean patties on toasted buns with avocado and cheddar.
+toddler: Crumble a patty for her with avocado and bun pieces.
+ing:
+- 2 can black_beans | drained, rinsed and patted dry
+- 1/2 cup panko
+- 1 egg
+- 1/2 cup corn_frozen | thawed
+- 1 tsp cumin
+- 1 tsp chili_powder
+- 1/2 tsp garlic_powder
+- 1/2 tsp salt
+- 2 tbsp olive_oil
+- 4 slice cheddar
+- 4 burger_bun | toasted
+- 1 avocado | sliced
+- 1 tomato | sliced
+- 4 leaf romaine
+steps:
+1. In a bowl, mash 1 1/2 cans of beans well with a fork or potato masher. Add the remaining whole beans, panko, egg, corn, cumin, chili powder, garlic powder and salt and mix until it holds together.
+2. Shape into 4 patties about 3/4 inch thick. If time allows, chill 5 minutes to firm up.
+3. Heat the oil in a large nonstick skillet over medium. Cook the patties 4–5 minutes per side until crisp and heated through. Add cheese for the last minute and cover to melt.
+4. Serve on toasted buns with avocado, tomato and lettuce.
+
+=== Stovetop Mac and Cheese with Broccoli
+id: stovetop-mac-cheese
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: pasta
+season: all
+cuisine: American
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: Creamy, real-cheddar mac and cheese with broccoli and peas folded in.
+toddler: Toddler gold. Chop the broccoli small and cool before serving.
+ing:
+- 12 oz pasta_short | elbows
+- 2 cup broccoli | small florets
+- 1 cup peas_frozen
+- 2 tbsp butter
+- 2 tbsp flour
+- 2 cup milk
+- 2 cup cheddar | shredded
+- 1/2 tsp salt
+- 1/2 tsp dijon
+steps:
+1. Cook the pasta in salted boiling water. Add the broccoli for the last 3 minutes and the peas for the last 1 minute. Drain.
+2. In the same pot over medium, melt the butter, whisk in the flour and cook 1 minute.
+3. Slowly whisk in the milk and cook 3–4 minutes, whisking, until it thickens enough to coat a spoon.
+4. Turn off the heat. Stir in the cheese, salt and mustard until smooth.
+5. Fold in the pasta and vegetables and serve.
+
+=== Tofu and Veggie Stir-Fry with Peanut Sauce
+id: tofu-peanut-stirfry
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Asian-inspired
+protein: tofu
+spice: 0
+kid: 2
+leftovers: yes
+desc: Crispy cornstarch-coated tofu with broccoli, peppers and carrots in a creamy peanut sauce.
+toddler: Smooth peanut sauce is fine; make sure it's thinned well and spread on soft pieces, never clumps.
+ing:
+- 1 1/2 cup rice_white
+- 14 oz tofu_firm | pressed and cut into 3/4-inch cubes
+- 2 tbsp cornstarch
+- 1/4 tsp salt
+- 2 tbsp vegetable_oil
+- 1 head broccoli | cut into small florets
+- 1 bell_pepper | sliced
+- 1 carrot | thinly sliced
+- 1/4 cup peanut_butter | smooth
+- 3 tbsp soy_sauce | low-sodium
+- 1 tbsp honey
+- 1 tbsp rice_vinegar
+- 1 tsp sesame_oil
+- 1 clove garlic | grated
+- 1 tsp ginger | grated
+- 3 tbsp water
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Whisk the peanut butter, soy sauce, honey, vinegar, sesame oil, garlic, ginger and water until smooth.
+3. Pat the tofu very dry, then toss with the cornstarch and salt. Heat 1 1/2 tablespoons oil in a large nonstick skillet over medium-high and cook the tofu 8–10 minutes, turning, until crisp on most sides. Move to a plate.
+4. Add the remaining oil, broccoli, pepper and carrot plus 2 tablespoons water. Cover and cook 3 minutes, then uncover and stir-fry 2 minutes until crisp-tender.
+5. Return the tofu, pour in the sauce and toss 1 minute until glossy. Serve over rice.
+
+=== Spinach and Cheddar Frittata
+id: spinach-cheddar-frittata
+meal: both
+time: 25
+active: 10
+serves: 4
+equip: stovetop, oven
+method: bake
+season: all
+cuisine: American
+protein: eggs
+spice: 0
+kid: 3
+leftovers: yes
+desc: A fluffy oven-finished frittata with potatoes, spinach and sharp cheddar; breakfast-for-dinner.
+toddler: Cut her a small square; it's soft and easy to eat with fingers.
+ing:
+- 8 egg
+- 1/3 cup milk
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+- 1 cup cheddar | shredded
+- 2 tbsp olive_oil
+- 3/4 lb baby_potato | sliced thin
+- 1/2 yellow_onion | diced
+- 3 cup baby_spinach
+- 5 oz mixed_greens
+- 1 tbsp red_wine_vinegar
+steps:
+1. Heat the oven to 400°F. Whisk the eggs, milk, salt, pepper and half the cheese.
+2. Heat the oil in a 10-inch oven-safe nonstick skillet over medium. Add the potatoes and onion, cover and cook 8 minutes, stirring once or twice, until the potatoes are tender.
+3. Add the spinach and stir until wilted.
+4. Pour in the eggs, sprinkle with the remaining cheese and cook 2 minutes without stirring until the edges begin to set.
+5. Bake 10–12 minutes until puffed and set in the center. Cool 3 minutes, slice into wedges and serve with the greens tossed with vinegar and a little oil.
+
+=== Mediterranean Mezze Plates
+id: mezze-plates
+meal: both
+time: 15
+active: 15
+serves: 4
+equip: none
+method: no-cook
+season: spring, summer
+cuisine: Mediterranean
+protein: chicken
+spice: 0
+kid: 3
+leftovers: no
+desc: A no-cook grazing dinner of hummus, rotisserie chicken, warm pita, crunchy vegetables, olives and feta.
+toddler: Toddler-friendly by design. Cut cucumbers into thin half-moons, quarter tomatoes and skip whole olives.
+ing:
+- 1 cup hummus
+- 2 cup chicken_rotisserie | sliced or shredded
+- 4 pita | cut into wedges
+- 2 cucumber | sliced
+- 10 oz cherry_tomato | halved
+- 1 bell_pepper | cut into strips
+- 1/2 cup feta | cubed
+- 1/2 cup kalamata_olives
+- 1 tbsp olive_oil
+- 1/2 tsp oregano
+steps:
+1. Warm the pita in a dry skillet or low oven for a few minutes, then cut into wedges.
+2. Spread the hummus on a plate and drizzle with the oil and oregano.
+3. Arrange the chicken, cucumbers, tomatoes, pepper strips, feta and olives around it on a board or on individual plates.
+4. Let everyone build their own pita bites.

@@ -1,0 +1,506 @@
+=== Sheet-Pan Lemon-Garlic Chicken with Broccoli and Potatoes
+id: sheetpan-lemon-chicken
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven
+method: sheet-pan
+season: all
+cuisine: American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+desc: Crispy-edged chicken thighs, golden potatoes and charred broccoli on one pan.
+toddler: Cut her chicken and potatoes into pea-to-grape-size pieces and let them cool a minute; broccoli florets are great soft finger food.
+ing:
+- 1 1/2 lb chicken_thigh | boneless, skinless
+- 1 lb baby_potato | halved (quartered if large)
+- 1 head broccoli | cut into florets
+- 3 tbsp olive_oil
+- 3 clove garlic | minced
+- 1 lemon | zested, then cut in half
+- 1 tsp oregano
+- 1/2 tsp paprika
+- 1 tsp salt
+- 1/2 tsp black_pepper
+steps:
+1. Heat the oven to 450°F with a rack in the middle. Line a large rimmed sheet pan with foil or parchment for easy cleanup.
+2. On the pan, toss the halved potatoes with 1 tablespoon of the oil and 1/4 teaspoon of the salt. Spread them cut-side down and put the pan in the oven while you prep the chicken (they get a 5–8 minute head start).
+3. In a bowl, toss the chicken with 1 tablespoon oil, the garlic, lemon zest, oregano, paprika, 1/2 teaspoon salt and the pepper.
+4. Pull the pan out, push the potatoes to the sides and lay the chicken flat in the middle. Roast 10 minutes.
+5. Toss the broccoli with the last tablespoon of oil and 1/4 teaspoon salt. Scatter it around the pan and roast 10–12 minutes more, until the chicken reads 165°F in the thickest piece, the potatoes are tender and the broccoli edges are browned.
+6. Squeeze the lemon halves over everything right on the pan, toss, and serve.
+tip: Thighs stay juicy even if they go a few minutes long, so they're forgiving on busy nights.
+
+=== Sheet-Pan Chicken Fajitas
+id: sheetpan-chicken-fajitas
+meal: dinner
+time: 25
+active: 10
+serves: 4
+equip: oven
+method: sheet-pan, tacos
+season: all
+cuisine: Tex-Mex
+protein: chicken
+spice: 1
+kid: 3
+leftovers: yes
+desc: Seasoned chicken strips roasted with peppers and onions, wrapped in warm tortillas.
+toddler: The chili powder is mild. Roll a little chicken, soft peppers and cheese into half a tortilla and cut it into strips.
+ing:
+- 1 1/2 lb chicken_breast | sliced into 1/2-inch strips
+- 3 bell_pepper | mixed colors, sliced
+- 1 yellow_onion | sliced
+- 2 tbsp olive_oil
+- 2 tsp chili_powder
+- 1 tsp cumin
+- 1 tsp smoked_paprika
+- 1/2 tsp garlic_powder
+- 1 tsp salt
+- 8 tortilla_flour | small (fajita size)
+- 1 lime | cut into wedges
+- 1/2 cup sour_cream
+- 1 avocado | sliced
+- ? 1/4 cup cilantro | chopped
+steps:
+1. Heat the oven to 425°F. Line a large sheet pan with parchment.
+2. Mix the chili powder, cumin, smoked paprika, garlic powder and salt in a small bowl.
+3. Pile the chicken, peppers and onion on the pan, drizzle with the oil, sprinkle with the spice mix and toss with your hands until everything is coated. Spread into a single layer (use two pans if crowded so it roasts instead of steams).
+4. Roast 18–20 minutes, stirring once halfway, until the chicken reaches 165°F and the peppers are soft with some charred edges. For extra char, broil the last 2 minutes.
+5. While it roasts, wrap the tortillas in foil and warm them on the lower rack for the last 5 minutes.
+6. Squeeze a lime wedge over the pan and serve with the tortillas, sour cream, avocado and cilantro.
+
+=== Honey-Garlic Chicken Stir-Fry with Snap Peas
+id: honey-garlic-chicken-stirfry
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Asian-inspired
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+desc: Sticky honey-garlic glaze over tender chicken and crisp snap peas, with jasmine rice.
+toddler: Slice her snap peas into thin coins (whole pods are a choking risk) and cut the chicken small.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/2 lb chicken_thigh | cut into 1-inch pieces
+- 1 tbsp cornstarch
+- 1/2 tsp salt
+- 1/3 cup honey
+- 1/4 cup soy_sauce | low-sodium
+- 1 tbsp rice_vinegar
+- 4 clove garlic | minced
+- 1 tbsp ginger | grated
+- 8 oz snap_peas | strings removed
+- 1 bell_pepper | sliced
+- 2 tbsp vegetable_oil
+- 2 green_onion | sliced
+- ? 1 tsp sesame_seeds
+steps:
+1. Start the rice first: rinse it, then simmer with 2 1/4 cups water, covered, for 15 minutes; rest off the heat 5 minutes.
+2. Toss the chicken with the cornstarch and salt. Whisk the honey, soy sauce, vinegar, garlic and ginger in a measuring cup.
+3. Heat 1 tablespoon oil in a large skillet or wok over medium-high. Add the chicken in one layer and cook without moving for 3 minutes, then stir and cook 3–4 minutes more until browned and cooked through (165°F). Move to a plate.
+4. Add the remaining oil, then the snap peas and pepper. Stir-fry 2–3 minutes until bright green and crisp-tender.
+5. Return the chicken, pour in the sauce and let it bubble 1–2 minutes, stirring, until it turns glossy and coats everything.
+6. Serve over rice topped with green onion and sesame seeds.
+
+=== Chicken Pesto Pasta with Cherry Tomatoes
+id: chicken-pesto-pasta
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: pasta
+season: all
+cuisine: Italian
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+desc: Penne tossed with basil pesto, seared chicken, burst cherry tomatoes and spinach.
+toddler: Quarter her cherry tomatoes and cut the chicken into small bites; penne is an easy toddler shape.
+ing:
+- 12 oz penne
+- 1 lb chicken_breast | cut into 3/4-inch pieces
+- 1 tbsp olive_oil
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 10 oz cherry_tomato | halved
+- 1/2 cup pesto
+- 3 cup baby_spinach
+- 1/3 cup parmesan | grated
+steps:
+1. Bring a large pot of well-salted water to a boil and cook the penne 1 minute short of the package time. Save 1 cup of pasta water, then drain.
+2. Meanwhile, season the chicken with salt and pepper. Heat the oil in a large skillet over medium-high and cook the chicken 6–7 minutes, stirring now and then, until golden and 165°F inside.
+3. Add the tomatoes to the skillet and cook 2 minutes until they start to soften and split.
+4. Turn the heat to low. Add the drained pasta, pesto, spinach and 1/3 cup of the pasta water. Toss until the spinach wilts and the sauce turns creamy, adding more pasta water a splash at a time if it looks dry.
+5. Top with parmesan and serve.
+
+=== Chicken and Black Bean Quesadillas
+id: chicken-black-bean-quesadillas
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Tex-Mex
+protein: chicken
+spice: 0
+kid: 3
+leftovers: no
+desc: Crispy tortillas stuffed with rotisserie chicken, black beans, corn and melty cheese.
+toddler: A natural toddler food. Cut her wedge into strips and let it cool, since the cheese stays hot.
+ing:
+- 2 cup chicken_rotisserie | shredded
+- 1 can black_beans | drained and rinsed
+- 1 cup corn_frozen | thawed
+- 1 tsp cumin
+- 1/2 tsp salt
+- 2 cup cheese_mexican
+- 8 tortilla_flour | 8-inch
+- 1 tbsp butter
+- 1/2 cup salsa
+- ? 1/2 cup sour_cream
+steps:
+1. In a bowl, mix the chicken, beans, corn, cumin and salt. Lightly mash about a third of the beans with a fork so the filling holds together.
+2. Lay out 4 tortillas. Sprinkle each with 1/4 cup cheese, then a quarter of the filling, another 1/4 cup cheese, and top with a second tortilla.
+3. Melt a little butter in a large skillet over medium. Cook one quesadilla at a time, 2–3 minutes per side, pressing gently with a spatula, until golden and the cheese melts. Keep finished ones warm on a baking sheet in a 200°F oven.
+4. Rest 1 minute, cut into wedges and serve with salsa and sour cream.
+
+=== Greek Chicken Bowls with Tzatziki
+id: greek-chicken-bowls
+meal: both
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, bowl
+season: all
+cuisine: Greek
+protein: chicken
+spice: 0
+kid: 2
+leftovers: yes
+desc: Lemon-oregano chicken over couscous with cucumber, tomato, feta and garlicky yogurt sauce.
+toddler: Couscous, cucumber and tzatziki are toddler favorites. Quarter the tomatoes and skip the olives or chop them very fine.
+ing:
+- 1 1/2 lb chicken_thigh | boneless, skinless
+- 2 tbsp olive_oil
+- 1 lemon | zested and juiced
+- 2 tsp oregano
+- 3 clove garlic | minced, divided
+- 1 tsp salt
+- 1 cup couscous
+- 1 cup greek_yogurt
+- 2 cucumber | 1/2 grated, the rest diced
+- 1 tsp dill_dried
+- 10 oz cherry_tomato | halved
+- 1/4 red_onion | thinly sliced
+- 1/2 cup feta | crumbled
+- ? 1/3 cup kalamata_olives | halved
+- 4 pita | warmed
+steps:
+1. Toss the chicken with 1 tablespoon oil, the lemon zest, half the lemon juice, the oregano, 2 cloves garlic and 3/4 teaspoon salt.
+2. Heat the remaining oil in a large skillet over medium-high. Cook the chicken 5–6 minutes per side until browned and 165°F. Rest 5 minutes, then slice.
+3. Meanwhile, bring 1 1/4 cups water and a pinch of salt to a boil, stir in the couscous, cover, turn off the heat and let it stand 5 minutes. Fluff with a fork.
+4. For the tzatziki, squeeze the grated cucumber in a towel to remove water, then stir it into the yogurt with the remaining garlic, the dill, the rest of the lemon juice and 1/4 teaspoon salt.
+5. Build bowls: couscous, sliced chicken, diced cucumber, tomatoes, red onion, feta and olives. Spoon tzatziki on top and serve with warm pita.
+
+=== Creamy Tuscan Chicken
+id: creamy-tuscan-chicken
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet, pasta
+season: fall, winter
+cuisine: Italian
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+desc: Golden chicken cutlets in a parmesan cream sauce with sun-dried tomatoes and spinach, over pasta.
+toddler: Chop her chicken small and mix it into the pasta and sauce; the sun-dried tomato pieces should be minced fine.
+ing:
+- 12 oz penne
+- 1 1/2 lb chicken_breast | sliced into thin cutlets
+- 1 tsp salt
+- 1 tsp italian_seasoning
+- 1 tbsp olive_oil
+- 1 tbsp butter
+- 3 clove garlic | minced
+- 1/2 cup sun_dried_tomato | oil-packed, chopped
+- 1/2 cup chicken_broth
+- 1 cup heavy_cream
+- 1/2 cup parmesan | grated
+- 3 cup baby_spinach
+steps:
+1. Cook the pasta in salted boiling water according to the package; drain.
+2. Season the cutlets with the salt and Italian seasoning. Heat the oil in a large skillet over medium-high and cook the chicken 3–4 minutes per side until golden and 165°F. Move to a plate.
+3. Lower the heat to medium. Melt the butter, add the garlic and sun-dried tomatoes and cook 1 minute until fragrant.
+4. Pour in the broth and scrape up the browned bits, then add the cream. Simmer 3–4 minutes until slightly thickened. Stir in the parmesan until smooth.
+5. Add the spinach and stir until wilted. Return the chicken and any juices and simmer 2 minutes to heat through.
+6. Serve the chicken and sauce over the pasta.
+
+=== Chicken Fried Rice
+id: chicken-fried-rice
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Asian-inspired
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+desc: Better-than-takeout fried rice with chicken, egg, peas and carrots, using frozen cooked rice.
+toddler: Great as is. Make sure the egg is fully cooked and the chicken is chopped small.
+ing:
+- 2 tbsp vegetable_oil
+- 1 lb chicken_thigh | diced small
+- 1/2 tsp salt
+- 3 clove garlic | minced
+- 2 carrot | finely diced
+- 3 egg | beaten
+- 4 cup rice_frozen | or cold leftover rice
+- 1 cup peas_frozen
+- 3 tbsp soy_sauce | low-sodium
+- 1 tsp sesame_oil
+- 3 green_onion | sliced
+steps:
+1. Heat 1 tablespoon oil in a large skillet or wok over medium-high. Add the chicken and salt and cook 5–6 minutes, stirring, until browned and cooked through. Move to a plate.
+2. Add the carrots and garlic and stir-fry 2 minutes.
+3. Push everything to one side, pour in the eggs and scramble until just set, then break them into small pieces.
+4. Add the remaining oil and the frozen rice (no need to thaw). Spread it out and let it sit 1 minute to toast, then stir-fry 3–4 minutes until hot and separated.
+5. Add the peas, chicken, soy sauce and sesame oil. Toss 2 minutes until everything is hot. Finish with green onions.
+tip: Cold, dry rice is the secret. Frozen cooked rice works perfectly and saves 20 minutes.
+
+=== Grilled Lemon-Herb Chicken with Corn and Zucchini
+id: grilled-chicken-corn-zucchini
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: grill
+method: grill
+season: summer
+cuisine: American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+desc: Juicy grilled chicken with charred corn on the cob and zucchini, all done on the grill.
+toddler: Cut her corn off the cob (whole kernels are fine at her age) and slice chicken into thin strips.
+ing:
+- 1 1/2 lb chicken_breast | pounded to even 3/4-inch thickness
+- 3 tbsp olive_oil | divided
+- 1 lemon | zested and juiced
+- 2 clove garlic | minced
+- 1 tsp oregano
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 4 corn_ear | husked
+- 2 zucchini | sliced lengthwise into 1/2-inch planks
+- 2 tbsp butter | softened
+steps:
+1. Heat the grill to medium-high (about 425°F) and clean and oil the grates.
+2. Toss the chicken with 2 tablespoons oil, the lemon zest and juice, garlic, oregano, 3/4 teaspoon salt and the pepper. Let it sit while the grill heats.
+3. Brush the corn and zucchini with the remaining oil and sprinkle with the rest of the salt.
+4. Grill the corn 10–12 minutes, turning every few minutes, until charred in spots. Grill the chicken 5–6 minutes per side until 165°F. Grill the zucchini 2–3 minutes per side until marked and just tender.
+5. Rest the chicken 5 minutes before slicing. Rub the hot corn with butter and serve everything together.
+
+=== Chicken Tortilla Soup
+id: chicken-tortilla-soup
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter
+cuisine: Tex-Mex
+protein: chicken
+spice: 1
+kid: 2
+leftovers: yes
+desc: A brothy, smoky soup with shredded chicken, black beans and corn, topped with crunchy tortilla strips.
+toddler: Ladle her bowl before the jalapeño goes in, or seed it fully. Let it cool and soften a few chips in it.
+ing:
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 3 clove garlic | minced
+- ? 1 jalapeno | seeded and minced
+- 2 tsp chili_powder
+- 1 tsp cumin
+- 4 cup chicken_broth
+- 1 can diced_tomato | fire-roasted if you can find it
+- 1 can black_beans | drained and rinsed
+- 1 cup corn_frozen
+- 3 cup chicken_rotisserie | shredded
+- 1/2 tsp salt
+- 1 lime | juiced
+- 1 avocado | diced
+- 2 cup tortilla_chips | lightly crushed
+- ? 1/2 cup cheese_mexican
+- ? 1/4 cup cilantro | chopped
+steps:
+1. Heat the oil in a large pot over medium. Add the onion and cook 4–5 minutes until soft. Add the garlic, jalapeño, chili powder and cumin and stir 1 minute.
+2. Add the broth, tomatoes with their juice, beans and corn. Bring to a boil, then simmer 10 minutes.
+3. Stir in the chicken and salt and simmer 3–4 minutes until hot. Turn off the heat and stir in the lime juice. Taste and add salt if needed.
+4. Ladle into bowls and top with avocado, crushed chips, cheese and cilantro.
+
+=== Quick Butter Chicken
+id: quick-butter-chicken
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: fall, winter
+cuisine: Indian-inspired
+protein: chicken
+spice: 1
+kid: 3
+leftovers: yes
+desc: Tender chicken in a mild, creamy tomato-butter sauce with warm spices, served with rice and naan.
+toddler: This is mild and saucy, which toddlers usually love. Chop the chicken small and mix it into rice.
+ing:
+- 1 1/2 cup rice_white | basmati or jasmine
+- 1 1/2 lb chicken_thigh | cut into 1-inch pieces
+- 1 tsp salt
+- 2 tbsp butter
+- 1 yellow_onion | finely diced
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 2 tsp garam_masala
+- 1 tsp cumin
+- 1 tsp paprika
+- 1/2 tsp turmeric
+- 1 can tomato_sauce | 15 oz
+- 3/4 cup heavy_cream
+- 4 naan
+- ? 1/4 cup cilantro
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes off the heat.
+2. Season the chicken with 1/2 teaspoon salt. Melt 1 tablespoon butter in a large skillet over medium-high and brown the chicken 5 minutes, stirring once or twice (it will finish in the sauce). Move to a plate.
+3. Melt the remaining butter over medium heat. Cook the onion 4 minutes until soft, then add the garlic, ginger, garam masala, cumin, paprika and turmeric and stir 1 minute until fragrant.
+4. Stir in the tomato sauce and the remaining salt and simmer 3 minutes. Add the cream and chicken, then simmer 6–8 minutes until the chicken is cooked through (165°F) and the sauce is thick.
+5. Warm the naan in the oven or a dry skillet. Serve the chicken over rice with naan and cilantro.
+
+=== Crispy Chicken Tenders with Sweet Potato Fries
+id: air-fryer-chicken-tenders
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: air-fryer
+method: air-fry
+season: all
+cuisine: American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: no
+desc: Parmesan-panko chicken tenders and sweet potato fries from the air fryer, with honey-mustard dip.
+toddler: Cut tenders into strips she can hold. Fries should be soft inside; let both cool first.
+ing:
+- 2 sweet_potato | cut into 1/4-inch fries
+- 1 tbsp olive_oil
+- 1 tsp salt | divided
+- 1 1/2 lb chicken_tender
+- 2 egg
+- 1 cup panko
+- 1/2 cup parmesan | grated
+- 1 tsp garlic_powder
+- 1 tsp paprika
+- 1/4 cup honey
+- 2 tbsp dijon
+steps:
+1. Toss the sweet potato fries with the oil and 1/2 teaspoon salt. Air-fry at 400°F for 14–16 minutes, shaking the basket twice, until browned and tender. Keep warm on a sheet pan in a 200°F oven.
+2. Meanwhile, beat the eggs in a shallow bowl. In another bowl, mix the panko, parmesan, garlic powder, paprika and remaining salt.
+3. Dip each tender in egg, let the excess drip off, then press into the crumb mix to coat.
+4. Air-fry the tenders in a single layer at 400°F for 8–10 minutes, flipping halfway, until golden and 165°F inside. Work in batches if needed.
+5. Stir the honey and mustard together for dipping and serve with the tenders and fries.
+tip: No air fryer? Bake the fries at 425°F for 20 minutes and the tenders on a rack at 425°F for 15 minutes.
+
+=== Chicken Sausage, Peppers and Potatoes
+id: sheetpan-sausage-peppers
+meal: dinner
+time: 30
+active: 8
+serves: 4
+equip: oven
+method: sheet-pan
+season: all
+cuisine: Italian-American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+desc: Browned chicken sausage roasted with sweet peppers, red onion and crispy potatoes.
+toddler: Cut sausage into thin half-moons, then quarter them; round slices are a choking risk.
+ing:
+- 1 lb baby_potato | quartered
+- 3 bell_pepper | cut into strips
+- 1 red_onion | cut into wedges
+- 2 tbsp olive_oil
+- 1 tsp italian_seasoning
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 12 oz chicken_sausage | fully cooked, sliced on an angle
+steps:
+1. Heat the oven to 425°F. Line a large sheet pan with parchment.
+2. Toss the potatoes, peppers and onion with the oil, Italian seasoning, salt and pepper and spread on the pan. Roast 12 minutes.
+3. Stir the vegetables, scatter the sausage over top and roast 12–15 minutes more, until the potatoes are tender and the sausage is browned.
+4. Serve as is, or pile into toasted rolls with a little mustard.
+
+=== 30-Minute Chicken Noodle Soup
+id: chicken-noodle-soup
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter
+cuisine: American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+desc: Classic chicken noodle soup made fast with rotisserie chicken and egg noodles.
+toddler: Let it cool well and cut noodles shorter with kitchen scissors.
+ing:
+- 1 tbsp butter
+- 1 yellow_onion | diced
+- 2 carrot | sliced into thin coins
+- 2 stalk celery | sliced
+- 2 clove garlic | minced
+- 8 cup chicken_broth
+- 1 tsp thyme
+- 6 oz egg_noodles
+- 3 cup chicken_rotisserie | shredded
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 2 tbsp parsley | chopped
+steps:
+1. Melt the butter in a large pot over medium. Add the onion, carrots and celery and cook 5 minutes until starting to soften. Add the garlic and cook 30 seconds.
+2. Add the broth and thyme, cover and bring to a boil, then simmer 8 minutes until the carrots are almost tender.
+3. Stir in the noodles and simmer 6–7 minutes until tender.
+4. Add the chicken, salt and pepper and heat through 2 minutes. Taste and adjust the salt. Stir in the parsley and serve.

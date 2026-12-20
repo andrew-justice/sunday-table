@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="herb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunday Table</title>
+<meta name="description" content="Weekly family meal planner built around Whole Foods sales, with recipes, a shopping list and a pantry.">
+<meta name="theme-color" content="#2D6942">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Sunday Table">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M9 19.5a7 7 0 0 1 14 0" stroke="var(--accent-ink)" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M5.5 22.5h21" stroke="var(--accent-ink)" stroke-width="2.6" stroke-linecap="round"/><path d="M9.5 22.5v4.5M22.5 22.5v4.5" stroke="var(--accent-ink)" stroke-width="2.6" stroke-linecap="round"/><path d="M16 8.5v2.2M10.2 10.9l1.5 1.5M21.8 10.9l-1.5 1.5" stroke="var(--accent-ink)" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>Sunday Table</span>
+    </div>
+    <div class="spacer"></div>
+    <button class="sync-pill" id="syncPill" data-act="sync-pill" hidden></button>
+  </header>
+  <main id="view" aria-live="polite"><div class="center"><span class="spinner"></span> Loading…</div></main>
+</div>
+<nav class="tabs" aria-label="Sections"><div class="tabs-inner" id="tabs"></div></nav>
+<div id="sheet" class="sheet"></div>
+<div id="toast" role="status"></div>
+<noscript><p style="padding:20px">Sunday Table needs JavaScript turned on.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

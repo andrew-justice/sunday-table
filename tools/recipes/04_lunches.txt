@@ -1,0 +1,714 @@
+=== Turkey, Avocado and Cheddar Wraps
+id: turkey-avocado-wraps
+meal: lunch
+time: 10
+active: 10
+serves: 4
+equip: none
+method: no-cook, sandwich
+season: all
+cuisine: American
+protein: turkey
+spice: 0
+kid: 3
+leftovers: no
+desc: Deli turkey, mashed avocado, cheddar and crisp lettuce rolled tight in flour tortillas.
+toddler: Cut her wrap into thin pinwheels.
+ing:
+- 4 tortilla_flour | large, burrito size
+- 1 avocado | mashed with a pinch of salt
+- 12 oz deli_turkey
+- 4 slice cheddar
+- 2 cup romaine | shredded
+- 1 tomato | thinly sliced
+- 2 tbsp mayo
+steps:
+1. Lay out the tortillas and spread each with mayo and a quarter of the mashed avocado, leaving a 1-inch border.
+2. Layer the turkey, cheese, lettuce and tomato across the lower third.
+3. Fold in the sides and roll up tightly from the bottom. Cut in half on an angle. Wrap in foil to pack.
+
+=== Chicken Caesar Wraps
+id: chicken-caesar-wraps
+meal: lunch
+time: 10
+active: 10
+serves: 4
+equip: none
+method: no-cook, sandwich
+season: all
+cuisine: American
+protein: chicken
+spice: 0
+kid: 2
+leftovers: no
+desc: Rotisserie chicken, romaine and parmesan in creamy Caesar dressing, rolled into wraps.
+toddler: Chop her romaine fine and cut the wrap into small rounds.
+ing:
+- 2 cup chicken_rotisserie | chopped
+- 1 heart romaine | chopped
+- 1/3 cup caesar_dressing
+- 1/3 cup parmesan | grated
+- 1/4 tsp black_pepper
+- 4 tortilla_flour | large
+steps:
+1. In a big bowl, toss the chicken, romaine, dressing, parmesan and pepper.
+2. Divide among the tortillas, fold in the sides and roll up tightly.
+3. Cut in half. If packing, wrap in foil and keep chilled.
+
+=== Greek Chickpea Salad
+id: greek-chickpea-salad
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: none
+method: no-cook, salad
+season: spring, summer
+cuisine: Greek
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+desc: Chickpeas, cucumber, tomatoes, red onion, olives and feta in a lemon-oregano vinaigrette.
+toddler: Mash her chickpeas lightly, quarter the tomatoes and leave out the olives and onion.
+ing:
+- 2 can chickpeas | drained and rinsed
+- 1 cucumber | diced
+- 10 oz cherry_tomato | quartered
+- 1/4 red_onion | finely diced
+- 1/3 cup kalamata_olives | halved
+- 1/2 cup feta | crumbled
+- 3 tbsp olive_oil
+- 1 lemon | juiced
+- 1 tbsp red_wine_vinegar
+- 1 tsp oregano
+- 1/2 tsp salt
+- 4 pita
+steps:
+1. Whisk the oil, lemon juice, vinegar, oregano and salt in a large bowl.
+2. Add the chickpeas, cucumber, tomatoes, onion and olives and toss.
+3. Fold in the feta. Serve with pita, or pack in containers; it keeps well for 3 days.
+
+=== Classic Tuna Salad Sandwiches
+id: tuna-salad-sandwiches
+meal: lunch
+time: 10
+active: 10
+serves: 4
+equip: none
+method: no-cook, sandwich
+season: all
+cuisine: American
+protein: fish
+spice: 0
+kid: 2
+leftovers: no
+desc: Tuna with mayo, crunchy celery, Dijon and lemon on whole-grain bread with lettuce and tomato.
+toddler: Spread it thin on soft bread and cut into small squares.
+ing:
+- 2 can tuna_can | 5 oz each, drained
+- 1/3 cup mayo
+- 1 stalk celery | finely diced
+- 1 tsp dijon
+- 1/2 lemon | juiced
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+- 8 slice sandwich_bread
+- 4 leaf romaine
+- 1 tomato | sliced
+steps:
+1. Mix the tuna, mayo, celery, mustard, lemon juice, salt and pepper in a bowl, flaking the tuna with a fork.
+2. Spread on 4 slices of bread, top with lettuce, tomato and the remaining bread.
+3. Cut in half and serve, or pack the salad separately to keep the bread from going soggy.
+
+=== Caprese Panini
+id: caprese-panini
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: summer
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: no
+desc: Fresh mozzarella, ripe tomato, basil and pesto pressed in crisp ciabatta.
+toddler: Let it cool (the cheese gets hot) and cut into small strips.
+ing:
+- 4 ciabatta | rolls, split
+- 1/4 cup pesto
+- 8 oz fresh_mozzarella | sliced
+- 2 tomato | sliced
+- ? 1/4 cup basil
+- 1 tbsp olive_oil
+- 1/4 tsp salt
+steps:
+1. Spread the cut sides of the rolls with pesto. Layer the mozzarella, tomato and basil on the bottoms, sprinkle with salt and close.
+2. Brush the outsides with olive oil.
+3. Heat a large skillet over medium. Cook the sandwiches 3–4 minutes per side, pressing with a heavy pan, until golden and the cheese melts.
+
+=== Bean and Cheese Quesadillas
+id: bean-cheese-quesadillas
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Tex-Mex
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+desc: Crispy quesadillas filled with seasoned black beans and melted cheese, with salsa for dipping.
+toddler: Cut into thin strips and cool; the cheese holds heat.
+ing:
+- 1 can black_beans | drained and rinsed
+- 1/2 tsp cumin
+- 1/4 tsp salt
+- 1 1/2 cup cheese_mexican
+- 4 tortilla_flour | 8-inch
+- 1 tsp butter
+- 1/2 cup salsa
+steps:
+1. Mash the beans with the cumin and salt until mostly smooth.
+2. Spread the beans over half of each tortilla, sprinkle with cheese and fold over.
+3. Cook in a lightly buttered skillet over medium 2–3 minutes per side until golden and melted. Cut into wedges and serve with salsa.
+
+=== Egg Salad Sandwiches
+id: egg-salad-sandwiches
+meal: lunch
+time: 20
+active: 8
+serves: 4
+equip: stovetop
+method: sandwich
+season: spring, summer
+cuisine: American
+protein: eggs
+spice: 0
+kid: 3
+leftovers: yes
+desc: Creamy, classic egg salad with a touch of Dijon and dill on soft bread.
+toddler: Soft and easy to chew. Serve it on bread cut into small squares.
+ing:
+- 8 egg
+- 1/3 cup mayo
+- 1 tsp dijon
+- 1/2 tsp dill_dried
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+- 8 slice sandwich_bread
+- 4 leaf romaine
+steps:
+1. Put the eggs in a pot, cover with cold water by an inch and bring to a boil. Cover, turn off the heat and let stand 11 minutes. Move to ice water for 5 minutes.
+2. Peel and chop the eggs, then mix with the mayo, mustard, dill, salt and pepper.
+3. Make sandwiches with lettuce, or chill the salad to pack separately.
+
+=== Grilled Cheese and Tomato Soup
+id: grilled-cheese-tomato-soup
+meal: both
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: soup, sandwich
+season: fall, winter
+cuisine: American
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: A quick creamy tomato soup with golden cheddar grilled cheese for dunking.
+toddler: Cut the sandwich into strips for dipping and cool the soup.
+ing:
+- 2 tbsp butter | divided
+- 1/2 yellow_onion | diced
+- 1 clove garlic | minced
+- 1 can crushed_tomato | 28 oz
+- 1 cup vegetable_broth
+- 1 tsp sugar
+- 1/2 tsp salt
+- 1/2 cup heavy_cream
+- 8 slice sandwich_bread
+- 8 slice cheddar
+- 2 tbsp butter | softened, for the bread
+steps:
+1. Melt 1 tablespoon butter in a pot over medium. Cook the onion 4 minutes until soft, then the garlic for 30 seconds.
+2. Add the tomatoes, broth, sugar and salt and simmer 10 minutes. Stir in the cream and blend until smooth with an immersion blender if you like.
+3. Meanwhile, butter the outsides of the bread and make 4 sandwiches with 2 slices of cheese each.
+4. Cook in a skillet over medium-low 3–4 minutes per side until golden and melted. Cut and serve with the soup.
+
+=== Hummus Veggie Pita Pockets
+id: hummus-pita-pockets
+meal: lunch
+time: 10
+active: 10
+serves: 4
+equip: none
+method: no-cook, sandwich
+season: all
+cuisine: Mediterranean
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+desc: Pita pockets stuffed with hummus, crisp cucumber, tomato, carrot, spinach and feta.
+toddler: Spread hummus on a pita wedge and offer soft cucumber strips and shredded carrot.
+ing:
+- 4 pita | halved into pockets
+- 1 cup hummus
+- 1 cucumber | sliced
+- 1 tomato | diced
+- 1 carrot | shredded
+- 1 cup baby_spinach
+- 1/3 cup feta | crumbled
+- 1 tbsp red_wine_vinegar
+steps:
+1. Toss the cucumber, tomato, carrot and spinach with the vinegar and a pinch of salt.
+2. Spread the inside of each pita pocket with hummus.
+3. Stuff with the vegetables and sprinkle in the feta.
+
+=== Asian Chicken Salad
+id: asian-chicken-salad
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: none
+method: no-cook, salad
+season: spring, summer
+cuisine: Asian-inspired
+protein: chicken
+spice: 0
+kid: 2
+leftovers: yes
+desc: Crunchy cabbage, rotisserie chicken, mandarins and green onion in a sesame-ginger dressing.
+toddler: Leave almonds off her portion (choking risk) and chop the cabbage very fine.
+ing:
+- 3 tbsp rice_vinegar
+- 2 tbsp soy_sauce | low-sodium
+- 1 tbsp honey
+- 1 tbsp sesame_oil
+- 2 tbsp vegetable_oil
+- 1 tsp ginger | grated
+- 14 oz coleslaw_mix
+- 2 cup chicken_rotisserie | shredded
+- 3 mandarin | peeled and segmented
+- 3 green_onion | sliced
+- ? 1/3 cup almonds_sliced | toasted
+steps:
+1. Whisk the vinegar, soy sauce, honey, sesame oil, vegetable oil and ginger in a large bowl.
+2. Add the coleslaw mix, chicken, mandarins and green onions and toss well.
+3. Top with almonds just before serving so they stay crunchy.
+
+=== Burrito Bowls
+id: burrito-bowls
+meal: both
+time: 20
+active: 15
+serves: 4
+equip: stovetop, microwave
+method: bowl
+season: all
+cuisine: Tex-Mex
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: Cilantro-lime rice with seasoned black beans, corn, cheese, avocado, romaine and salsa.
+toddler: Mash some of her beans, and give her the rice, corn and cheese in separate piles.
+ing:
+- 4 cup rice_frozen
+- 1 lime | juiced
+- ? 1/4 cup cilantro | chopped
+- 1 can black_beans | drained and rinsed
+- 1 tsp cumin
+- 1/2 tsp chili_powder
+- 1/2 tsp salt
+- 1 cup corn_frozen
+- 1 cup cheese_mexican
+- 1 avocado | diced
+- 2 cup romaine | shredded
+- 1/2 cup salsa
+- 1/4 cup sour_cream
+steps:
+1. Heat the rice per the package, then stir in the lime juice, cilantro and a pinch of salt.
+2. Warm the beans with the cumin, chili powder, salt and 2 tablespoons water in a small pot for 5 minutes. Warm the corn in the microwave or a skillet.
+3. Divide the rice into bowls and top with beans, corn, cheese, avocado, lettuce, salsa and sour cream.
+
+=== Italian Pasta Salad
+id: italian-pasta-salad
+meal: lunch
+time: 20
+active: 10
+serves: 4
+equip: stovetop
+method: pasta, salad
+season: spring, summer
+cuisine: Italian-American
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+desc: Rotini with salami, mozzarella, cherry tomatoes, cucumber and olives in an herby vinaigrette.
+toddler: Quarter the tomatoes and leave out olives; cut salami into thin strips.
+ing:
+- 12 oz pasta_short | rotini
+- 1/4 cup olive_oil
+- 3 tbsp red_wine_vinegar
+- 1 tsp italian_seasoning
+- 1/2 tsp salt
+- 3 oz salami | cut into strips
+- 8 oz fresh_mozzarella | cut into small cubes
+- 10 oz cherry_tomato | halved
+- 1 cucumber | diced
+- 1/3 cup kalamata_olives | halved
+steps:
+1. Cook the pasta in salted boiling water until just tender. Rinse with cold water and drain well.
+2. Whisk the oil, vinegar, Italian seasoning and salt in a large bowl.
+3. Add the pasta, salami, mozzarella, tomatoes, cucumber and olives and toss. It tastes even better after an hour in the fridge.
+
+=== BLT Sandwiches
+id: blt-sandwiches
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: sandwich
+season: summer
+cuisine: American
+protein: pork
+spice: 0
+kid: 2
+leftovers: no
+desc: Crisp bacon, juicy tomatoes and cool lettuce on toasted bread with mayo.
+toddler: Crumble her bacon small and serve with soft bread and diced tomato.
+ing:
+- 12 slice bacon
+- 8 slice sandwich_bread | toasted
+- 1/4 cup mayo
+- 2 tomato | sliced
+- 6 leaf romaine
+- 1/4 tsp black_pepper
+steps:
+1. Cook the bacon in a large skillet over medium 8–10 minutes, turning, until crisp. Drain on paper towels.
+2. Spread the toast with mayo.
+3. Layer lettuce, tomato (seasoned with pepper) and 3 slices of bacon per sandwich. Close, cut in half and serve.
+
+=== Turkey and Cheese Pinwheels
+id: turkey-pinwheels
+meal: lunch
+time: 10
+active: 10
+serves: 4
+equip: none
+method: no-cook, sandwich
+season: all
+cuisine: American
+protein: turkey
+spice: 0
+kid: 3
+leftovers: no
+desc: Cream cheese, turkey, cheddar and spinach rolled in tortillas and sliced into bite-size spirals.
+toddler: Made for her. Cut the spirals in half.
+ing:
+- 4 tortilla_flour | large
+- 4 oz cream_cheese | softened
+- 8 oz deli_turkey
+- 4 slice cheddar
+- 1 cup baby_spinach
+steps:
+1. Spread each tortilla with cream cheese all the way to the edges.
+2. Layer turkey, cheese and spinach over the cream cheese.
+3. Roll up tightly, then slice into 1-inch pinwheels. Chill seam-side down if packing.
+
+=== Mediterranean Quinoa Salad
+id: mediterranean-quinoa-salad
+meal: lunch
+time: 25
+active: 10
+serves: 4
+equip: stovetop
+method: salad
+season: spring, summer
+cuisine: Mediterranean
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+desc: Fluffy quinoa with chickpeas, cucumber, tomatoes, parsley and feta in lemon dressing.
+toddler: Quinoa is a great texture for toddlers; mash the chickpeas and quarter tomatoes.
+ing:
+- 1 cup quinoa | rinsed
+- 1 can chickpeas | drained and rinsed
+- 1 cucumber | diced
+- 10 oz cherry_tomato | quartered
+- 1/2 cup parsley | chopped
+- 1/2 cup feta | crumbled
+- 3 tbsp olive_oil
+- 1 lemon | juiced
+- 1/2 tsp salt
+steps:
+1. Simmer the quinoa with 2 cups water, covered, 15 minutes until the water is absorbed. Spread on a plate to cool for 5 minutes.
+2. Whisk the oil, lemon juice and salt in a large bowl.
+3. Add the quinoa, chickpeas, cucumber, tomatoes and parsley and toss. Fold in the feta.
+
+=== Sesame Peanut Noodles
+id: sesame-peanut-noodles
+meal: lunch
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: pasta
+season: spring, summer
+cuisine: Asian-inspired
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: Cold noodles in a silky peanut-sesame sauce with cucumber, carrot, edamame and green onion.
+toddler: Cut her noodles short; the smooth sauce is fine, just make sure it coats thinly.
+ing:
+- 8 oz spaghetti
+- 1 cup edamame_frozen | shelled
+- 1/3 cup peanut_butter | smooth
+- 3 tbsp soy_sauce | low-sodium
+- 2 tbsp rice_vinegar
+- 1 tbsp honey
+- 1 tbsp sesame_oil
+- 1 clove garlic | grated
+- 1/4 cup water | warm
+- 1 cucumber | cut into matchsticks
+- 1 carrot | shredded
+- 2 green_onion | sliced
+steps:
+1. Cook the spaghetti per the package, adding the edamame for the last 3 minutes. Drain and rinse under cold water.
+2. Whisk the peanut butter, soy sauce, vinegar, honey, sesame oil, garlic and warm water until smooth.
+3. Toss the noodles and edamame with the sauce, cucumber, carrot and green onions.
+
+=== Cobb Salad
+id: cobb-salad
+meal: lunch
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: salad
+season: spring, summer
+cuisine: American
+protein: chicken
+spice: 0
+kid: 2
+leftovers: no
+desc: Romaine piled with chicken, bacon, egg, avocado, tomato and cheddar with a red wine vinaigrette.
+toddler: Give her the egg, chicken, avocado and cheese as finger foods; crumble the bacon small.
+ing:
+- 4 egg
+- 6 slice bacon
+- 2 heart romaine | chopped
+- 2 cup chicken_rotisserie | diced
+- 1 avocado | diced
+- 10 oz cherry_tomato | halved
+- 1/2 cup cheddar | shredded
+- 3 tbsp olive_oil
+- 2 tbsp red_wine_vinegar
+- 1 tsp dijon
+- 1/4 tsp salt
+steps:
+1. Cover the eggs with cold water, bring to a boil, cover, turn off the heat and let stand 11 minutes. Cool in ice water, peel and quarter.
+2. Meanwhile, cook the bacon until crisp, then crumble.
+3. Whisk the oil, vinegar, mustard and salt.
+4. Arrange the romaine on plates and top with rows of chicken, bacon, egg, avocado, tomatoes and cheese. Drizzle with the dressing.
+
+=== 20-Minute Black Bean Soup
+id: black-bean-soup
+meal: both
+time: 20
+active: 10
+serves: 4
+equip: stovetop, blender
+method: soup, one-pot
+season: fall, winter
+cuisine: Latin-inspired
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: A thick, smoky black bean soup, partly blended for creaminess, topped with sour cream.
+toddler: Blend her portion smooth or mash it, and cool well.
+ing:
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 3 clove garlic | minced
+- 2 tsp cumin
+- 1 tsp smoked_paprika
+- 3 can black_beans | drained and rinsed
+- 3 cup vegetable_broth
+- 1/2 cup salsa
+- 1/2 tsp salt
+- 1 lime | juiced
+- 1/4 cup sour_cream
+- 1 cup tortilla_chips
+steps:
+1. Heat the oil in a pot over medium. Cook the onion 5 minutes, then the garlic, cumin and smoked paprika for 1 minute.
+2. Add the beans, broth, salsa and salt. Simmer 10 minutes.
+3. Blend about half the soup with an immersion blender (or blend 2 cups in a blender and stir back in) for a thick, creamy texture.
+4. Stir in the lime juice and serve with sour cream and crushed chips.
+
+=== Ham and Swiss Sliders
+id: ham-swiss-sliders
+meal: lunch
+time: 25
+active: 10
+serves: 4
+equip: oven
+method: bake, sandwich
+season: all
+cuisine: American
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+desc: Sweet Hawaiian rolls baked with ham, melty Swiss and a Dijon-butter glaze.
+toddler: Cool and cut a slider into quarters.
+ing:
+- 12 hawaiian_roll | kept attached, sliced in half horizontally
+- 12 oz deli_ham
+- 6 slice cheese_swiss
+- 3 tbsp butter | melted
+- 1 tbsp dijon
+- 1/2 tsp onion_powder
+steps:
+1. Heat the oven to 350°F. Put the bottom slab of rolls in a baking dish.
+2. Layer the ham and Swiss over it and replace the top slab.
+3. Stir the melted butter, mustard and onion powder and brush over the tops.
+4. Cover with foil and bake 10 minutes, then uncover and bake 5 minutes more until golden and melted. Cut apart and serve.
+
+=== Chicken Salad Sandwiches
+id: chicken-salad-sandwiches
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: none
+method: no-cook, sandwich
+season: spring, summer
+cuisine: American
+protein: chicken
+spice: 0
+kid: 2
+leftovers: yes
+desc: Rotisserie chicken in a light yogurt-mayo dressing with celery and grapes on soft bread.
+toddler: Quarter the grapes lengthwise (whole grapes are a serious choking risk) and chop the celery fine.
+ing:
+- 3 cup chicken_rotisserie | finely chopped
+- 1/3 cup greek_yogurt
+- 3 tbsp mayo
+- 1 tsp dijon
+- 2 stalk celery | finely diced
+- 1 cup grapes | quartered
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 8 slice sandwich_bread
+- 4 leaf romaine
+steps:
+1. Stir the yogurt, mayo, mustard, salt and pepper together in a bowl.
+2. Fold in the chicken, celery and grapes.
+3. Make sandwiches with lettuce, or pack the chicken salad separately.
+
+=== English Muffin Pizzas
+id: english-muffin-pizzas
+meal: lunch
+time: 15
+active: 5
+serves: 4
+equip: oven
+method: bake
+season: all
+cuisine: American
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+desc: Toasted English muffins topped with marinara and mozzarella; mini pizzas in 15 minutes.
+toddler: A favorite. Cut into quarters and cool.
+ing:
+- 6 english_muffin | split
+- 1 cup marinara
+- 1 1/2 cup mozzarella_shredded
+- ? 2 oz pepperoni
+- 1/2 tsp italian_seasoning
+- 2 cup baby_spinach | side salad
+steps:
+1. Heat the oven to 425°F. Put the muffin halves cut-side up on a sheet pan and toast 4 minutes.
+2. Spread each with marinara, top with mozzarella, pepperoni if using and a pinch of Italian seasoning.
+3. Bake 6–8 minutes until the cheese is bubbly. Serve with the spinach dressed with a little oil and vinegar.
+
+=== Smoked Salmon Bagels
+id: smoked-salmon-bagels
+meal: lunch
+time: 10
+active: 10
+serves: 4
+equip: none
+method: no-cook, sandwich
+season: all
+cuisine: American
+protein: fish
+spice: 0
+kid: 1
+leftovers: no
+desc: Toasted bagels with cream cheese, smoked salmon, cucumber, red onion and capers.
+toddler: Smoked salmon is salty for little ones; give her a bagel with cream cheese and cucumber.
+ing:
+- 4 bagel | split and toasted
+- 6 oz cream_cheese
+- 8 oz smoked_salmon
+- 1 cucumber | thinly sliced
+- 1/4 red_onion | thinly sliced
+- ? 1 tbsp capers
+- 1/2 tsp dill_dried
+steps:
+1. Toast the bagels.
+2. Spread with cream cheese and sprinkle with dill.
+3. Top with cucumber, smoked salmon, red onion and capers.
+
+=== Red Lentil Soup
+id: red-lentil-soup
+meal: both
+time: 30
+active: 10
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter
+cuisine: Middle Eastern
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+desc: Silky red lentils simmered with carrot, cumin and lemon into a comforting soup.
+toddler: Naturally soft and toddler-friendly; cool it well.
+ing:
+- 2 tbsp olive_oil
+- 1 yellow_onion | diced
+- 2 carrot | diced
+- 3 clove garlic | minced
+- 2 tsp cumin
+- 1 tsp paprika
+- 1 1/2 cup red_lentils | rinsed
+- 6 cup vegetable_broth
+- 3/4 tsp salt
+- 1 lemon | juiced
+- 4 pita
+steps:
+1. Heat the oil in a pot over medium. Cook the onion and carrots 5 minutes, then the garlic, cumin and paprika for 1 minute.
+2. Add the lentils, broth and salt. Bring to a boil, then simmer 18–20 minutes, stirring now and then, until the lentils break down.
+3. Blend partly for a creamier texture if you like, stir in the lemon juice and serve with warm pita.

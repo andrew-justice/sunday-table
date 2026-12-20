@@ -1,0 +1,507 @@
+=== Beef and Broccoli
+id: beef-and-broccoli
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: stir-fry
+season: all
+cuisine: Asian-inspired
+protein: beef
+spice: 0
+kid: 2
+leftovers: yes
+desc: Thin-sliced flank steak and broccoli in a glossy garlic-ginger sauce over rice.
+toddler: Slice her beef into very thin, short strips (flank steak is chewy otherwise) and give soft broccoli florets.
+ing:
+- 1 1/2 cup rice_white
+- 1 lb flank_steak | sliced very thin across the grain
+- 1 tbsp cornstarch
+- 1 head broccoli | cut into small florets
+- 2 tbsp vegetable_oil
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1/3 cup soy_sauce | low-sodium
+- 2 tbsp brown_sugar
+- 1 tbsp hoisin
+- 1 tsp sesame_oil
+- 1/2 cup water
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Toss the beef with the cornstarch. Whisk the soy sauce, brown sugar, hoisin, sesame oil and water in a cup.
+3. Put the broccoli in a large skillet with 1/4 cup water, cover and steam over medium-high 3 minutes until bright green. Drain and set aside.
+4. Wipe the pan, add 1 tablespoon oil and heat until shimmering. Sear the beef in a single layer, 1–2 minutes per side, in two batches if needed. Move to a plate.
+5. Add the remaining oil, garlic and ginger and stir 30 seconds. Pour in the sauce and simmer 1–2 minutes until thickened.
+6. Return the beef and broccoli and toss to coat. Serve over rice.
+tip: Freeze the steak for 15 minutes before slicing to make paper-thin cuts easy.
+
+=== Weeknight Ground Beef Tacos
+id: ground-beef-tacos
+meal: dinner
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, tacos
+season: all
+cuisine: Tex-Mex
+protein: beef
+spice: 1
+kid: 3
+leftovers: yes
+desc: Homemade taco seasoning (no packet) with all the fixings in warm corn tortillas.
+toddler: The spice blend is mild. Serve her meat, cheese and diced tomato in a bowl with tortilla pieces to dip.
+ing:
+- 1 lb ground_beef
+- 1 tbsp chili_powder
+- 1 tsp cumin
+- 1 tsp paprika
+- 1/2 tsp garlic_powder
+- 1/2 tsp onion_powder
+- 1/2 tsp oregano
+- 3/4 tsp salt
+- 2/3 cup water
+- 8 tortilla_corn
+- 1 cup cheddar | shredded
+- 2 cup romaine | shredded
+- 1 tomato | diced
+- 1/2 cup sour_cream
+- ? 1/2 cup salsa
+steps:
+1. Brown the beef in a large skillet over medium-high for 6–7 minutes, breaking it up, until no pink remains (160°F). Drain off excess fat.
+2. Stir in the chili powder, cumin, paprika, garlic powder, onion powder, oregano and salt and cook 1 minute.
+3. Add the water and simmer 4–5 minutes until saucy and thick.
+4. Warm the tortillas in a dry skillet 30 seconds per side, or wrap in a damp towel and microwave 45 seconds.
+5. Fill with beef and top with cheese, lettuce, tomato, sour cream and salsa.
+
+=== Korean-Style Ground Beef Bowls
+id: korean-beef-bowls
+meal: both
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, bowl
+season: all
+cuisine: Korean-inspired
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+desc: Sweet-savory ground beef with garlic and ginger over rice, with quick-pickled cucumber and carrot.
+toddler: Leave the red pepper flakes off her portion. Shred the carrot finely.
+ing:
+- 1 1/2 cup rice_white
+- 1 cucumber | thinly sliced
+- 2 tbsp rice_vinegar
+- 1 tsp sugar
+- 1 lb ground_beef
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1/4 cup soy_sauce | low-sodium
+- 3 tbsp brown_sugar
+- 1 tsp sesame_oil
+- ? 1/4 tsp red_pepper_flakes
+- 1 carrot | shredded
+- 3 green_onion | sliced
+- ? 1 tsp sesame_seeds
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Toss the cucumber with the vinegar, sugar and a pinch of salt and set aside to quick-pickle.
+3. Brown the beef in a large skillet over medium-high for 6–7 minutes, breaking it up, until cooked through. Drain excess fat.
+4. Add the garlic and ginger and cook 1 minute. Stir in the soy sauce, brown sugar, sesame oil and pepper flakes and simmer 2 minutes until glossy.
+5. Serve the beef over rice with the cucumbers, carrot, green onions and sesame seeds.
+
+=== 30-Minute Spaghetti Bolognese
+id: quick-bolognese
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: pasta, one-pot
+season: fall, winter
+cuisine: Italian
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+desc: A rich, meaty sauce built fast on jarred marinara, with a splash of milk for tenderness.
+toddler: Cut her spaghetti into short pieces; this one usually disappears.
+ing:
+- 1 lb spaghetti
+- 1 tbsp olive_oil
+- 1 yellow_onion | finely diced
+- 1 carrot | finely diced
+- 1 stalk celery | finely diced
+- 3 clove garlic | minced
+- 1 lb ground_beef
+- 1/2 tsp salt
+- 2 tbsp tomato_paste
+- 1 jar marinara | 24 oz
+- 1/2 cup milk
+- 1 tsp italian_seasoning
+- 1/2 cup parmesan | grated
+steps:
+1. Bring a big pot of salted water to a boil for the pasta.
+2. Heat the oil in a large skillet or Dutch oven over medium. Cook the onion, carrot and celery 5 minutes until soft. Add the garlic for 30 seconds.
+3. Turn the heat to medium-high, add the beef and salt and cook, breaking it up, until browned, about 6 minutes. Stir in the tomato paste and cook 1 minute.
+4. Add the marinara, milk and Italian seasoning. Simmer 12–15 minutes, stirring now and then, while the spaghetti cooks.
+5. Drain the spaghetti, saving 1/2 cup pasta water. Toss the pasta with the sauce, loosening with pasta water if needed, and top with parmesan.
+
+=== Smash Burgers with Quick Coleslaw
+id: smash-burgers
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: American
+protein: beef
+spice: 0
+kid: 3
+leftovers: no
+desc: Crispy-edged diner burgers with melty cheddar and a tangy slaw on the side.
+toddler: Cut her burger into small squares, bun and all. Burgers need to be cooked through for little ones (160°F).
+ing:
+- 1 1/4 lb ground_beef
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 4 slice cheddar
+- 4 burger_bun
+- 1/3 cup mayo | divided
+- 1 tbsp ketchup
+- 1 tomato | sliced
+- 4 leaf romaine
+- 1/4 red_onion | thinly sliced
+- 14 oz coleslaw_mix
+- 1 tbsp apple_cider_vinegar
+- 1 tsp sugar
+steps:
+1. Make the slaw: whisk 1/4 cup mayo, the vinegar, sugar and a pinch of salt in a big bowl. Toss in the coleslaw mix and refrigerate.
+2. Divide the beef into 8 loose balls (two thin patties per burger). Mix the remaining mayo with the ketchup for burger sauce.
+3. Heat a large cast-iron or heavy skillet over high until very hot, about 3 minutes. Toast the buns cut-side down 30 seconds and set aside.
+4. Put 2–3 beef balls in the pan and smash each flat with a sturdy spatula. Season with salt and pepper. Cook 2–3 minutes without moving until deeply browned at the edges.
+5. Scrape and flip, top half the patties with cheese, cook 1 minute more until cooked through (160°F), then stack two patties together. Repeat with the rest.
+6. Build burgers with sauce, lettuce, tomato and onion. Serve with the slaw.
+
+=== Pork Chops with Skillet Apples
+id: pork-chops-apples
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: fall, winter
+cuisine: American
+protein: pork
+spice: 0
+kid: 2
+leftovers: yes
+desc: Seared boneless pork chops with buttery maple apples and steamed green beans.
+toddler: Soft cooked apples are perfect for her. Slice the pork very thin and cut the green beans into short pieces.
+ing:
+- 4 pork_chop | boneless, about 1 1/2 lb
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 tsp thyme
+- 1 tbsp olive_oil
+- 2 tbsp butter
+- 2 apple | cored and sliced
+- 1 shallot | thinly sliced
+- 1/2 cup chicken_broth
+- 1 tbsp maple_syrup
+- 1 tsp dijon
+- 12 oz green_beans | trimmed
+steps:
+1. Pat the chops dry and season with the salt, pepper and thyme.
+2. Heat the oil in a large skillet over medium-high. Sear the chops 4–5 minutes per side until browned and 145°F inside. Move to a plate and tent with foil.
+3. Meanwhile, steam the green beans: put them in a pot with 1 inch of water, cover and cook 5–6 minutes until tender. Drain and toss with a pinch of salt.
+4. Lower the skillet to medium. Add the butter, apples and shallot and cook 5 minutes, stirring, until the apples are golden and starting to soften.
+5. Add the broth, maple syrup and mustard and simmer 2 minutes, scraping up the browned bits, until slightly syrupy.
+6. Return the chops and their juices to warm through. Serve with the apples spooned over and the green beans alongside.
+
+=== Pork Tenderloin with Roasted Sweet Potatoes
+id: pork-tenderloin-sweet-potatoes
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven, stovetop
+method: sheet-pan
+season: fall, winter
+cuisine: American
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+desc: Smoky-sweet rubbed pork tenderloin and caramelized sweet potato cubes from a hot oven.
+toddler: Mash a few sweet potato cubes for her and slice the pork thin, then into small strips.
+ing:
+- 2 sweet_potato | cut into 3/4-inch cubes
+- 2 tbsp olive_oil | divided
+- 1 1/4 tsp salt | divided
+- 1 1/4 lb pork_tenderloin | silver skin trimmed
+- 1 tsp smoked_paprika
+- 1 tsp garlic_powder
+- 1 tsp brown_sugar
+- 1/2 tsp black_pepper
+- 12 oz green_beans | trimmed
+steps:
+1. Heat the oven to 425°F. Toss the sweet potatoes with 1 tablespoon oil and 1/2 teaspoon salt on a sheet pan and roast 10 minutes.
+2. Mix the smoked paprika, garlic powder, brown sugar, pepper and 3/4 teaspoon salt and rub it all over the pork.
+3. Heat the remaining oil in an oven-safe skillet over medium-high and sear the pork on all sides, about 4 minutes total.
+4. Toss the green beans onto the sheet pan with the potatoes. Move the skillet with the pork into the oven too.
+5. Roast 12–15 minutes until the pork reaches 145°F and the potatoes and beans are tender.
+6. Rest the pork 5 minutes, then slice into medallions and serve with the vegetables.
+
+=== Sausage, White Bean and Kale Skillet
+id: sausage-white-bean-kale
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, one-pot
+season: fall, winter
+cuisine: Italian
+protein: pork
+spice: 1
+kid: 2
+leftovers: yes
+desc: Browned Italian sausage, creamy cannellini beans and tender kale with parmesan and crusty bread.
+toddler: Spoon out her portion before the red pepper flakes go in, chop the kale very fine and mash some of the beans.
+ing:
+- 1 lb italian_sausage | casings removed
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 3 clove garlic | minced
+- 2 can cannellini_beans | drained and rinsed
+- 1 bunch kale | stems removed, chopped
+- 1 cup chicken_broth
+- ? 1/4 tsp red_pepper_flakes
+- 1/2 cup parmesan | grated
+- 1 baguette | sliced
+steps:
+1. Heat the oil in a large skillet over medium-high. Add the sausage and cook 6–7 minutes, breaking it into chunks, until browned and cooked through.
+2. Add the onion and cook 4 minutes until soft. Add the garlic for 30 seconds.
+3. Add the beans, kale and broth. Cover and simmer 5–6 minutes until the kale is tender, stirring once.
+4. Uncover and simmer 2 minutes so the broth thickens slightly, mashing a few beans against the pan to make it creamy. Stir in the pepper flakes.
+5. Top with parmesan and serve with crusty bread for dunking.
+
+=== One-Pot Cheeseburger Pasta
+id: cheeseburger-pasta
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: pasta, one-pot
+season: all
+cuisine: American
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+desc: Homemade boxed-dinner comfort: ground beef, pasta and a creamy cheddar sauce in one pot.
+toddler: A sure thing for toddlers. Let it cool, as the cheese sauce holds heat.
+ing:
+- 1 lb ground_beef
+- 1 yellow_onion | finely diced
+- 2 clove garlic | minced
+- 1 tsp paprika
+- 1 tsp salt
+- 1 can tomato_sauce | 15 oz
+- 3 cup chicken_broth
+- 12 oz pasta_short | elbows or shells
+- 1/2 cup milk
+- 2 cup cheddar | shredded
+steps:
+1. In a large pot or deep skillet over medium-high, brown the beef with the onion for 6–7 minutes, breaking it up, until no pink remains. Drain excess fat.
+2. Add the garlic, paprika and salt and stir 1 minute.
+3. Add the tomato sauce, broth and pasta. Bring to a boil, then cover, lower to a steady simmer and cook 10–12 minutes, stirring every few minutes, until the pasta is tender and most of the liquid is absorbed.
+4. Turn off the heat. Stir in the milk and cheese until melted and creamy. Rest 2 minutes to thicken, then serve.
+
+=== Ground Pork Lettuce Wraps
+id: pork-lettuce-wraps
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: spring, summer
+cuisine: Asian-inspired
+protein: pork
+spice: 0
+kid: 2
+leftovers: yes
+desc: Hoisin-glazed pork with crunchy peppers and carrots spooned into cool butter lettuce cups.
+toddler: Lettuce cups are tricky for toddlers; serve her filling over a little rice instead.
+ing:
+- 1 cup rice_white
+- 1 tbsp vegetable_oil
+- 1 lb ground_pork
+- 3 clove garlic | minced
+- 1 tbsp ginger | grated
+- 1 bell_pepper | finely diced
+- 1 carrot | finely diced
+- 3 tbsp hoisin
+- 2 tbsp soy_sauce | low-sodium
+- 1 tbsp rice_vinegar
+- ? 1 tsp sriracha
+- 1 head lettuce_butter | leaves separated
+- 3 green_onion | sliced
+steps:
+1. Start the rice: rinse, then simmer with 1 1/2 cups water, covered, 15 minutes.
+2. Heat the oil in a large skillet over medium-high. Add the pork and cook 6–7 minutes, breaking it up, until browned and cooked through (160°F). Drain excess fat.
+3. Add the garlic and ginger for 30 seconds, then the pepper and carrot and stir-fry 3 minutes until crisp-tender.
+4. Stir in the hoisin, soy sauce, vinegar and sriracha and cook 1–2 minutes until glossy.
+5. Spoon into lettuce cups, top with green onions, and serve with rice on the side.
+
+=== 30-Minute Turkey Chili
+id: turkey-chili
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter
+cuisine: American
+protein: turkey
+spice: 1
+kid: 3
+leftovers: yes
+desc: A hearty two-bean chili with lean ground turkey and smoky spices, ready in half an hour.
+toddler: The spices are gentle. Top hers with extra cheese and a spoon of sour cream to cool it.
+ing:
+- 1 tbsp olive_oil
+- 1 yellow_onion | diced
+- 1 bell_pepper | diced
+- 3 clove garlic | minced
+- 1 lb ground_turkey
+- 2 tbsp chili_powder
+- 2 tsp cumin
+- 1 tsp oregano
+- 1 tsp smoked_paprika
+- 1 tsp salt
+- 1 can diced_tomato
+- 1 can tomato_sauce | 15 oz
+- 1 can kidney_beans | drained and rinsed
+- 1 can black_beans | drained and rinsed
+- 1 cup chicken_broth
+- 1 cup cheddar | shredded
+- 1/2 cup sour_cream
+- 2 green_onion | sliced
+steps:
+1. Heat the oil in a large pot over medium. Cook the onion and pepper 5 minutes until soft, then add the garlic for 30 seconds.
+2. Add the turkey and cook 5–6 minutes, breaking it up, until no longer pink.
+3. Stir in the chili powder, cumin, oregano, smoked paprika and salt and cook 1 minute.
+4. Add the tomatoes, tomato sauce, beans and broth. Bring to a boil, then simmer uncovered 12–15 minutes, stirring now and then, until thickened.
+5. Taste for salt, then serve topped with cheddar, sour cream and green onions.
+
+=== Garlic-Butter Steak and Potato Skillet
+id: steak-potato-skillet
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, microwave
+method: skillet
+season: fall, winter
+cuisine: American
+protein: beef
+spice: 0
+kid: 2
+leftovers: yes
+desc: Seared sirloin bites and crispy potatoes finished in garlic-thyme butter.
+toddler: Cut the steak into very small pieces (or shred it with two forks) and smash a few potatoes for her.
+ing:
+- 1 1/2 lb baby_potato | quartered
+- 2 tbsp olive_oil | divided
+- 1 1/4 lb sirloin_steak | cut into 1-inch cubes
+- 1 tsp salt | divided
+- 1/2 tsp black_pepper
+- 3 tbsp butter
+- 4 clove garlic | minced
+- 1 tsp thyme
+- 2 tbsp parsley | chopped
+- 5 oz mixed_greens
+- 1 tbsp balsamic
+steps:
+1. Put the potatoes in a microwave-safe bowl with 2 tablespoons water, cover and microwave 5–6 minutes until just tender. Drain well.
+2. Heat 1 tablespoon oil in a large skillet over medium-high. Add the potatoes and 1/2 teaspoon salt and cook 8–10 minutes, turning occasionally, until crisp and golden. Move to a plate.
+3. Season the steak with the remaining salt and the pepper. Add the remaining oil to the hot skillet and sear the steak 2–3 minutes per side for medium (145°F at minimum for her portion).
+4. Lower the heat to medium. Add the butter, garlic and thyme and toss 1 minute, spooning the butter over the steak.
+5. Return the potatoes, toss to coat and finish with parsley. Serve with the greens dressed with balsamic and a drizzle of oil.
+
+=== Swedish Meatballs with Egg Noodles
+id: swedish-meatballs
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: skillet, pasta
+season: fall, winter
+cuisine: Scandinavian
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+desc: Fully cooked meatballs simmered in a creamy, savory gravy over buttered egg noodles, with peas.
+toddler: Quarter her meatballs (whole ones are a choking risk) and toss with noodles and peas.
+ing:
+- 12 oz egg_noodles
+- 1 1/2 lb meatballs_frozen | fully cooked
+- 2 tbsp butter
+- 2 tbsp flour
+- 2 cup beef_broth
+- 1 tbsp worcestershire
+- 1 tsp dijon
+- 1/2 cup sour_cream
+- 1/4 tsp black_pepper
+- 2 cup peas_frozen
+- 2 tbsp parsley | chopped
+steps:
+1. Bring a pot of salted water to a boil for the noodles.
+2. Melt the butter in a large skillet over medium. Whisk in the flour and cook 1 minute until golden.
+3. Slowly whisk in the broth, then the Worcestershire and mustard. Simmer 2 minutes until it begins to thicken.
+4. Add the frozen meatballs, cover and simmer 12–15 minutes, stirring now and then, until hot in the center (165°F).
+5. Meanwhile, cook the noodles per the package, adding the peas for the last 2 minutes. Drain.
+6. Turn the skillet to low and stir in the sour cream and pepper (don't boil it). Serve the meatballs and gravy over the noodles with parsley.
+
+=== Bacon and Pea Carbonara
+id: bacon-pea-carbonara
+meal: dinner
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: pasta
+season: all
+cuisine: Italian
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+desc: Silky egg-and-parmesan sauce with crisp bacon and sweet peas, in about 20 minutes.
+toddler: For her, keep the pasta over low heat a little longer after adding the egg so the sauce fully thickens and sets.
+ing:
+- 1 lb spaghetti
+- 6 slice bacon | chopped
+- 1 cup peas_frozen
+- 3 egg
+- 1 cup parmesan | finely grated
+- 1 tsp black_pepper
+steps:
+1. Cook the spaghetti in well-salted boiling water. Add the peas for the last minute. Save 1 cup pasta water, then drain.
+2. Meanwhile, cook the bacon in a large skillet over medium until crisp, about 7 minutes. Turn off the heat and leave the bacon and its fat in the pan.
+3. Whisk the eggs, parmesan and pepper in a bowl.
+4. Add the hot pasta and peas to the skillet and toss in the bacon fat. Let it cool 1 minute off the heat, then pour in the egg mixture and 1/4 cup pasta water, tossing quickly and constantly.
+5. Set the skillet over low heat and keep tossing 1–2 minutes, adding splashes of pasta water, until the sauce is creamy and clings to the pasta (it should thicken, not scramble). Serve right away.
