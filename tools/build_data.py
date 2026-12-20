@@ -193,6 +193,8 @@ def main():
             out["ahead"] = r["ahead"]
         if r.get("set"):
             out["set"] = r["set"]
+        if r.get("serving"):
+            out["sv"] = r["serving"]
         rec_out.append(out)
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)

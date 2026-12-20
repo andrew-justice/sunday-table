@@ -1,5 +1,6 @@
 === Falafel-Spiced Chickpea Patties with Tahini Sauce
 id: chickpea-falafel-patties
+serving: 1 pita with 3 patties
 meal: both
 time: 30
 active: 25
@@ -135,6 +136,7 @@ ahead: 4 | Stir the lemon-herb yogurt (step 4)
 
 === Turkish Eggs with Garlic Yogurt and Chili Butter
 id: turkish-eggs
+serving: 2 eggs on garlic yogurt, plus bread
 meal: both
 time: 15
 active: 15
@@ -647,6 +649,7 @@ tip: Don't let the garlic brown; pale gold is sweet, dark brown turns bitter.
 
 === French Omelettes with Herb Salad
 id: french-omelettes
+serving: 1 omelette plus salad and bread
 meal: both
 time: 20
 active: 20

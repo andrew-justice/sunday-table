@@ -1001,6 +1001,7 @@ tip: Low heat is the trick: the bread browns slowly while the cheese has time to
 
 === Tuna Melts on English Muffins
 id: tuna-melts
+serving: 2 open-faced melts
 meal: lunch
 time: 15
 active: 10

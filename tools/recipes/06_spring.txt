@@ -414,6 +414,7 @@ tip: Cutlets about 1/2 inch thick cook evenly and stay juicy.
 
 === Turkey Meatball Pitas with Tzatziki
 id: turkey-meatball-pitas
+serving: 1 pita with 4 meatballs
 meal: dinner
 time: 30
 active: 20

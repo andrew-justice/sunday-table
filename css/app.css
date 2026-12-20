@@ -411,3 +411,5 @@ input[type=date], input[type=time] { font: inherit; min-height: 44px; padding: 0
 .field input[type=date] { width: 100%; }
 .lib-cuisine { margin-top: 10px; }
 .lib-cuisine select { width: auto; max-width: 100%; }
+.nf .sv { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: baseline; font-size: 1rem; margin-top: 2px; }
+.nf .sv b:last-child { text-align: right; }

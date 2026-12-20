@@ -101,7 +101,9 @@ export function renderRecipe(id, params) {
   const n = Math.max(1, +(params.n || r.serves));
   const f = n / (r.serves || 4);
   const st = S.state;
-  const nut = C.recipeNutrition(r, new Map([...S.ctx.items, ...Object.entries(S.family?.items || {})]));
+  const itemMap = new Map([...S.ctx.items, ...Object.entries(S.family?.items || {})]);
+  const nut = C.recipeNutrition(r, itemMap);
+  const sv = C.servingInfo(r, itemMap, n);
   const per = st.role === 'planner' ? recipeCost(r) : null;
   const spice = ['Mild', 'Gently spiced', 'Spicy'][r.spice || 0];
   let html = `<button class="btn ghost back" data-act="back">${icon('chevron-left')} Back</button>
@@ -130,7 +132,7 @@ export function renderRecipe(id, params) {
   html += `</ul></section><section class="section"><h2>Steps</h2><ol class="steps">`;
   for (const s of r.steps) html += `<li><div>${timerize(esc(s))}</div></li>`;
   html += `</ol>${r.tip ? `<p class="tip"><b>Tip:</b> ${esc(r.tip)}</p>` : ''}</section>`;
-  html += `<section class="section"><h2>Nutrition</h2>${nutritionLabel(nut)}</section>`;
+  html += `<section class="section"><h2>Nutrition</h2>${nutritionLabel(nut, sv, n)}</section>`;
   if (st.role === 'planner') {
     html += `<div class="row-actions">
       <button class="btn" data-act="fav" data-id="${esc(id)}">${icon('star')} ${st.favorites?.[id] ? 'Favorited' : 'Favorite'}</button>
@@ -181,19 +183,19 @@ on('place', (el) => {
 // ---------------- nutrition ----------------
 const DV = { fat: 78, satfat: 20, chol: 300, sodium: 2300, carbs: 275, fiber: 28, protein: 50, vitd: 20, calcium: 1300, iron: 18, potassium: 4700 };
 function pct(k, v) { return DV[k] ? `${Math.round(v / DV[k] * 100)}%` : ''; }
-export function nutritionLabel(nut) {
+export function nutritionLabel(nut, sv, n) {
   const p = nut.per || {};
   const g = (v, u = 'g') => `${v >= 10 ? Math.round(v) : Math.round(v * 10) / 10}${u}`;
   const row = (label, k, u, sub) => `<div class="row ${sub ? 'sub' : ''}"><span>${sub ? label : `<b>${label}</b>`} ${g(p[k] || 0, u)}</span><b>${pct(k, p[k] || 0)}</b></div>`;
   return `<div class="nf" role="table" aria-label="Nutrition facts per serving">
-    <h3>Nutrition Facts</h3><div class="small">Per serving</div><div class="rule-thick"></div>
+    <h3>Nutrition Facts</h3>${sv ? `<div class="small">${n} servings per recipe</div><div class="sv"><b>Serving size</b><b>${esc(sv.text)}</b></div>` : '<div class="small">Per serving</div>'}<div class="rule-thick"></div>
     <div class="cal"><span>Calories</span><b>${Math.round(p.kcal || 0)}</b></div><div class="rule-mid"></div>
     <div class="row" style="border-top:0"><span></span><b>% Daily Value</b></div>
     ${row('Total Fat', 'fat', 'g')}${row('Saturated Fat', 'satfat', 'g', true)}${row('Cholesterol', 'chol', 'mg')}${row('Sodium', 'sodium', 'mg')}
     ${row('Total Carbohydrate', 'carbs', 'g')}${row('Dietary Fiber', 'fiber', 'g', true)}${row('Total Sugars', 'sugar', 'g', true)}${row('Protein', 'protein', 'g')}
     <div class="rule-thick"></div>
     ${row('Vitamin D', 'vitd', 'mcg')}${row('Calcium', 'calcium', 'mg')}${row('Iron', 'iron', 'mg')}${row('Potassium', 'potassium', 'mg')}
-    <div class="foot">Calculated from USDA FoodData Central (SR Legacy) values for each ingredient; optional garnishes not included.${nut.partial ? ' * Some imported ingredients have no nutrition data, so totals are low.' : ''}</div></div>`;
+    <div class="foot">Calculated from USDA FoodData Central (SR Legacy) values for each ingredient; optional garnishes not included.${sv ? ' Serving size is estimated from the ingredients using standard cooking yields: meat shrinks, while pasta and rice absorb water.' : ''}${nut.partial ? ' * Some imported ingredients have no nutrition data, so totals are low.' : ''}</div></div>`;
 }
 
 // ---------------- cook mode ----------------

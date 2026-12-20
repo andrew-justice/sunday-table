@@ -1060,6 +1060,7 @@ tip: A cast-iron pan or a foil-wrapped brick makes a good panini press.
 
 === Shrimp Boil Foil Packets
 id: shrimp-boil-packets
+serving: 1 foil packet
 meal: dinner
 time: 30
 active: 15

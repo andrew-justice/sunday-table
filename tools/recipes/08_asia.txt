@@ -701,6 +701,7 @@ tip: Boiling miso dulls its flavor, so keep the soup just below a simmer after a
 
 === Okonomiyaki (Japanese Cabbage Pancakes)
 id: okonomiyaki
+serving: half a pancake
 meal: both
 time: 30
 active: 25

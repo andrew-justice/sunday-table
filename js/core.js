@@ -345,6 +345,154 @@ export function recipeNutrition(r, items) {
   return { per, partial };
 }
 
+// ---------------- serving size ----------------
+// One serving's cooked weight, estimated from the ingredients with standard cooking yields: meat and fish lose
+// water, dry pasta and grains absorb it, roasted and sautéed vegetables shrink, simmered liquids cook down a little,
+// and water measured out in the steps counts. Spoonable dishes also get cups, handhelds a count.
+// A recipe's `sv` text (the `serving:` line in its recipe file) replaces the automatic description.
+const COOK_YIELD = { chicken_breast: 0.75, chicken_tender: 0.75, chicken_thigh: 0.72, ground_turkey: 0.78, ground_beef: 0.72, ground_pork: 0.72, flank_steak: 0.75, sirloin_steak: 0.75, pork_tenderloin: 0.75, pork_chop: 0.75, italian_sausage: 0.75, chorizo: 0.7, bacon: 0.3, kielbasa: 0.95, chicken_sausage: 0.95, meatballs_frozen: 0.95, salmon_fillet: 0.82, cod_fillet: 0.8, shrimp: 0.85, egg: 0.95 };
+// dry starches: [weight gain when cooked in their own water, grams per cooked cup, name when served on the side]
+const STARCH = { rice_white: [2.6, 158, 'rice'], rice_frozen: [1, 160, 'rice'], couscous: [2.6, 157, 'couscous'], quinoa: [3, 185, 'quinoa'], orzo: [2.3, 160], pasta_short: [2.3, 140], penne: [2.3, 140], spaghetti: [2.3, 140], egg_noodles: [2.3, 160], lo_mein: [2.3, 160], rice_noodles: [2.2, 175], tortellini: [1.15, 0] };
+const STARCH_WORD = { rice_white: /\brice\b/i, rice_frozen: /\brice\b/i, couscous: /couscous/i, quinoa: /quinoa/i, orzo: /orzo/i, pasta_short: /pasta|shells|rotini|ditalini|penne|macaroni|elbows/i, penne: /penne|pasta/i, spaghetti: /spaghetti|pasta|noodles/i, egg_noodles: /noodles/i, lo_mein: /noodles/i, rice_noodles: /noodles/i, tortellini: /tortellini/i };
+const LIQUID = new Set(['water', 'chicken_broth', 'vegetable_broth', 'beef_broth', 'coconut_milk', 'milk', 'heavy_cream', 'tomato_sauce', 'diced_tomato', 'crushed_tomato', 'marinara']);
+const COOKED_VEG = new Set(['asparagus', 'baby_bok_choy', 'baby_potato', 'bell_pepper', 'broccoli', 'brussels_sprouts', 'butternut_squash', 'carrot', 'celery', 'green_beans', 'kale', 'shallot', 'snap_peas', 'sweet_potato', 'yellow_onion', 'zucchini']);
+const FATS = new Set(['olive_oil', 'vegetable_oil', 'sesame_oil', 'butter']);
+const LEAFY = new Set(['romaine', 'mixed_greens', 'lettuce_butter']);
+const READY_MEAT = new Set(['bacon', 'chicken_rotisserie', 'deli_ham', 'deli_turkey', 'salami', 'pepperoni', 'smoked_salmon']);
+const BREAD = new Set(['sandwich_bread', 'baguette', 'ciabatta', 'naan', 'pita', 'tortilla_flour', 'tortilla_corn', 'burger_bun', 'english_muffin', 'bagel', 'hawaiian_roll']);
+const PLURAL = { taco: 'tacos', tostada: 'tostadas', fajita: 'fajitas', quesadilla: 'quesadillas', wrap: 'wraps', burger: 'burgers', slider: 'sliders', sandwich: 'sandwiches', bagel: 'bagels', pita: 'pitas', toast: 'toasts', flatbread: 'flatbreads', pizza: 'pizzas', patty: 'patties', meatball: 'meatballs', cake: 'cakes', kofta: 'kofta', naan: 'naan', tortilla: 'tortillas', 'grilled cheese': 'grilled cheeses' };
+const NB = '\u00a0'; // keep amounts and their units on one line
+const countText = (c, noun) => { const v = c >= 1 ? Math.round(c * 2) / 2 : Math.round(c * 4) / 4; return `${fmtQty(v).replace(' ', NB)}${NB}${v > 1 ? PLURAL[noun] || noun + 's' : noun}`; };
+const SIDE_DESC = /\bslaw\b|coleslaw|side salad|green salad|chopped salad|simple salad|big salad|crunchy salad|cucumber salad|on the side|with grapes\b/i;
+const WATER_RE = /(\d+(?:\s+\d+\/\d+)?|\d+\/\d+)(?:\s*[–-]\s*(\d+))?\s*(cups?|tablespoons?|teaspoons?)\s+(?:of\s+)?(?:(?:warm|cold|hot|tap|very hot)\s+)?water\b/gi;
+const num = (t) => t.trim().split(/\s+/).reduce((a, p) => a + (p.includes('/') ? +p.split('/')[0] / +p.split('/')[1] : +p), 0);
+
+// Is this pasta or grain cooked on its own (boiled, soaked or simmered in water) rather than in the dish's liquid?
+function starchOnItsOwn(r, k) {
+  const re = STARCH_WORD[k];
+  if (!re) return false;
+  const step = r.steps.find((s) => re.test(s) && /simmer|boil|cook|soak|stir in|bring|heat|toast|add/i.test(s));
+  if (!step) return true;
+  if (/broth|stock|coconut milk|\bmilk\b|\bcream\b|tomato sauce|tomatoes|marinara/i.test(step)) return false;
+  return /water|boiling|according to the package|soak/i.test(step);
+}
+
+function handheldCount(r) {
+  const name = r.name, steps = r.steps.join(' '), s = r.serves || 4;
+  const q = (...ks) => r.ing.filter((i) => ks.includes(i.k) && !i.opt && (i.u === 'each' || i.u === 'slice')).reduce((a, i) => a + i.q, 0);
+  let c = 0, noun = '';
+  if (/lettuce (wraps|cups)/i.test(name)) return null;
+  if (/\btacos?\b/i.test(name) && !/salad|soup|bowl/i.test(name)) { c = q('tortilla_corn', 'tortilla_flour'); noun = 'taco'; }
+  else if (/tostada/i.test(name)) { c = q('tortilla_corn'); noun = 'tostada'; }
+  else if (/fajita/i.test(name)) { c = q('tortilla_corn', 'tortilla_flour'); noun = 'fajita'; }
+  else if (/bagel/i.test(name)) { c = q('bagel'); noun = 'bagel'; }
+  else if (/quesadilla/i.test(name)) { c = q('tortilla_flour') / (/\bfold/i.test(steps) ? 1 : 2); noun = 'quesadilla'; }
+  else if (/\bwraps?\b/i.test(name)) { c = q('tortilla_flour'); noun = 'wrap'; }
+  else if (/slider/i.test(name)) { c = q('hawaiian_roll'); noun = 'slider'; }
+  else if (/burger/i.test(name)) { c = q('burger_bun'); noun = 'burger'; }
+  else if (/pitas\b|pita pockets/i.test(name)) { c = q('pita'); noun = 'pita'; }
+  else if (/sandwich|panini|\bmelts?\b|croque|sloppy joe|\bblt\b(?! pasta)/i.test(name)) { c = q('ciabatta', 'burger_bun', 'english_muffin', 'bagel') + q('sandwich_bread') / 2; noun = 'sandwich'; }
+  else if (/\btoasts?\b/i.test(name)) { c = q('sandwich_bread') + q('ciabatta') * 2; noun = 'toast'; }
+  else if (/flatbread/i.test(name)) { c = q('naan'); noun = 'flatbread'; }
+  else if (/pizza/i.test(name)) { c = q('naan') + q('english_muffin') * 2; noun = 'pizza'; }
+  else if (/patt|meatball|cake|kofta|falafel/i.test(name) && !/soup|pancake|bowl/i.test(name)) {
+    const m = steps.match(/into (\d+) (?:small |flat |long |thin |even )*(?:patties|meatballs|cakes|logs|balls|ovals|kofta)/i);
+    if (m) { c = +m[1]; noun = /kofta/i.test(name) ? 'kofta' : /meatball/i.test(name) ? 'meatball' : /cake/i.test(name) ? 'cake' : 'patty'; }
+  }
+  c /= s;
+  if (!noun || !(c >= 0.75)) return null;
+  const sides = !['taco', 'tostada', 'fajita'].includes(noun) && (/ with (?:a |an )?(?:[\w-]+ )*?(?:salad|slaw|coleslaw)\b/i.test(name) || SIDE_DESC.test(r.desc || ''));
+  return `${countText(c, noun)}${sides ? ' plus sides' : ''}`;
+}
+
+const cupsText = (c) => { const v = Math.max(0.25, Math.round(c * 4) / 4); return `${fmtQty(v).replace(' ', NB)}${NB}${v > 1 ? 'cups' : 'cup'}`; };
+export function weightText(g) { return `${Math.round(g / 5) * 5}${NB}g, ${Math.round(g / 28.35 * 2) / 2}${NB}oz`; }
+
+export function servingInfo(r, items, n) {
+  n = n || r.serves || 4;
+  const m = r.method || [], has = (x) => m.includes(x);
+  const simmered = has('soup') || has('one-pot');
+  const roasted = has('sheet-pan') || has('grill') || has('bake');
+  const sauteed = has('skillet') || has('stir-fry') || has('pasta');
+  const vegF = simmered ? 1 : roasted ? 0.78 : sauteed ? 0.85 : 1;
+  const liqF = simmered ? 0.9 : roasted || sauteed ? 0.85 : 1;
+  let total = 0, lines = 0, known = 0, side = null, breadG = 0, leafyG = 0;
+  const ownWater = [], breads = {};
+  const grilledCheese = /grilled cheese/i.test(r.name);
+  for (const ing of r.ing) {
+    if (ing.opt) continue;
+    lines++;
+    const it = items.get(ing.k), k = ing.k;
+    const g = it ? (ing.g ?? ing.q * (unitGrams(it, ing.u) || 0)) : 0;
+    if (!(g > 0)) { if (it?.free) known++; continue; }
+    known++;
+    let f = 1;
+    if (STARCH[k]) {
+      const own = starchOnItsOwn(r, k);
+      if (own) ownWater.push(STARCH_WORD[k]);
+      f = own ? STARCH[k][0] : 1;
+      if (STARCH[k][2] && (own || k === 'rice_frozen' || !simmered) && !has('salad') && !/fried rice|jambalaya|paella|risotto|pilaf/i.test(r.name)) side = { g: g * STARCH[k][0], name: STARCH[k][2], cup: STARCH[k][1] };
+    } else if (BREAD.has(k) && !/torn|tear|strips|cubes|crumb|bite-size/i.test(ing.note || '')) { breadG += g; breads[k] = (breads[k] || 0) + (ing.u === 'each' || ing.u === 'slice' ? ing.q : 0); }
+    else if (grilledCheese && ing.u === 'slice') breadG += g;
+    else if (LEAFY.has(k)) leafyG += g;
+    else if (COOK_YIELD[k]) f = COOK_YIELD[k];
+    else if (k === 'mushroom') f = vegF < 1 ? 0.6 : 1;
+    else if (COOKED_VEG.has(k)) f = vegF;
+    else if (LIQUID.has(k)) f = liqF;
+    else if (FATS.has(k)) f = g >= 50 && sauteed ? 0.45 : 0.85;
+    total += g * f;
+  }
+  if (!lines || known / lines < 0.85) return null;
+  // water measured out in the steps, except water for pasta or grains cooked on their own, or anything drained
+  if (!r.ing.some((i) => i.k === 'water')) {
+    let w = 0;
+    for (const st of r.steps) {
+      if (ownWater.some((re) => re && re.test(st))) continue;
+      for (const sent of st.split(/(?<=[.;])\s+/)) {
+        if (/microwave|drain|ice water|soak|boiling|pasta water|noodle water|cooking water|rinse/i.test(sent)) continue;
+        for (const mm of sent.matchAll(WATER_RE)) {
+          const a = num(mm[1]), b = mm[2] ? +mm[2] : a;
+          w += (a + b) / 2 * (/^cup/i.test(mm[3]) ? 237 : /^tab/i.test(mm[3]) ? 15 : 5);
+        }
+      }
+    }
+    total += w * liqF;
+  }
+  const per = total / (r.serves || 4);
+  const sideG = side ? side.g / (r.serves || 4) : 0;
+  const sideText = side ? ` with ${cupsText(sideG / side.cup)} ${side.name}` : '';
+  let desc = r.sv || handheldCount(r);
+  if (!desc) {
+    const meat = r.ing.filter((i) => !i.opt && items.get(i.k)?.cat === 'meat' && !READY_MEAT.has(i.k));
+    const whole = meat.some((i) => !/^ground_|chorizo|shrimp|meatballs/.test(i.k) && (i.u === 'each' || !/cut|slice|cube|chop|piece|strip|shred|dice|bite|chunk|casing/i.test(i.note || '')));
+    const eggy = !meat.length && /\beggs?\b(?! noodles)|omelet|frittata|shakshuka|huevos|chilaquiles/i.test(r.name);
+    const plated = whole || eggy || /fritter|pancake|quesadilla|okonomiyaki|cakes/i.test(r.name);
+    const grainSalad = r.ing.some((i) => !i.opt && STARCH[i.k]);
+    const beanSalad = r.ing.some((i) => !i.opt && /beans|chickpeas|lentils|corn_/.test(i.k));
+    const pasta = has('pasta') || r.ing.some((i) => ['pasta_short', 'penne', 'spaghetti', 'egg_noodles', 'lo_mein', 'rice_noodles', 'gnocchi', 'tortellini', 'orzo'].includes(i.k));
+    let perCup = 0;
+    if (has('soup')) perCup = 245;
+    else if (/fried rice/i.test(r.name)) perCup = 165;
+    else if (has('salad')) perCup = grainSalad ? 150 : beanSalad && !leafyG ? 160 : 0;
+    else if (has('one-pot')) perCup = pasta || !side && /rice|jambalaya/i.test(r.name) ? 200 : 240;
+    else if (!plated && (has('pasta') || has('stir-fry') || has('skillet') || has('bowl'))) perCup = has('stir-fry') ? 180 : pasta ? 200 : 210;
+    if (perCup) {
+      // bread and leafy salads served alongside aren't measured in cups; name them instead
+      const s = r.serves || 4, extras = [];
+      let mainG = per - sideG - breadG / s;
+      if (grilledCheese) extras.push(countText((breads.sandwich_bread || 0) / 2 / s, 'grilled cheese'));
+      else for (const [k, nb] of Object.entries(breads)) {
+        const c = nb / s, nm = { naan: 'naan', pita: 'pita', tortilla_flour: 'tortilla', tortilla_corn: 'tortilla' }[k];
+        extras.push(nm && c >= 0.75 ? countText(c, nm) : 'bread');
+      }
+      if (leafyG && !['salad', 'soup', 'one-pot', 'bowl'].some(has)) { mainG -= leafyG / s; extras.push(/lettuce (wraps|cups)/i.test(r.name) || r.ing.some((i) => LEAFY.has(i.k) && /leaves/i.test(i.note || '')) ? 'lettuce leaves' : 'salad'); }
+      const ex = [...new Set(extras)];
+      desc = `about ${cupsText(mainG / perCup)}${sideText}${ex.length ? ' plus ' + ex.join(' and ') : ''}`;
+    } else desc = `1/${n} of the recipe${sideText}`;
+  }
+  return { g: per, desc, text: `${desc} (${weightText(per)})` };
+}
+
 // ---------------- week slots ----------------
 export function makeSlots(state, startISO) {
   const s = state.settings, slots = [];

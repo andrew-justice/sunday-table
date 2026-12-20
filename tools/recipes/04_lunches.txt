@@ -407,6 +407,7 @@ steps:
 
 === Turkey and Cheese Pinwheels
 id: turkey-pinwheels
+serving: 1 rolled tortilla, about 8 pinwheels
 meal: lunch
 time: 10
 active: 10
@@ -633,6 +634,7 @@ steps:
 
 === English Muffin Pizzas
 id: english-muffin-pizzas
+serving: 3 muffin pizzas
 meal: lunch
 time: 15
 active: 5
