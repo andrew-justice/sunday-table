@@ -70,6 +70,7 @@ function rolloverWeek() {
     S.state.week = null;
     S.state.list.extra = [];
     S.state.list.checked = {};
+    S.state.list.cart = {};
     save();
   }
 }
@@ -345,6 +346,7 @@ function planWeek(keepPinned = false) {
       });
     }
     const wk = C.generatePlan(st, S.ctx, { start, keep });
+    if (st.week?.start !== wk.start) st.list.cart = {};
     st.week = wk;
     st.list.checked = {};
     commit();
@@ -496,7 +498,7 @@ function ticketHtml(store, ls, total) {
   const st = S.state;
   const name = store === 'wfm' ? `Whole Foods ${st.settings.stores.wfm}` : store === 'bigy' ? `Big Y ${st.settings.stores.bigy}` : 'Costco';
   let html = `<section class="ticket" aria-label="${esc(name)}"><div class="ticket-head"><h2>${esc(name)}</h2><span class="sum num">${C.money(total)}</span></div>`;
-  html += `<div class="ticket-actions">${store === 'wfm' ? `<button class="btn small primary" data-act="amazon">${icon('shopping-cart')} Send to Amazon cart</button>` : ''}<button class="btn small" data-act="copy-list" data-store="${store}">${icon('copy')} Copy</button></div>`;
+  html += `<div class="ticket-actions">${store === 'wfm' ? `<button class="btn small primary" data-act="cart">${icon('shopping-cart')} ${cartLabel()}</button>` : ''}<button class="btn small" data-act="copy-list" data-store="${store}">${icon('copy')} Copy</button></div>`;
   let cat = null;
   html += `<ul class="lines">`;
   for (const l of ls) {
@@ -530,6 +532,7 @@ on('bought', () => {
   const bought = new Set(Object.keys(S.state.list.checked));
   S.state.list.extra = (S.state.list.extra || []).filter((ex) => !bought.has(`${ex.store || C.storeFor(S.ctx.items.get(ex.key), S.state)}:${ex.key}:x${ex.id}`) && !bought.has(`${ex.store || C.storeFor(S.ctx.items.get(ex.key), S.state)}:${ex.key}`));
   S.state.list.checked = {};
+  S.state.list.cart = {};
   S.state.list.purchasedAt = new Date().toISOString();
   commit();
   toast('Pantry updated with what you bought.');
@@ -619,16 +622,62 @@ on('numbers', () => {
 });
 on('num-add', (el) => { addExtra(el.dataset.key, 1); save(); toast(`Added ${S.ctx.items.get(el.dataset.key).name}.`); });
 
-on('amazon', () => {
-  const L = currentList();
-  const ls = L.lines.filter((l) => !l.covered && l.store === 'wfm' && !S.state.list.checked[C.lineId(l)]);
-  const url = C.amazonCartUrl(ls, S.state);
-  const missing = ls.filter((l) => !(S.state.asinPref[l.key] || l.it.wfm?.asin));
-  if (!url) { toast('No Whole Foods items with Amazon numbers left on the list.'); return; }
-  sheet('Send to Amazon', `<p>This opens Amazon with ${plural(ls.length - missing.length, 'item', 'items')} from your Whole Foods list, ready to add to your cart. Pick Whole Foods delivery or pickup at checkout.</p>
-    ${missing.length ? `<p class="sheet-text">Not included (no Amazon number yet): ${missing.map((l) => esc(l.it.name)).join(', ')}.</p>` : ''}
-    <p class="hint">Items sold by the pound go in as whole pounds; adjust the weight in the cart if needed.</p>
-    <div class="row-actions"><a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener">${icon('external-link')} Open Amazon</a></div>`);
+// Filling the Whole Foods cart: one product page at a time, remembering what's already in
+let cartLast = null; // the item just opened, for "Didn't add it"
+const cartNow = () => C.cartSteps(currentList().lines.filter((l) => !S.state.list.checked[C.lineId(l)]), S.ctx, S.state);
+const setCart = (id, s, amt) => { const c = (S.state.list.cart ||= {}); if (s) c[id] = { s, amt }; else delete c[id]; save(); };
+function cartLabel() {
+  const steps = cartNow(), n = steps.filter((x) => x.state === 'in').length;
+  return n ? `Fill my cart (${n} of ${steps.length})` : 'Fill my cart';
+}
+on('cart', () => { cartLast = null; drawCart(); });
+function drawCart() {
+  const steps = cartNow();
+  if (!steps.length) { toast('Nothing from Whole Foods left to add.'); return; }
+  const at = S.state.settings.cartAt === 'amazon' ? 'amazon' : 'wfm';
+  const inCart = steps.filter((x) => x.state === 'in'), skipped = steps.filter((x) => x.state === 'skip');
+  const next = steps.find((x) => !x.state), last = cartLast && inCart.find((x) => x.id === cartLast);
+  const go = (x, cls, label) => `<a class="btn ${cls}" data-cart="${esc(x.id)}" href="${esc(x.url)}" target="_blank" rel="noopener">${icon('external-link')} ${label}</a>`;
+  const html = `<div class="cart-sheet">
+    <div class="field"><span class="small"><b>Order on</b></span><div class="seg" role="group" aria-label="Order on">${[['wfm', 'Whole Foods site'], ['amazon', 'Amazon']].map(([k, l]) => `<button type="button" data-act="cart-at" data-at="${k}" aria-pressed="${at === k}">${l}</button>`).join('')}</div></div>
+    <p class="cart-count" aria-live="polite"><b>${inCart.length} of ${steps.length}</b> in your cart${skipped.length ? `, ${skipped.length} skipped` : ''}</p>
+    <div class="ruler-track"><div class="ruler-fill" style="width:${(inCart.length / steps.length * 100).toFixed(1)}%"></div></div>
+    ${last ? `<p class="cart-undo"><span>Marked as added: ${esc(last.name)}</span><button class="btn small" data-act="cart-undo">Didn't add it</button></p>` : ''}
+    ${next ? `<div class="cart-next"><b>${esc(next.name)}</b><p>Add <strong>${esc(next.amt)}</strong></p>
+      ${next.was ? `<p class="hint">Your list changed. You added ${esc(next.was)} earlier.</p>` : ''}
+      ${next.unsure ? `<p class="hint">No South Windsor price this week, so it may be out. <a href="${esc(next.search)}" target="_blank" rel="noopener">Look for a similar one</a></p>` : ''}
+      <div class="row-actions">${go(next, 'primary', at === 'amazon' ? 'Open on Amazon' : 'Open at Whole Foods')}<button class="btn" data-act="cart-skip" data-id="${esc(next.id)}">Skip</button></div></div>`
+    : `<div class="cart-next"><b>That's the whole list</b><p>${plural(inCart.length, 'item', 'items')} added${skipped.length ? `. Skipped: ${skipped.map((x) => esc(x.name)).join('; ')}` : ''}.</p>
+      <div class="row-actions"><a class="btn primary" href="${C.CART_URL[at]}" target="_blank" rel="noopener">${icon('shopping-cart')} Open my cart</a></div></div>`}
+    <details class="fold cart-all"><summary>All ${steps.length} items</summary><ul class="lines">${steps.map((x) => `<li class="line cart-line ${x.state === 'in' ? 'checked' : ''}"><input type="checkbox" data-change="cart-mark" data-id="${esc(x.id)}" ${x.state === 'in' ? 'checked' : ''} aria-label="${esc(x.name)} is in my cart"><span class="what"><b>${esc(x.name)}</b><small>Add ${esc(x.amt)}${x.state === 'skip' ? ', skipped' : ''}</small></span>${go(x, 'small', 'Open')}</li>`).join('')}</ul></details>
+    <div class="row-actions"><button class="btn" data-act="cart-alexa">${icon('copy')} Copy for Alexa</button><button class="btn" data-act="cart-reset">${icon('rotate-ccw')} Start over</button></div>
+    <p class="hint">${at === 'amazon' ? 'Choose delivery or South Windsor pickup in Amazon first.' : 'The first time, sign in there with your Amazon account and choose delivery or South Windsor pickup.'} Use the same site for the whole order. To let Alexa do the adding, paste the copied list into the Alexa app; it picks the products, so check the cart.</p>
+  </div>`;
+  const open = document.querySelector('#sheet.open .cart-sheet');
+  if (!open) { sheet('Fill your Whole Foods cart', html, { tall: true, focus: false, onClose: () => S.render() }); return; }
+  const wasOpen = open.querySelector('.cart-all')?.open;
+  open.outerHTML = html;
+  const now = document.querySelector('#sheet .cart-sheet');
+  if (wasOpen) now.querySelector('.cart-all').open = true;
+}
+// The link opens the product by itself; then move on to the next item behind it.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-cart]');
+  if (!a) return;
+  const id = a.dataset.cart;
+  setTimeout(() => { const x = cartNow().find((y) => y.id === id); if (x) { setCart(id, 'in', x.amt); cartLast = id; drawCart(); } }, 400);
+});
+on('cart-undo', () => { const x = cartNow().find((y) => y.id === cartLast); if (x) setCart(x.id, 'skip', x.amt); cartLast = null; drawCart(); });
+on('cart-skip', (el) => { const x = cartNow().find((y) => y.id === el.dataset.id); if (x) setCart(x.id, 'skip', x.amt); cartLast = null; drawCart(); });
+on('cart-mark', (el) => { const x = cartNow().find((y) => y.id === el.dataset.id); if (x) setCart(x.id, el.checked ? 'in' : '', x.amt); cartLast = null; drawCart(); });
+on('cart-at', (el) => { S.state.settings.cartAt = el.dataset.at; save(); drawCart(); });
+on('cart-reset', () => { S.state.list.cart = {}; cartLast = null; save(); drawCart(); });
+on('cart-alexa', async () => {
+  const left = cartNow().filter((x) => x.state !== 'in');
+  if (!left.length) { toast('Everything is already in your cart.'); return; }
+  const txt = C.alexaText(left);
+  try { await navigator.clipboard.writeText(txt); toast(`Copied ${plural(left.length, 'item', 'items')}. Paste into the Alexa app.`); }
+  catch (e) { sheet('Copy for Alexa', `<textarea readonly rows="12">${esc(txt)}</textarea>`); }
 });
 
 on('copy-list', async (el) => {

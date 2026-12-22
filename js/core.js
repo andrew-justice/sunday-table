@@ -35,6 +35,7 @@ export function defaultState() {
       includeOptional: false,
       avoid: '',
       stores: { wfm: 'South Windsor', bigy: 'Tolland', costco: 'Costco' },
+      cartAt: 'wfm',
       theme: 'herb',
       kidName: '',
       prep: { day: 0, time: '14:00', remind: '20:00', dinner: '17:30', dinners: false },
@@ -45,7 +46,7 @@ export function defaultState() {
     spend: [],
     prepDone: {},
     pantry: { items: {}, staples: {} },
-    list: { extra: [], checked: {}, purchasedAt: null },
+    list: { extra: [], checked: {}, cart: {}, purchasedAt: null },
     usuals: [],
     storePref: {},
     prices: {},
@@ -829,7 +830,7 @@ export function effRid(slot, slots) {
 }
 export function buyText(l) {
   if (!l.buy) return '';
-  if (l.buy.unit === 'lb') return `${fmtQty(l.buy.qty)} lb`;
+  if (l.buy.unit === 'lb') return `${fmtQty(l.buy.qty + (l.extraQty || 0))} lb`;
   const n = l.buy.qty + (l.extraQty || 0);
   if (l.buy.label === 'each' && l.store !== 'costco') return `${n} ${n > 1 ? baseName(l.it) : singular(baseName(l.it))}`;
   return `${n} × ${l.buy.label}`;
@@ -876,21 +877,34 @@ export function findItemByName(name, ctx) {
   return bestS >= 1.5 ? best : null;
 }
 
-// ---------------- Amazon cart ----------------
+// ---------------- Whole Foods cart ----------------
+// Amazon's multi-item cart link (/gp/aws/cart/add.html) no longer takes Whole Foods groceries: it opens and adds nothing.
+// So the app walks through the list one product page at a time, with the amount to add.
 export const AMAZON_WFM = 'VUZHIFdob2xlIEZvb2Rz';
-export function amazonCartUrl(lines, state) {
-  const params = [];
-  let i = 1;
-  for (const l of lines) {
-    const asin = state.asinPref?.[l.key] || l.it.wfm?.asin;
-    if (!asin) continue;
-    const qty = l.buy.unit === 'lb' ? Math.max(1, Math.ceil(l.buy.qty)) : Math.round(l.buy.qty + (l.extraQty || 0));
-    params.push(`ASIN.${i}=${asin}&Quantity.${i}=${qty}`);
-    i++;
-  }
-  if (!params.length) return null;
-  return `https://www.amazon.com/gp/aws/cart/add.html?${params.join('&')}`;
+export const CART_URL = { wfm: 'https://www.wholefoodsmarket.com/cart', amazon: `https://www.amazon.com/cart/localmarket?almBrandId=${AMAZON_WFM}` };
+// The Whole Foods part of the list as steps. A step counts as done only while the amount added still matches the list.
+export function cartSteps(lines, ctx, state) {
+  const amazon = state.settings.cartAt === 'amazon';
+  const fresh = ctx.prices?.p && ctx.prices.fetched && Date.now() - Date.parse(ctx.prices.fetched) < 10 * 864e5;
+  return lines.filter((l) => !l.covered && l.buy && l.store === 'wfm').map((l) => {
+    const own = state.asinPref?.[l.key], asin = own || l.it.wfm?.asin || null;
+    const n = l.buy.qty + (l.extraQty || 0);
+    const amt = l.buy.unit === 'lb' ? `${fmtQty(n)} lb` : String(Math.max(1, Math.round(n)));
+    const id = lineId(l), saved = state.list.cart?.[id];
+    const search = wfmSearchUrl(l.it.name);
+    return {
+      id, key: l.key, asin, amt, search, name: (!own && l.it.wfm?.title) || l.it.name,
+      url: !asin ? search : amazon ? productUrl(asin) : wfmProductUrl(asin),
+      unsure: !!(asin && !own && fresh && !ctx.prices.p[asin]), // no South Windsor price in this week's check
+      state: saved && saved.amt === amt ? saved.s : '',
+      was: saved && saved.s === 'in' && saved.amt !== amt ? saved.amt : '',
+    };
+  });
 }
+export function alexaText(steps) {
+  return `Add these to my Whole Foods cart:\n${steps.map((s) => `${/lb$/.test(s.amt) ? s.amt : `${s.amt} x`} ${s.name}`).join('\n')}`;
+}
+export function wfmProductUrl(asin) { return `https://www.wholefoodsmarket.com/grocery/product/${String(asin).toLowerCase()}`; }
 export function productUrl(asin) { return `https://www.amazon.com/dp/${asin}?almBrandId=${AMAZON_WFM}&fpw=alm`; }
 export function wfmSearchUrl(q) { return `https://www.wholefoodsmarket.com/grocery/search?k=${encodeURIComponent(q)}`; }
 export function asinFromText(t) {

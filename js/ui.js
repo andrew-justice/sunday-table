@@ -26,7 +26,7 @@ export function loadState() {
   merged.spend = st.spend || [];
   merged.prepDone = st.prepDone || {};
   merged.pantry = { items: {}, staples: {}, ...(st.pantry || {}) };
-  merged.list = { extra: [], checked: {}, ...(st.list || {}) };
+  merged.list = { extra: [], checked: {}, cart: {}, ...(st.list || {}) };
   merged.sync = { ...d.sync, ...(st.sync || {}) };
   merged.ai = { ...d.ai, ...(st.ai || {}) };
   return merged;
