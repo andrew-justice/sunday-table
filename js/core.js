@@ -45,6 +45,7 @@ export function defaultState() {
     ratings: {},
     spend: [],
     prepDone: {},
+    review: null,
     pantry: { items: {}, staples: {} },
     list: { extra: [], checked: {}, cart: {}, purchasedAt: null },
     usuals: [],
@@ -529,37 +530,56 @@ export function applyLeftovers(slots, ctx, state) {
 }
 
 // ---------------- needs & list ----------------
+// Everything one planned meal takes at the week's servings. The list buys these amounts and cooking uses them up.
+function eachUse(sl, ctx, state, fn) {
+  const r = sl.rid && !sl.leftoverOf ? ctx.recipes.get(sl.rid) : null;
+  if (!r) return;
+  const f = (sl.servings + (sl.extra || 0)) / (r.serves || 4);
+  for (const ing of r.ing) {
+    if (ing.opt && !state.settings.includeOptional && !(sl.opts && sl.opts[ing.k])) continue;
+    const it = ctx.items.get(ing.k);
+    if (!it || it.free) continue;
+    fn(it, (ing.g ?? ing.q * (unitGrams(it, ing.u) || 0)) * f);
+  }
+}
 export function computeNeeds(slots, ctx, state) {
   const needs = new Map();
-  const incOpt = state.settings.includeOptional;
   for (const sl of slots) {
-    if (!sl.rid || sl.leftoverOf) continue;
-    const r = ctx.recipes.get(sl.rid);
-    if (!r) continue;
-    const f = (sl.servings + (sl.extra || 0)) / (r.serves || 4);
-    for (const ing of r.ing) {
-      if (ing.opt && !incOpt && !(sl.opts && sl.opts[ing.k])) continue;
-      const it = ctx.items.get(ing.k);
-      if (!it || it.free) continue;
-      const g = (ing.g ?? ing.q * (unitGrams(it, ing.u) || 0)) * f;
-      const n = needs.get(ing.k) || { g: 0, uses: [] };
-      n.g += g; n.uses.push({ slot: sl.id, rid: r.id, g });
-      needs.set(ing.k, n);
-    }
+    if (sl.cooked) continue; // already made: its food is used up, so there's nothing left to buy
+    eachUse(sl, ctx, state, (it, g) => {
+      const n = needs.get(it.key) || { g: 0, uses: [] };
+      n.g += g; n.uses.push({ slot: sl.id, rid: sl.rid, g });
+      needs.set(it.key, n);
+    });
   }
   return needs;
 }
 
+// Fresh food from an earlier week stops counting once it has under two good days left when the week starts.
+// Meat that freezes well is assumed to be in the freezer.
+export function pastBest(it, stock, startISO) {
+  if (!stock?.at || !(it.shelf <= 30) || (it.cat === 'meat' && !NO_FREEZE.has(it.key))) return false;
+  const ref = startISO ? parseISO(startISO).getTime() : Date.now();
+  return (ref - stock.at) / 864e5 + 2 > it.shelf;
+}
+// A shortfall this small isn't worth another pack. Buying rounds down by it, so the list has to forgive the same amount.
+function slackG(it, store) {
+  if (store === 'costco' && it.costco) return it.costco.g * 0.02;
+  if (it.sold === 'lb') return G.lb * 0.02;
+  return Math.max(1, (it.pack?.g || 1) * 0.06);
+}
+
 export function packsFor(item, store, gramsNeeded) {
+  const g = gramsNeeded - slackG(item, store);
   if (store === 'costco' && item.costco) {
-    return { qty: Math.max(1, Math.ceil(gramsNeeded / item.costco.g - 0.02)), unit: 'pack', label: item.costco.label, g: item.costco.g };
+    return { qty: Math.max(1, Math.ceil(g / item.costco.g)), unit: 'pack', label: item.costco.label, g: item.costco.g };
   }
   if (item.sold === 'lb') {
-    const lb = Math.max(0.5, Math.ceil(gramsNeeded / G.lb / 0.25 - 0.08) * 0.25);
+    const lb = Math.max(0.5, Math.ceil(g / G.lb / 0.25) * 0.25);
     return { qty: lb, unit: 'lb', label: `${fmtQty(lb)} lb`, g: lb * G.lb };
   }
   const pg = item.pack?.g || 1;
-  const qty = Math.max(1, Math.ceil(gramsNeeded / pg - 0.06));
+  const qty = Math.max(1, Math.ceil(g / pg));
   return { qty, unit: 'pack', label: item.pack?.label || 'each', g: qty * pg };
 }
 
@@ -572,10 +592,12 @@ export function buildList(slots, ctx, state) {
     const it = ctx.items.get(key);
     if (!it) continue;
     if (it.staple && pantry.staples?.[key] !== false) { staplesUsed.push({ key, g: n.g }); continue; }
-    const have = pantry.items?.[key]?.g || 0;
+    const stock = pantry.items?.[key];
+    const old = stock && pastBest(it, stock, state.week?.start) ? Math.max(1, Math.round((Date.now() - stock.at) / 864e5)) : 0;
+    const have = stock && !old ? stock.g : 0;
     const rem = n.g - have;
     const store = storeFor(it, state);
-    if (rem <= it.pack?.g * 0.02 || rem <= 1) {
+    if (rem <= 1 || (have > 0 && rem <= slackG(it, store))) {
       lines.push({ key, it, store, need: n.g, have, covered: true, uses: n.uses, cost: 0, budgetCost: 0 });
       continue;
     }
@@ -584,7 +606,7 @@ export function buildList(slots, ctx, state) {
     let budgetCost = c.cost;
     if (store === 'costco' && c.cost != null) budgetCost = c.cost * (rem / buy.g); // amortize bulk buys
     mealCost += budgetCost || 0;
-    lines.push({ key, it, store, need: n.g, have, rem, buy, cost: c.cost, budgetCost, est: c.est, proxy: c.proxy, deal: c.deal, uses: n.uses });
+    lines.push({ key, it, store, need: n.g, have, old, rem, buy, cost: c.cost, budgetCost, est: c.est, proxy: c.proxy, deal: c.deal, uses: n.uses });
   }
   // extras from quick-add & usuals
   let extraCost = 0;
@@ -637,11 +659,19 @@ export function recipeAppeal(r, ctx, state, rnd) {
   sc += Math.min(0.6, save / 4);
   // pantry use (perishables first)
   for (const ing of r.ing) {
-    const have = state.pantry?.items?.[ing.k]?.g;
-    if (have && have > 20) { const it = ctx.items.get(ing.k); sc += it && it.shelf <= 10 ? 0.12 : 0.04; }
+    const stock = state.pantry?.items?.[ing.k];
+    if (!stock || stock.g <= 20) continue;
+    const it = ctx.items.get(ing.k);
+    if (it && !pastBest(it, stock, state.week?.start)) sc += it.shelf <= 10 ? 0.12 : 0.04;
   }
   if (rnd) sc += (rnd() - 0.5) * 0.35;
   return sc;
+}
+
+// What the week costs in all: what's still on the list plus what already went from the list to the pantry or the table
+export function planCost(list, state) {
+  const all = state.settings.budgetScope === 'all', paid = state.week?.paid;
+  return list.mealCost + (all ? list.extraCost : 0) + (paid ? paid.meals + (all ? paid.extra : 0) : 0);
 }
 
 export function planObjective(slots, ctx, state, appeal) {
@@ -670,7 +700,7 @@ export function planObjective(slots, ctx, state, appeal) {
   const proteins = new Set(dinners.map((d) => ctx.recipes.get(d.rid)?.protein));
   score += proteins.size * 0.05;
   const list = buildList(slots, ctx, { ...state, list: { extra: s.budgetScope === 'all' ? state.list.extra : [] } });
-  const cost = list.mealCost + (s.budgetScope === 'all' ? list.extraCost : 0);
+  const cost = planCost(list, state);
   const over = cost - s.budget;
   score -= 0.15 * (cost / Math.max(1, s.budget));
   if (over > 0) score -= 2 + 0.5 * over;
@@ -681,6 +711,7 @@ export function generatePlan(state, ctx, opts = {}) {
   const seed = opts.seed ?? (Date.now() & 0xffffffff);
   const rnd = mulberry32(seed);
   const start = opts.start || isoDate(weekStartFor(new Date(), state.settings.weekStart));
+  state = { ...state, week: state.week?.start === start ? state.week : { start } };
   let slots = opts.keep ? opts.keep.map((x) => ({ ...x })) : makeSlots(state, start);
   const mode = state.settings.meals.lunch.mode;
   if (mode === 'mix') {
@@ -798,30 +829,63 @@ export function swapOptions(week, slotId, ctx, state, n = 6) {
 
 // ---------------- pantry updates ----------------
 export function stockFromList(state, list) {
-  const items = state.pantry.items;
+  const items = state.pantry.items, usual = new Set((state.usuals || []).map((u) => u.key)), added = new Set();
   for (const l of list.lines) {
     if (l.covered || !l.buy) continue;
     if (!state.list.checked?.[lineId(l)]) continue;
     if (l.it.staple) { state.pantry.staples[l.key] = true; continue; }
-    const g = l.buy.unit === 'lb' ? l.buy.qty * G.lb : l.buy.qty * (l.store === 'costco' && l.it.costco ? l.it.costco.g : l.it.pack.g);
-    const add = g + (l.extraQty ? l.extraQty * (l.it.pack?.g || 0) : 0);
-    const cur = items[l.key] || { g: 0 };
-    items[l.key] = { g: cur.g + add, at: Date.now() };
+    const per = l.buy.unit === 'lb' ? G.lb : l.store === 'costco' && l.it.costco ? l.it.costco.g : l.it.pack?.g || 0;
+    const cur = items[l.key];
+    // Usuals get used up every week and old fresh food is past its best, so a new one replaces those instead of piling up
+    const keep = cur && (added.has(l.key) || (!usual.has(l.key) && !pastBest(l.it, cur, state.week?.start))) ? cur.g : 0;
+    items[l.key] = { g: keep + (l.buy.qty + (l.extraQty || 0)) * per, at: Date.now() };
+    added.add(l.key);
   }
 }
-export function consumeRecipe(state, ctx, slot) {
-  const r = ctx.recipes.get(slot.rid);
-  if (!r) return;
-  const f = (slot.servings + (slot.extra || 0)) / (r.serves || 4);
-  for (const ing of r.ing) {
-    const it = ctx.items.get(ing.k);
-    if (!it || it.staple || it.free) continue;
-    const cur = state.pantry.items[ing.k];
-    if (!cur) continue;
-    const g = (ing.g ?? ing.q * (unitGrams(it, ing.u) || 0)) * f;
-    cur.g = Math.max(0, cur.g - g);
-    if (cur.g < 1) delete state.pantry.items[ing.k];
+// Cooking a meal takes what it used out of the pantry and remembers it, so it can be put back
+export function cookMeal(state, ctx, sl) {
+  if (sl.cooked) return;
+  const used = {};
+  eachUse(sl, ctx, state, (it, g) => {
+    const cur = it.staple ? null : state.pantry.items[it.key];
+    if (!cur) return;
+    const take = Math.min(cur.g, g);
+    used[it.key] = { g: (used[it.key]?.g || 0) + take, at: cur.at };
+    cur.g -= take;
+    if (cur.g < 1) delete state.pantry.items[it.key];
+  });
+  sl.cooked = true;
+  sl.used = used;
+}
+export function putBack(state, used) {
+  for (const [key, u] of Object.entries(used || {})) {
+    const cur = state.pantry.items[key];
+    if (cur) cur.g += u.g; else if (u.g >= 1) state.pantry.items[key] = { g: u.g, at: u.at };
   }
+}
+export function uncookMeal(state, sl) {
+  if (!sl.cooked) return;
+  putBack(state, sl.used);
+  sl.cooked = false;
+  delete sl.used;
+}
+// A different meal in the slot: the old one's rating and cooked mark don't carry over
+export function setMeal(state, sl, rid) {
+  uncookMeal(state, sl);
+  delete sl.rating;
+  sl.rid = rid;
+}
+// The week is over. Meals nobody marked are taken as made; the ones that took food are returned so it can be put back.
+export function closeWeek(state, ctx) {
+  const wk = state.week, assumed = [];
+  if (wk.status !== 'locked' && !wk.paid) return null; // never shopped for
+  applyLeftovers(wk.slots, ctx, state);
+  for (const sl of wk.slots) {
+    if (!sl.rid || sl.leftoverOf || sl.cooked) continue;
+    cookMeal(state, ctx, sl);
+    if (Object.keys(sl.used).length) assumed.push({ day: sl.day, meal: sl.meal, rid: sl.rid, used: sl.used });
+  }
+  return assumed.length ? { start: wk.start, meals: assumed } : null;
 }
 export function effRid(slot, slots) {
   if (!slot.leftoverOf) return slot.rid;
@@ -882,7 +946,7 @@ export function findItemByName(name, ctx) {
 // So the app walks through the list one product page at a time, with the amount to add.
 export const AMAZON_WFM = 'VUZHIFdob2xlIEZvb2Rz';
 export const CART_URL = { wfm: 'https://www.wholefoodsmarket.com/cart', amazon: `https://www.amazon.com/cart/localmarket?almBrandId=${AMAZON_WFM}` };
-// The Whole Foods part of the list as steps. A step counts as done only while the amount added still matches the list.
+// The Whole Foods part of the list as steps. A step counts as done only while the amount added still covers the list.
 export function cartSteps(lines, ctx, state) {
   const amazon = state.settings.cartAt === 'amazon';
   const fresh = ctx.prices?.p && ctx.prices.fetched && Date.now() - Date.parse(ctx.prices.fetched) < 10 * 864e5;
@@ -891,13 +955,14 @@ export function cartSteps(lines, ctx, state) {
     const n = l.buy.qty + (l.extraQty || 0);
     const amt = l.buy.unit === 'lb' ? `${fmtQty(n)} lb` : String(Math.max(1, Math.round(n)));
     const id = lineId(l), saved = state.list.cart?.[id];
+    const enough = saved && (saved.amt === amt || (saved.s === 'in' && saved.n >= n)); // the list can shrink as meals get cooked
     const search = wfmSearchUrl(l.it.name);
     return {
-      id, key: l.key, asin, amt, search, name: (!own && l.it.wfm?.title) || l.it.name,
+      id, key: l.key, asin, amt, n, search, name: (!own && l.it.wfm?.title) || l.it.name,
       url: !asin ? search : amazon ? productUrl(asin) : wfmProductUrl(asin),
       unsure: !!(asin && !own && fresh && !ctx.prices.p[asin]), // no South Windsor price in this week's check
-      state: saved && saved.amt === amt ? saved.s : '',
-      was: saved && saved.s === 'in' && saved.amt !== amt ? saved.amt : '',
+      state: enough ? saved.s : '',
+      was: saved && saved.s === 'in' && !enough ? saved.amt : '',
     };
   });
 }

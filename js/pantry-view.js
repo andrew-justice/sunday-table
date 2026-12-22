@@ -8,7 +8,8 @@ export function renderPantry() {
   const st = S.state, items = st.pantry.items;
   const keys = Object.keys(items).filter((k) => S.ctx.items.get(k));
   const now = Date.now();
-  const soon = keys.filter((k) => { const it = S.ctx.items.get(k); const age = (now - (items[k].at || now)) / 864e5; return it.shelf <= 10 && age >= it.shelf - 2; });
+  const old = oldKeys();
+  const soon = keys.filter((k) => { const it = S.ctx.items.get(k); const age = (now - (items[k].at || now)) / 864e5; return !old.includes(k) && it.shelf <= 10 && age >= it.shelf - 2; });
   let html = `<div class="page-head"><h1>Pantry</h1><div class="kicker">What's on hand comes off the shopping list automatically.</div></div>
     <div class="tool-row">
       <button class="btn" data-act="p-scan">${icon('scan-barcode')} Scan barcode</button>
@@ -18,8 +19,12 @@ export function renderPantry() {
   if (soon.length) {
     html += `<div class="banner warn">${icon('circle-alert')}<div><b>Use soon:</b> ${soon.map((k) => esc(S.ctx.items.get(k).name)).join(', ')}. The planner favors recipes that use these.</div></div>`;
   }
+  if (old.length) {
+    html += `<div class="banner">${icon('info')}<div><b>Probably past ${old.length === 1 ? 'its' : 'their'} best:</b> ${old.map((k) => esc(S.ctx.items.get(k).name)).join(', ')}. Your list doesn't count ${old.length === 1 ? 'it' : 'these'}. If one's still good, tap it and save the amount.
+      <div class="row-actions"><button class="btn small" data-act="p-clear-old">${icon('trash-2')} Clear ${old.length === 1 ? 'it' : 'them'} out</button></div></div></div>`;
+  }
   if (!keys.length) {
-    html += `<div class="empty"><h2>Nothing logged yet</h2><p>Scan or add what you have. Checked-off shopping items land here, and cooked meals take what they used.</p></div>`;
+    html += `<div class="empty"><h2>Nothing logged yet</h2><p>Scan or add what you have. Checked-off shopping items land here, and meals you rate or mark cooked take what they used.</p></div>`;
   } else {
     for (const [cat, label] of Object.entries(S.ctx.cats)) {
       const ks = keys.filter((k) => S.ctx.items.get(k).cat === cat).sort((a, b) => S.ctx.items.get(a).no - S.ctx.items.get(b).no);
@@ -42,6 +47,17 @@ export function renderPantry() {
 }
 
 on('staple', (el) => { S.state.pantry.staples[el.dataset.key] = el.checked; save(); });
+// Fresh food too old to count on, for the week that's planned (or from today, with no plan)
+function oldKeys() {
+  const items = S.state.pantry.items;
+  return Object.keys(items).filter((k) => S.ctx.items.get(k) && C.pastBest(S.ctx.items.get(k), items[k], S.state.week?.start));
+}
+on('p-clear-old', () => {
+  const ks = oldKeys(), was = Object.fromEntries(ks.map((k) => [k, S.state.pantry.items[k]]));
+  for (const k of ks) delete S.state.pantry.items[k];
+  commit();
+  toast(`Cleared ${ks.length} ${ks.length === 1 ? 'item' : 'items'}.`, { label: 'Undo', fn: () => { Object.assign(S.state.pantry.items, was); commit(); } });
+});
 on('p-del', (el) => { delete S.state.pantry.items[el.dataset.key]; commit(); });
 
 function amountSheet(it, title, startG, onSave) {
@@ -62,7 +78,12 @@ function stepFor(it) {
 }
 on('p-edit', (el) => {
   const it = S.ctx.items.get(el.dataset.key);
-  amountSheet(it, 'Update amount', S.state.pantry.items[it.key]?.g, (g) => { S.state.pantry.items[it.key] = { g, at: S.state.pantry.items[it.key]?.at || Date.now() }; commit(); });
+  amountSheet(it, 'Update amount', S.state.pantry.items[it.key]?.g, (g) => {
+    const cur = S.state.pantry.items[it.key];
+    // saving the amount of something old says it's still good, so it counts again
+    S.state.pantry.items[it.key] = { g, at: cur?.at && !oldKeys().includes(it.key) ? cur.at : Date.now() };
+    commit();
+  });
 });
 
 // add by search

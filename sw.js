@@ -1,10 +1,10 @@
 // Sunday Table service worker: works offline after the first visit.
-const VERSION = '2026-12-22.2';
+const VERSION = '2026-12-22.3';
 const CACHE = `sunday-table-${VERSION}`;
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/app.js', 'js/core.js', 'js/ui.js', 'js/icons.js', 'js/recipes-view.js', 'js/pantry-view.js', 'js/settings-view.js',
-  'js/sync.js', 'js/importer.js', 'js/ai.js', 'js/scanner.js', 'js/prep-view.js', 'js/receipts.js',
+  'js/sync.js', 'js/importer.js', 'js/ai.js', 'js/scanner.js', 'js/prep-view.js', 'js/receipts.js', 'js/timers.js',
   'data/catalog.json', 'data/recipes.json', 'data/deals.json',
   'fonts/zilla-slab-latin-500-normal.woff2', 'fonts/zilla-slab-latin-600-normal.woff2', 'fonts/zilla-slab-latin-700-normal.woff2',
   'fonts/atkinson-hyperlegible-next-latin-400-normal.woff2', 'fonts/atkinson-hyperlegible-next-latin-400-italic.woff2',

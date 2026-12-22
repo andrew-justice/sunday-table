@@ -1,8 +1,9 @@
 // Recipe library, recipe detail, cook mode, nutrition label
 import * as C from './core.js';
 import { S, esc, icon, on, $, toast, sheet, closeSheet, save, commit } from './ui.js';
-import { go, recipeHasDeal } from './app.js';
+import { go, recipeHasDeal, setMeal } from './app.js';
 import { openImport } from './importer.js';
+import { startTimer, paintTimers, stayAwake } from './timers.js';
 
 const lib = { q: '', f: new Set(), c: '' };
 
@@ -133,7 +134,7 @@ export function renderRecipe(id, params) {
     html += `<li class="${ing.opt ? 'opt' : ''}"><input type="checkbox" aria-label="Have ${esc(text)}"><div>${esc(text)}${ing.note ? `<div class="note">${esc(ing.note)}</div>` : ''}${ing.opt ? `<div class="note">Optional</div>` : ''}</div><span class="no">${it.no ? '#' + it.no : ''}</span></li>`;
   }
   html += `</ul></section><section class="section"><h2>Steps</h2><ol class="steps">`;
-  for (const s of r.steps) html += `<li><div>${timerize(esc(s))}</div></li>`;
+  r.steps.forEach((s, i) => { html += `<li><div>${timerize(esc(s), i + 1)}</div></li>`; });
   html += `</ol>${r.tip ? `<p class="tip"><b>Tip:</b> ${esc(r.tip)}</p>` : ''}</section>`;
   html += `<section class="section"><h2>Nutrition</h2>${nutritionLabel(nut, sv, n)}</section>`;
   if (st.role === 'planner') {
@@ -147,8 +148,8 @@ export function renderRecipe(id, params) {
   if (r.source) html += `<p class="hint">Source: ${esc(r.source)}</p>`;
   return html;
 }
-function timerize(s) {
-  return s.replace(/(\d+)(?:\s*(?:–|-|to)\s*(\d+))?\s*(minutes?|min)\b/g, (m, a, b) => `<button class="timer-chip" data-act="timer" data-min="${b || a}">${icon('timer')} ${m}</button>`);
+function timerize(s, step) {
+  return s.replace(/(\d+)(?:\s*(?:–|-|to)\s*(\d+))?\s*(minutes?|min)\b/g, (m, a, b) => `<button class="timer-chip" data-act="timer" data-min="${b || a}" data-step="${step}">${icon('timer')} ${m}</button>`);
 }
 on('back', () => { if (history.length > 1) history.back(); else go('#/week'); });
 on('serv', (el) => {
@@ -178,7 +179,7 @@ on('add-to-week', (el) => {
 });
 on('place', (el) => {
   const sl = S.state.week.slots.find((x) => x.id === el.dataset.slot);
-  sl.rid = el.dataset.id; sl.pinned = true; sl.useLeftover = false; sl.leftoverOf = null;
+  setMeal(sl, el.dataset.id); sl.pinned = true; sl.useLeftover = false; sl.leftoverOf = null;
   closeSheet(); commit();
   go('#/week');
 });
@@ -203,11 +204,11 @@ export function nutritionLabel(nut, sv, n) {
 
 // ---------------- cook mode ----------------
 let cook = null;
-on('cook', async (el) => {
+on('cook', (el) => {
   const r = findRecipe(el.dataset.id);
   if (!r) return;
-  cook = { r, i: 0, n: +el.dataset.n, timers: [], lock: null };
-  try { if ('wakeLock' in navigator) cook.lock = await navigator.wakeLock.request('screen'); } catch (e) { /* screen may still sleep */ }
+  cook = { r, i: 0 };
+  stayAwake('cook', true);
   drawCook();
 });
 function drawCook() {
@@ -216,30 +217,17 @@ function drawCook() {
   const { r, i } = cook;
   const last = i === r.steps.length - 1;
   el.innerHTML = `<div class="cook-top"><h2>${esc(r.name)}</h2><button class="icon-btn" data-act="cook-close" aria-label="Exit cooking mode">${icon('x')}</button></div>
-    <div class="timers">${cook.timers.map((t, k) => `<span class="timer ${t.left <= 0 ? 'done' : ''}">${icon('timer')} ${fmtT(t.left)} <button class="icon-btn" style="width:28px;height:28px" data-act="timer-del" data-k="${k}" aria-label="Clear timer">${icon('x')}</button></span>`).join('')}</div>
-    <div class="cook-step"><div class="n">Step ${i + 1} of ${r.steps.length}</div><p>${timerize(esc(r.steps[i]))}</p></div>
+    <div class="timers" id="cookTimers"></div>
+    <div class="cook-step"><div class="n">Step ${i + 1} of ${r.steps.length}</div><p>${timerize(esc(r.steps[i]), i + 1)}</p></div>
     <div class="cook-nav"><button class="btn" data-act="cook-prev" ${i === 0 ? 'disabled' : ''}>${icon('chevron-left')} Back</button><button class="btn primary" data-act="${last ? 'cook-close' : 'cook-next'}">${last ? 'Done' : 'Next'} ${last ? icon('check') : icon('chevron-right')}</button></div>`;
+  paintTimers();
 }
-function fmtT(s) { s = Math.max(0, Math.round(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; }
 on('cook-next', () => { cook.i = Math.min(cook.r.steps.length - 1, cook.i + 1); drawCook(); });
 on('cook-prev', () => { cook.i = Math.max(0, cook.i - 1); drawCook(); });
-on('cook-close', () => {
+on('cook-close', () => { // running timers carry on above the tabs
   document.getElementById('cook')?.remove();
-  if (cook?.lock) cook.lock.release().catch(() => {});
-  cook?.timers.forEach((t) => clearInterval(t.h));
   cook = null;
+  stayAwake('cook', false);
+  paintTimers();
 });
-on('timer', (el) => {
-  const min = +el.dataset.min;
-  const t = { left: min * 60, h: null };
-  t.h = setInterval(() => {
-    t.left -= 1;
-    if (t.left === 0) { try { navigator.vibrate?.([300, 120, 300]); } catch (e) {} toast(`Timer done (${min} min).`); }
-    if (document.getElementById('cook')) drawCook();
-    if (t.left < -600) clearInterval(t.h);
-  }, 1000);
-  if (cook) { cook.timers.push(t); drawCook(); }
-  else { cook = { r: findRecipe(S.route.id), i: 0, n: 4, timers: [t], lock: null }; drawCook(); }
-  toast(`${min}-minute timer started.`);
-});
-on('timer-del', (el) => { const t = cook.timers.splice(+el.dataset.k, 1)[0]; if (t) clearInterval(t.h); drawCook(); });
+on('timer', (el) => startTimer(+el.dataset.min, +el.dataset.step || null, (cook ? cook.r : findRecipe(S.route.id))?.name || ''));

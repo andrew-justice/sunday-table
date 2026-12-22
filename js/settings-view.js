@@ -5,6 +5,7 @@ import { go, publishNow } from './app.js';
 import { openImport } from './importer.js';
 import * as Sync from './sync.js';
 import { testAI } from './ai.js';
+import { trySound } from './timers.js';
 
 export const THEMES = [
   ['herb', 'Basil', ['#EDF1E8', '#2D6942', '#8A5C00']],
@@ -72,6 +73,10 @@ export function renderSettings() {
       <label class="switch"><span class="lbl">Prep starts at</span><input type="time" data-change="set-prep" data-path="time" value="${esc(P.time)}" style="width:auto"></label>
       <label class="switch"><span class="lbl">Night-before reminders at<small>Thawing and anything best done the night before</small></span><input type="time" data-change="set-prep" data-path="remind" value="${esc(P.remind)}" style="width:auto"></label>
       <label class="switch"><span class="lbl">Dinner is ready at<small>For the optional start-dinner alerts</small></span><input type="time" data-change="set-prep" data-path="dinner" value="${esc(P.dinner)}" style="width:auto"></label>
+    </div></section>`;
+  html += `<section class="set-group"><h2>Cooking timers</h2><div class="panel" style="padding-bottom:12px">
+      <p class="small" style="margin-top:12px">Tap any time in a recipe to start one. It keeps the screen on and rings for up to two minutes, or until you stop it. Sunday Table has to be on screen to ring; if you leave, the count carries on and shows when you come back.</p>
+      <div class="row-actions"><button class="btn" data-act="timer-sound">${icon('bell')} Play the timer sound</button></div>
     </div></section>`;
   html += `<section class="set-group"><h2>Theme</h2><div class="themes">${THEMES.map(([k, l, c]) => `<button class="theme-sw" data-act="theme" data-v="${k}" aria-pressed="${s.theme === k}"><span class="dots">${c.map((x) => `<i style="background:${x}"></i>`).join('')}</span><b>${l}</b></button>`).join('')}</div></section>`;
   html += `<section class="set-group" id="set-share"><h2>Family sharing</h2><div class="panel" style="padding-bottom:12px">`;
@@ -154,6 +159,7 @@ on('season', (el) => {
   changed();
   if (notes.length) toast(`${s.season[0].toUpperCase() + s.season.slice(1)}: ${notes.join(', ')}.`);
 });
+on('timer-sound', () => trySound());
 on('theme', (el) => { S.state.settings.theme = el.dataset.v; applyTheme(el.dataset.v); commit(); });
 on('sync-text', (el) => { S.state.sync[el.dataset.path] = el.value.trim(); save(); S.render(); });
 on('ai-text', (el) => { S.state.ai[el.dataset.path] = el.value.trim(); save(); S.render(); });
