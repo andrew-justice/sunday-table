@@ -19,7 +19,7 @@ ing:
 - 12 oz kielbasa | sliced into 1/2-inch coins
 - 1 lb baby_potato | quartered
 - 1 yellow_onion | sliced
-- 14 oz coleslaw_mix | or half a head of green cabbage, thinly sliced
+- 6 cup green_cabbage | thinly sliced, about 1/3 of a head
 - 1 tbsp olive_oil
 - 2 tbsp butter
 - 1 cup chicken_broth
@@ -32,7 +32,7 @@ steps:
 1. Heat the oil in a large, deep skillet (12-inch) over medium-high. Add the kielbasa and cook 4–5 minutes, turning once, until browned on both sides. Move to a plate, leaving the fat in the pan.
 2. Add the potatoes cut-side down with 1/4 teaspoon salt and cook 4 minutes without stirring until golden underneath. Add the onion and cook 2 minutes more.
 3. Pour in the broth, cover and simmer over medium 8–10 minutes until the potatoes are tender when pierced with a knife.
-4. Uncover, add the butter, coleslaw mix, paprika and remaining salt. Toss with tongs and cook 4–5 minutes, stirring often, until the cabbage is wilted and most of the liquid has cooked off.
+4. Uncover, add the butter, cabbage, paprika and remaining salt. Toss with tongs and cook 5–6 minutes, stirring often, until the cabbage is wilted and most of the liquid has cooked off.
 5. Stir in the mustard and vinegar, return the kielbasa and cook 1–2 minutes until hot. Season with the pepper and serve.
 tip: Kielbasa is fully cooked, so you're only browning it for flavor. Any smoked sausage works, including chicken or turkey.
 
@@ -51,11 +51,11 @@ spice: 0
 kid: 2
 leftovers: yes
 set: winter-2026
-desc: All the flavor of an egg roll stir-fried in one pan: ground pork, crunchy cabbage, ginger and garlic over rice.
-toddler: Skip the sriracha on hers and give the cabbage an extra minute so it's soft.
+desc: All the flavor of an egg roll stir-fried in one pan: ground pork, crunchy slaw vegetables, ginger and garlic over rice.
+toddler: Skip the sriracha on hers and give the vegetables an extra minute so they're soft.
 ing:
 - 1 lb ground_pork
-- 14 oz coleslaw_mix
+- 12 oz coleslaw_mix
 - 4 green_onion | sliced, whites and greens separated
 - 3 clove garlic | minced
 - 1 tbsp ginger | grated
@@ -70,7 +70,7 @@ steps:
 1. Heat the rice according to the package.
 2. Cook the pork in a large skillet over medium-high 6–7 minutes, breaking it up, until browned with no pink left (160°F). Spoon off all but about 1 tablespoon of fat.
 3. Add the garlic, ginger and green onion whites and stir 30 seconds until fragrant.
-4. Add the coleslaw mix and stir-fry 3–4 minutes until wilted but still a little crisp.
+4. Add the slaw mix and stir-fry 3–4 minutes until wilted but still a little crisp.
 5. Stir in the soy sauce, vinegar, brown sugar and sesame oil and toss 1 minute. Serve over rice with the green onion tops, sesame seeds and sriracha for the grown-ups.
 tip: Leftovers make a good packed lunch; they reheat in about 2 minutes in the microwave.
 ahead: 4 | Whisk the sauce (soy sauce, vinegar, brown sugar, sesame oil) in a jar
@@ -259,7 +259,8 @@ desc: A fragrant ginger-garlic beef broth with silky noodles, paper-thin steak, 
 toddler: Cut her noodles short with kitchen scissors and the beef into tiny pieces, and let the broth cool. Skip the jalapeño and sriracha.
 ing:
 - 1 lb flank_steak
-- 8 cup beef_broth
+- 4 cup beef_broth
+- 4 cup chicken_broth
 - 3 tbsp ginger | thinly sliced into coins
 - 3 clove garlic | smashed
 - 2 tbsp soy_sauce
@@ -273,7 +274,7 @@ ing:
 - ? 1 tbsp sriracha
 steps:
 1. Put the steak in the freezer for 10 minutes to firm up so it's easier to slice thin.
-2. Bring the broth, ginger, garlic, soy sauce and brown sugar to a boil in a large covered pot, then simmer 10 minutes to infuse.
+2. Bring both broths, the ginger, garlic, soy sauce and brown sugar to a boil in a large covered pot, then simmer 10 minutes to infuse.
 3. Meanwhile, cook the noodles in a separate pot of boiling water per the package; drain, rinse and divide among 4 bowls. Slice the steak as thin as you can across the grain.
 4. Fish out the ginger and garlic. Add the spinach to the simmering broth for 30 seconds, then drop in the beef and turn off the heat; it cooks in about a minute.
 5. Ladle the broth, beef and spinach over the noodles. Top with green onions, cilantro, jalapeño and lime wedges, with sriracha at the table.
@@ -460,7 +461,7 @@ set: winter-2026
 desc: Smoky sausage, shrimp and rice simmered with onion, celery and pepper in one pan.
 toddler: Mild as written. Chop her shrimp and cut the sausage into small pieces.
 ing:
-- 12 oz kielbasa | sliced into coins (or andouille)
+- 8 oz kielbasa | sliced into coins (or andouille)
 - 1 lb shrimp | peeled, deveined and thawed
 - 1 tbsp olive_oil
 - 1 yellow_onion | diced
@@ -474,12 +475,11 @@ ing:
 - 1 cup rice_white | uncooked
 - 1 can diced_tomato
 - 2 cup chicken_broth
-- 1/2 tsp salt
 - ? 2 green_onion | sliced
 steps:
 1. Heat the oil in a large, deep skillet with a lid over medium-high. Add the sausage, onion, celery and pepper and cook 5 minutes, stirring now and then, until the vegetables soften and the sausage browns at the edges.
 2. Stir in the garlic, smoked paprika, thyme, oregano and pepper flakes for 30 seconds, then the rice to coat it.
-3. Add the tomatoes with their juice, the broth and the salt. Bring to a boil, cover and simmer over low 15 minutes without stirring.
+3. Add the tomatoes with their juice and the broth. Bring to a boil, cover and simmer over low 15 minutes without stirring.
 4. Scatter the shrimp over the rice, cover and cook 4–5 minutes until the shrimp are pink and opaque and the rice is tender. If the rice is still firm, add 1/4 cup water and cook 2 minutes more.
 5. Fluff gently, top with green onions and serve.
 tip: For more heat, pass hot sauce at the table so the toddler's portion stays mild.
@@ -923,7 +923,7 @@ steps:
 1. Heat the oil in a large skillet over medium-high. Cook the turkey 5–6 minutes, breaking it up, until no longer pink.
 2. Add the onion and pepper and cook 4 minutes until soft, then the garlic and chili powder for 30 seconds.
 3. Stir in the tomato sauce, ketchup, Worcestershire, brown sugar, mustard and salt. Simmer 5–6 minutes until thick enough to mound on a spoon.
-4. Meanwhile, toss the coleslaw mix with the mayo, vinegar and a pinch of salt, and toast the buns.
+4. Meanwhile, toss the slaw mix with the mayo, vinegar and a pinch of salt, and toast the buns.
 5. Pile the turkey onto the buns and serve with the slaw.
 tip: Leftover filling is great over a baked potato or pasta.
 ahead: 4 | Mix the sauce (tomato sauce, ketchup, Worcestershire, brown sugar, mustard) in a jar

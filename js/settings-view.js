@@ -104,7 +104,7 @@ export function renderSettings() {
   } else {
     html += `<div class="row-actions"><button class="btn" data-act="switch-role">${icon('users')} Switch to planner mode</button></div>`;
   }
-  html += `<p class="hint" style="margin:26px 0 8px">Sunday Table for Andrew and Megan. Nutrition from USDA FoodData Central (SR Legacy). Prices and sales from Whole Foods Market South Windsor; Big Y and Costco prices are estimates until you enter them. Icons by Lucide.</p>`;
+  html += `<p class="hint" style="margin:26px 0 8px">Sunday Table for Andrew and Megan. Nutrition from USDA FoodData Central (SR Legacy) and Whole Foods product labels. Prices and sales from Whole Foods Market South Windsor; Big Y and Costco prices are estimates until you enter them. Icons by Lucide.</p>`;
   return html;
 }
 

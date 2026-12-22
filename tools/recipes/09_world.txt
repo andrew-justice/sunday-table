@@ -198,7 +198,6 @@ ing:
 - 1/4 tsp red_pepper_flakes
 - 1 can diced_tomato
 - 1 tsp oregano
-- 1/2 tsp salt
 - 1 1/4 lb shrimp | peeled, deveined and thawed
 - 3/4 cup feta | crumbled
 - 1/4 cup parsley | chopped
@@ -206,7 +205,7 @@ ing:
 steps:
 1. Cook the orzo in boiling salted water 8–9 minutes, then drain and toss with a drizzle of oil.
 2. Heat the oil in a large skillet over medium and cook the onion 4 minutes. Add the garlic and pepper flakes and cook 1 minute.
-3. Add the tomatoes, oregano and salt and simmer 6–8 minutes until slightly thickened.
+3. Add the tomatoes and oregano and simmer 6–8 minutes until slightly thickened.
 4. Nestle the shrimp into the sauce, scatter the feta over, cover and simmer 4–5 minutes until the shrimp are pink and the feta softens.
 5. Sprinkle with parsley and serve over the orzo with lemon wedges.
 tip: Crusty bread is great for soaking up the extra sauce.
@@ -266,7 +265,7 @@ spice: 1
 kid: 2
 leftovers: yes
 set: world-2026
-desc: Shredded chicken simmered in a smoky chipotle-tomato sauce with onions, piled into warm tortillas with cabbage, avocado, cilantro and sour cream.
+desc: Shredded chicken simmered in a smoky chipotle-tomato sauce with onions, piled into warm tortillas with crunchy slaw mix, avocado, cilantro and sour cream.
 toddler: Mix some of her shredded chicken with sour cream to soften the chipotle's smoky heat.
 ing:
 - 1 tbsp vegetable_oil
@@ -291,7 +290,7 @@ steps:
 2. Add the tomato sauce, broth, brown sugar and salt and bring to a simmer.
 3. Add the chicken, cover and simmer 15 minutes, turning once, until 175°F.
 4. Shred the chicken with two forks right in the pan and simmer uncovered 2–3 minutes until saucy but not soupy.
-5. Warm the tortillas and fill with the tinga, cabbage, avocado, cilantro and sour cream, with lime wedges.
+5. Warm the tortillas and fill with the tinga, slaw mix, avocado, cilantro and sour cream, with lime wedges.
 tip: Tinga is even better the next day and freezes well.
 ahead: 3 | Make the tinga (steps 1–4) and refrigerate; reheat while the tortillas warm
 
@@ -513,9 +512,10 @@ ing:
 - 1/2 yellow_onion | finely chopped
 - 2 clove garlic | minced
 - 1 can tomato_sauce
-- 3 cup chicken_broth
+- 4 cup chicken_broth
 - 1/2 tsp cumin
 - 1/2 tsp oregano
+- 1/2 tsp salt
 - 1 zucchini | diced
 - 2 cup chicken_rotisserie | shredded
 - 1 avocado | diced
@@ -525,8 +525,8 @@ ing:
 steps:
 1. Heat the oil in a pot over medium and toast the broken noodles, stirring constantly, 3–4 minutes until deep golden.
 2. Add the onion and garlic and cook 2 minutes.
-3. Add the tomato sauce, broth, 2 cups water, cumin and oregano. Bring to a boil and simmer 6–8 minutes until the noodles are tender, adding the zucchini for the last 4 minutes.
-4. Stir in the chicken and heat through 2 minutes. Taste and add salt if needed.
+3. Add the tomato sauce, broth, 1 cup water, cumin, oregano and salt. Bring to a boil and simmer 6–8 minutes until the noodles are tender, adding the zucchini for the last 4 minutes.
+4. Stir in the chicken and heat through 2 minutes. Taste and add a pinch more salt if needed.
 5. Serve topped with avocado, cheese, cilantro and a squeeze of lime.
 tip: Toasting the noodles first gives the soup its nutty flavor; keep stirring so they brown evenly.
 
@@ -594,17 +594,17 @@ ing:
 - 1 tsp italian_seasoning
 - 1/4 tsp red_pepper_flakes
 - 2 tbsp tomato_paste
-- 3 cup vegetable_broth
+- 4 cup vegetable_broth
 - 2 can cannellini_beans | drained and rinsed
 - 6 oz pasta_short | ditalini or small shells
 - 3 cup baby_spinach
-- 1/4 tsp salt
+- 1/2 tsp salt
 - 1/4 tsp black_pepper
 - 1/2 cup parmesan | grated
 steps:
 1. Heat the oil in a pot over medium (with the bacon, if using) and cook the onion, carrot and celery 6 minutes.
 2. Add the garlic, Italian seasoning, pepper flakes and tomato paste and cook 1 minute.
-3. Add the broth, 3 cups water and the beans. Mash about a third of the beans against the side of the pot and bring to a boil.
+3. Add the broth, 2 cups water and the beans. Mash about a third of the beans against the side of the pot and bring to a boil.
 4. Add the pasta and simmer 9–10 minutes, stirring often, until tender and the soup is thick. Stir in the spinach to wilt.
 5. Season with the salt and pepper and serve topped with parmesan and a drizzle of oil.
 tip: The pasta keeps absorbing liquid; thin leftovers with broth or water.
@@ -631,7 +631,7 @@ ing:
 - 1/2 cup olive_oil
 - 6 clove garlic | 5 thinly sliced, 1 halved
 - 2 tomato | halved
-- 3/4 tsp salt
+- 1/4 tsp salt
 - 1 1/4 lb shrimp | peeled, deveined and thawed
 - 1/4 tsp red_pepper_flakes
 - 1 tsp smoked_paprika
@@ -642,7 +642,7 @@ ing:
 steps:
 1. Heat the oven to 425°F. Brush the cut bread with 1 tablespoon oil and toast 6–8 minutes until crisp.
 2. Rub the warm toast with the cut garlic clove, then with the cut sides of the tomatoes, squeezing so the pulp soaks in. Sprinkle with a little salt.
-3. Pat the shrimp dry and season with 1/4 teaspoon salt. Warm 1/3 cup oil with the sliced garlic and pepper flakes in a large skillet over medium-low 3–4 minutes until the garlic is pale golden.
+3. Pat the shrimp dry. Warm 1/3 cup oil with the sliced garlic and pepper flakes in a large skillet over medium-low 3–4 minutes until the garlic is pale golden.
 4. Raise the heat to medium-high, add the shrimp in one layer with the paprika and cook 1–2 minutes per side until pink. Off the heat, add the lemon juice and parsley.
 5. Toss the greens with the vinegar, the remaining oil and salt. Serve the shrimp in its garlicky oil with the tomato bread and salad.
 tip: Don't let the garlic brown; pale gold is sweet, dark brown turns bitter.

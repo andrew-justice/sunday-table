@@ -1,0 +1,472 @@
+=== Spaghetti and Meatballs
+id: spaghetti-and-meatballs
+serving: about 2 cups spaghetti and sauce with 4 meatballs
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop, broiler
+method: pasta
+season: all
+cuisine: Italian-American
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Tender parmesan meatballs browned under the broiler and simmered in a quick garlicky tomato sauce, piled on spaghetti.
+toddler: Quarter her meatballs and cut the spaghetti short.
+ing:
+- 1/2 cup panko
+- 1/4 cup milk
+- 1 egg
+- 1/2 cup parmesan | grated
+- 1/4 cup parsley | chopped
+- 3 clove garlic | minced
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 lb ground_beef
+- 2 tbsp olive_oil
+- 1/2 yellow_onion | finely diced
+- 1 can crushed_tomato
+- 1 tsp oregano
+- 12 oz spaghetti
+- ? 1/4 cup basil | torn
+steps:
+1. Heat the broiler with a rack about 6 inches away and put a pot of salted water on to boil. Line a sheet pan with foil and oil it lightly.
+2. Stir the panko and milk together and let it sit 1 minute. Mix in the egg, half the parmesan, the parsley, 1 clove garlic, 1/2 teaspoon salt and the pepper, then the beef. Roll into 16 meatballs.
+3. Broil the meatballs 8–10 minutes, turning once, until browned. They finish cooking in the sauce.
+4. Meanwhile, heat the oil in a large skillet over medium and cook the onion 4 minutes. Add the remaining garlic for 30 seconds, then the tomatoes, oregano and remaining salt, and simmer 8 minutes. Add the meatballs and simmer 5 minutes more until they reach 160°F.
+5. Cook and drain the spaghetti. Toss it with some of the sauce and top with the meatballs, the rest of the sauce, the remaining parmesan and the basil.
+tip: The soaked panko is what keeps the meatballs tender; don't skip the minute of sitting.
+ahead: 1 | Mix and roll the meatballs (step 2); cover and refrigerate
+
+=== Mushroom Risotto with Peas
+id: mushroom-risotto
+meal: dinner
+time: 30
+active: 30
+serves: 4
+equip: stovetop
+method: one-pot
+season: fall, winter, spring
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Creamy, slowly stirred arborio rice with golden mushrooms, sweet peas, parmesan and a little lemon.
+toddler: Soft and creamy; chop her mushrooms small.
+ing:
+- 5 cup vegetable_broth
+- 3 tbsp butter
+- 2 tbsp olive_oil
+- 12 oz mushroom | sliced
+- 1 tsp thyme
+- 1 tsp salt
+- 2 shallot | minced
+- 2 clove garlic | minced
+- 1 1/2 cup arborio_rice
+- 1 cup peas_frozen
+- 3/4 cup parmesan | grated
+- 1 lemon | zested, then half juiced
+- 1/4 tsp black_pepper
+steps:
+1. Warm the broth in a saucepan or the microwave. In a skillet, cook the mushrooms in 1 tablespoon oil and 1 tablespoon butter over medium-high 7–8 minutes until deep golden, then season with the thyme and 1/4 teaspoon salt.
+2. At the same time, heat the remaining oil in a wide pot over medium. Cook the shallots 2 minutes, add the garlic and rice and stir 1–2 minutes until the rice looks glassy at the edges.
+3. Add a ladle or two of warm broth and the remaining salt. Stir often, adding more broth each time it's nearly absorbed, 18–20 minutes, until the rice is creamy and just tender.
+4. Stir in the peas and most of the mushrooms for the last 2 minutes.
+5. Off the heat, stir in the remaining butter, the parmesan, lemon zest and juice and the pepper. Loosen with a splash of broth and serve right away, topped with the rest of the mushrooms.
+tip: Risotto should spread a little on the plate; if it holds a stiff mound, stir in more broth.
+
+=== Skillet Eggplant Parmesan
+id: skillet-eggplant-parmesan
+serving: about 3 eggplant slices with sauce over 1 cup spaghetti
+meal: dinner
+time: 30
+active: 30
+serves: 4
+equip: stovetop, broiler
+method: skillet
+season: summer, fall
+cuisine: Italian-American
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Crisp, panko-crusted eggplant layered with marinara and mozzarella and finished under the broiler, over spaghetti.
+toddler: Peel her eggplant slices and cut everything small.
+ing:
+- 8 oz spaghetti
+- 1 1/4 lb eggplant | sliced into 1/2-inch rounds
+- 2 egg | beaten
+- 1 cup panko
+- 1/3 cup parmesan | grated
+- 1 tsp italian_seasoning
+- 1/2 tsp salt
+- 1/3 cup olive_oil
+- 1 1/2 cup marinara
+- 1 1/4 cup mozzarella_shredded
+- 1/4 cup basil | torn
+steps:
+1. Cook the spaghetti in boiling salted water and drain.
+2. Mix the panko, parmesan, Italian seasoning and 1/4 teaspoon salt on a plate. Season the eggplant with the remaining salt, dip each slice in the egg, then press it into the crumbs.
+3. Heat half the oil in a large ovenproof skillet over medium-high. Fry the eggplant in two batches, about 3 minutes per side, until deep golden and tender, adding the rest of the oil for the second batch. Drain on paper towels.
+4. Heat the broiler. Wipe out the skillet, spread in half the marinara, lay in the eggplant, overlapping, and top with the remaining marinara and the mozzarella. Simmer 2 minutes, then broil 2–3 minutes until bubbling and browned.
+5. Scatter with the basil and serve over the spaghetti.
+tip: Slice evenly at 1/2 inch; thicker slices brown before the middle turns creamy.
+
+=== Chicken Milanese with Tomato Salad
+id: chicken-milanese
+serving: 1 cutlet plus about 2 cups salad
+meal: dinner
+time: 25
+active: 25
+serves: 4
+equip: stovetop
+method: skillet, salad
+season: all
+cuisine: Italian
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Thin, crackly parmesan-crusted chicken cutlets under a bright pile of dressed greens and tomatoes, with plenty of lemon.
+toddler: Cut her cutlet into strips; leave the salad on the side.
+ing:
+- 1 1/2 lb chicken_breast | 2 large breasts
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1/3 cup flour
+- 2 egg | beaten
+- 1 cup panko
+- 1/2 cup parmesan | grated
+- 6 tbsp olive_oil | 5 for frying, 1 for the salad
+- 5 cup mixed_greens
+- 1 1/2 cup cherry_tomato | halved
+- 1 tbsp balsamic
+- 1 lemon | cut into wedges
+steps:
+1. Slice each breast in half horizontally and pound to an even 1/2 inch. Season with 3/4 teaspoon salt and the pepper.
+2. Set up three plates: flour, eggs, and the panko mixed with the parmesan. Coat each cutlet in flour, then egg, then crumbs, pressing so they stick.
+3. Heat half the frying oil in a large skillet over medium-high until a crumb sizzles. Cook 2 cutlets 3–4 minutes per side until deep golden and 165°F. Repeat with the rest of the frying oil and cutlets.
+4. Toss the greens and tomatoes with the balsamic, remaining oil and remaining salt.
+5. Serve the cutlets topped with the salad, with lemon wedges to squeeze over.
+tip: Let the cutlets rest on a rack, not a plate, so the bottoms stay crisp.
+ahead: 1 | Bread the cutlets (steps 1–2) and refrigerate them uncovered on a rack
+
+=== Pasta all'Amatriciana
+id: pasta-amatriciana
+meal: dinner
+time: 25
+active: 15
+serves: 4
+equip: stovetop
+method: pasta
+season: all
+cuisine: Italian
+protein: pork
+spice: 1
+kid: 2
+leftovers: yes
+set: classics-2026
+desc: One of Rome's great pastas: crisp bacon, tomato and a little chili clinging to spaghetti with sharp cheese, plus a simple green salad.
+toddler: Toss her pasta with tomato sauce before the pepper flakes go in, and cut it short.
+ing:
+- 12 oz spaghetti | or bucatini
+- 6 slice bacon | or pancetta, cut into strips
+- 1/2 yellow_onion | thinly sliced
+- 2 clove garlic | sliced
+- 1/4 tsp red_pepper_flakes
+- 1 can crushed_tomato
+- 1/4 tsp salt
+- 3/4 cup parmesan | or pecorino, grated
+- 4 cup mixed_greens
+- 1 tbsp olive_oil
+- 1 tsp red_wine_vinegar
+steps:
+1. Put a pot of salted water on to boil. Cook the bacon in a large skillet over medium 6–8 minutes until crisp, then lift it out, leaving about 2 tablespoons of fat.
+2. Cook the onion in the fat 4 minutes until soft. Add the garlic and pepper flakes for 30 seconds.
+3. Add the tomatoes and salt and simmer 10 minutes until slightly thick.
+4. Cook the spaghetti until just shy of tender. Save 1 cup of the water, drain, and finish the pasta in the sauce 1–2 minutes with a splash of the water until glossy.
+5. Off the heat, toss in the bacon and most of the cheese. Toss the greens with the oil and vinegar, and serve with the pasta and the remaining cheese.
+tip: Finishing the pasta in the sauce is what makes it cling instead of slide off.
+
+=== Puglian Pasta with Sausage and Broccoli
+id: sausage-broccoli-pasta
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: pasta
+season: all
+cuisine: Italian
+protein: pork
+spice: 1
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: A Puglian classic: crumbled Italian sausage and soft, garlicky broccoli tossed with short pasta and parmesan.
+toddler: The broccoli cooks until soft, so it's easy for her; crumble the sausage fine.
+ing:
+- 12 oz pasta_short | orecchiette if you find it
+- 1 head broccoli | cut into small florets, stem peeled and diced
+- 2 tbsp olive_oil
+- 12 oz italian_sausage | casings removed
+- 4 clove garlic | sliced
+- 1/4 tsp red_pepper_flakes
+- 1/2 cup parmesan | grated
+- 1/2 lemon | juiced
+- 1/4 tsp salt
+steps:
+1. Cook the pasta in boiling salted water, adding the broccoli for the last 4 minutes. Save 1 1/2 cups of the water, then drain.
+2. Meanwhile, heat 1 tablespoon oil in a large skillet over medium-high. Brown the sausage 6–7 minutes, breaking it into small crumbles, until cooked through.
+3. Lower the heat to medium, add the remaining oil, the garlic and pepper flakes and cook 1 minute.
+4. Add the pasta, broccoli and 3/4 cup of the water. Toss 2 minutes, crushing some of the broccoli so it coats the pasta.
+5. Off the heat, stir in the parmesan, lemon juice and salt, loosening with more water if needed.
+tip: Really soft broccoli is right here; it breaks down into the sauce.
+
+=== Chicken Cacciatore with Polenta
+id: chicken-cacciatore
+serving: about 1 1/4 cups stew over 1 cup polenta
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: one-pot
+season: fall, winter
+cuisine: Italian
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Hunter-style chicken braised with peppers, mushrooms, tomatoes and olives, spooned over soft parmesan polenta.
+toddler: Soft polenta with finely chopped chicken and sauce is ideal; leave out the olives or chop them small.
+ing:
+- 3/4 tsp salt
+- 1 cup polenta
+- 1 1/2 lb chicken_thigh | boneless, skinless, cut into large chunks
+- 1/2 tsp black_pepper
+- 2 tbsp olive_oil
+- 1 yellow_onion | sliced
+- 1 bell_pepper | sliced
+- 8 oz mushroom | quartered
+- 3 clove garlic | minced
+- 1 tsp italian_seasoning
+- 2 tbsp tomato_paste
+- 1 can diced_tomato
+- 1/2 cup chicken_broth
+- 1 tbsp balsamic
+- 1/4 cup kalamata_olives | halved
+- 1 tbsp butter
+- 1/2 cup parmesan | grated
+- ? 1/4 cup basil | torn
+steps:
+1. Bring 4 cups water and 1/4 teaspoon salt to a simmer in a saucepan. Whisk in the polenta, turn the heat to low and cook 18–20 minutes, whisking often, until thick and soft.
+2. Meanwhile, season the chicken with the remaining salt and the pepper. Brown it in the oil in a large, deep skillet over medium-high 5 minutes, then move to a plate.
+3. Cook the onion, bell pepper and mushrooms in the same skillet 5–6 minutes. Add the garlic, Italian seasoning and tomato paste for 1 minute.
+4. Stir in the tomatoes, broth and balsamic, return the chicken and simmer 10 minutes until it reaches 175°F and the sauce is thick. Stir in the olives.
+5. Stir the butter and parmesan into the polenta. Serve the chicken over it, topped with basil.
+tip: Whisk the polenta in slowly, in a thin stream, so it doesn't clump.
+ahead: 3 | Make the cacciatore (steps 2–4) and refrigerate; reheat while the polenta cooks
+
+=== Cioppino with Garlic Bread
+id: cioppino
+serving: about 2 1/4 cups stew plus garlic bread
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, oven
+method: soup
+season: fall, winter, spring
+cuisine: Italian-American
+protein: fish
+spice: 1
+kid: 2
+leftovers: no
+set: classics-2026
+desc: San Francisco's Italian fishermen's stew: cod and shrimp in a garlicky tomato broth, with buttery garlic bread for dunking.
+toddler: Flake her fish, checking for bones, and chop the shrimp small; bread soaked in broth is a good start.
+ing:
+- 2 tbsp butter | softened
+- 5 clove garlic | 1 grated for the bread, 4 minced for the stew
+- 1/2 baguette | split lengthwise
+- 2 tbsp olive_oil
+- 1 yellow_onion | diced
+- 2 stalk celery | diced
+- 1 bell_pepper | diced
+- 2 tbsp tomato_paste
+- 1 tsp oregano
+- 1/4 tsp red_pepper_flakes
+- 1 can crushed_tomato
+- 2 cup chicken_broth | or seafood stock
+- 1 tbsp red_wine_vinegar
+- 1/4 tsp salt
+- 1 1/4 lb cod_fillet | cut into 1 1/2-inch chunks
+- 8 oz shrimp | peeled, deveined and thawed
+- 1/4 cup parsley | chopped
+- 1 lemon | cut into wedges
+steps:
+1. Heat the oven to 400°F. Mix the butter with the grated garlic, spread it on the bread and bake 8–10 minutes until golden at the edges.
+2. Heat the oil in a large pot over medium-high. Cook the onion, celery and bell pepper 6 minutes. Add the minced garlic, tomato paste, oregano and pepper flakes for 1 minute.
+3. Add the tomatoes, broth, vinegar and salt and simmer 10 minutes.
+4. Nestle in the cod and simmer gently 3 minutes. Add the shrimp and cook 2–3 minutes more until they're pink and the fish flakes.
+5. Sprinkle with parsley and serve with lemon wedges and the garlic bread.
+tip: Add the seafood at the very end and stir gently so the fish stays in chunks.
+ahead: 3 | Make the tomato broth (steps 2–3) and refrigerate; bring it to a simmer before adding the seafood
+
+=== Ribollita (Tuscan Bread Soup)
+id: ribollita
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter
+cuisine: Italian
+protein: vegetarian
+spice: 0
+kid: 2
+leftovers: yes
+set: classics-2026
+desc: A thick, rustic Tuscan soup of white beans, kale, carrots and tomato, with torn bread stirred in to make it hearty.
+toddler: Mash her beans and carrots a little; the soaked bread is soft enough to spoon.
+ing:
+- 3 tbsp olive_oil
+- 1 yellow_onion | diced
+- 2 carrot | diced
+- 2 stalk celery | diced
+- 3 clove garlic | minced
+- 1 tsp thyme
+- 1/4 tsp red_pepper_flakes
+- 1 can diced_tomato
+- 4 cup vegetable_broth
+- 2 can cannellini_beans | drained and rinsed
+- 1 bunch kale | stems removed, chopped
+- 2 ciabatta | torn into chunks
+- 1/2 cup parmesan | grated
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+steps:
+1. Heat 2 tablespoons oil in a large pot over medium-high and cook the onion, carrots and celery 6 minutes. Add the garlic, thyme and pepper flakes for 1 minute.
+2. Add the tomatoes, broth and beans. Mash about a third of the beans against the side of the pot and bring to a boil.
+3. Stir in the kale, lower the heat and simmer 12–15 minutes until the vegetables are tender.
+4. Stir in the bread and let it soak 3–4 minutes until the soup is thick.
+5. Season with the salt and pepper and serve topped with the parmesan and remaining oil.
+tip: Ribollita means "reboiled"; it's even better reheated the next day.
+
+=== Stracciatella (Roman Egg-Drop Soup)
+id: stracciatella-soup
+meal: both
+time: 20
+active: 15
+serves: 4
+equip: stovetop
+method: soup
+season: fall, winter, spring
+cuisine: Italian
+protein: eggs
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Light, quick Roman soup of parmesan egg ribbons, spinach and orzo in lemony chicken broth, with crusty bread.
+toddler: Soft egg, orzo and spinach make this easy for her; let it cool first.
+ing:
+- 6 cup chicken_broth
+- 3/4 cup orzo
+- 1/2 tsp salt
+- 4 egg
+- 1/2 cup parmesan | grated
+- 4 cup baby_spinach | roughly chopped
+- 1 lemon | zested, then half juiced
+- 1/4 tsp black_pepper
+- 1 baguette | sliced, for serving
+steps:
+1. Bring the broth and salt to a boil in a large pot. Add the orzo and simmer 8–9 minutes until tender.
+2. Meanwhile, whisk the eggs with most of the parmesan, the lemon zest and pepper.
+3. Turn the heat to low. Stirring the soup slowly in one direction, pour in the eggs in a thin stream. Let it stand 1 minute until ribbons set.
+4. Stir in the spinach until it wilts, then the lemon juice.
+5. Serve topped with the remaining parmesan, with the bread.
+tip: Pour the eggs slowly into barely simmering broth; a hard boil makes them grainy.
+
+=== Chicken Alfredo with Peas
+id: chicken-alfredo-peas
+serving: about 1 3/4 cups pasta and peas topped with sliced chicken
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: pasta
+season: all
+cuisine: Italian-American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Golden sliced chicken and sweet peas with penne in a silky garlic-parmesan cream sauce.
+toddler: A likely favorite; cut the penne and chicken into small pieces.
+ing:
+- 10 oz penne
+- 1 1/2 cup peas_frozen
+- 1 lb chicken_breast | 2 breasts, halved horizontally
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+- 1 tbsp olive_oil
+- 2 tbsp butter
+- 3 clove garlic | minced
+- 3/4 cup heavy_cream
+- 3/4 cup parmesan | finely grated
+- ? 1/4 cup parsley | chopped
+steps:
+1. Cook the penne in boiling salted water, adding the peas for the last 2 minutes. Save 1 cup of the water, then drain.
+2. Meanwhile, season the chicken with 1/2 teaspoon salt and the pepper. Cook it in the oil in a large skillet over medium-high 4–5 minutes per side until golden and 165°F. Rest it on a board, then slice.
+3. Lower the heat to medium-low, melt the butter and cook the garlic 30 seconds. Add the cream and simmer 2 minutes.
+4. Off the heat, stir in the parmesan and remaining salt until smooth. Toss in the penne and peas with 1/2 cup of the pasta water, adding more until the sauce is silky.
+5. Top with the chicken and parsley and serve right away.
+tip: Take the pan off the heat before adding the cheese; high heat makes it stringy.
+
+=== Prosciutto and Mozzarella Piadinas
+id: prosciutto-piadinas
+serving: 1 folded piadina plus grapes
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: stovetop
+method: sandwich
+season: spring, summer, fall
+cuisine: Italian
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Folded flatbread sandwiches from Italy's Adriatic coast, toasted until the mozzarella melts around prosciutto, tomato and greens.
+toddler: Prosciutto is salty and chewy, so make hers with just mozzarella and tomato, cut into wedges; quarter her grapes lengthwise.
+ing:
+- 4 tortilla_flour | 8-inch
+- 6 oz fresh_mozzarella | thinly sliced and patted dry
+- 3 oz prosciutto
+- 2 tomato | thinly sliced
+- 1 tbsp olive_oil
+- 2 cup mixed_greens
+- 1 tsp balsamic
+- 1/4 tsp black_pepper
+- 2 cup grapes
+steps:
+1. Lay the mozzarella over half of each tortilla and top with the prosciutto and tomato. Fold the other half over.
+2. Brush the outsides lightly with the oil. Cook in a large skillet over medium, two at a time, 2–3 minutes per side until golden and the cheese melts.
+3. Toss the greens with the balsamic and pepper. Open each piadina, tuck in a handful of greens and fold it closed again.
+4. Cut into wedges and serve with the grapes.
+tip: Pat the mozzarella and tomatoes dry so the flatbread stays crisp.

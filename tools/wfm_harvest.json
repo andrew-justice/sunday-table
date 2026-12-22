@@ -88,15 +88,9 @@
   "price": 2.19
  },
  "coleslaw_mix": {
-  "asin": "B0BJ78WHYR",
-  "title": "Classic Coleslaw Fresh Pack",
-  "price": 5.99,
-  "sold": "lb",
-  "pack": [
-   1,
-   "lb",
-   "by the lb"
-  ]
+  "asin": "B077L4X8T9",
+  "title": "Organic Broccoli Slaw, 12 oz",
+  "price": 3.49
  },
  "corn_ear": {
   "asin": null,
@@ -560,7 +554,7 @@
  },
  "pita": {
   "asin": "B0DPXLMHRX",
-  "title": "365 Classic White Pita Bread, 6 ct",
+  "title": "365 Classic White Pita Bread, 12 oz (5 ct)",
   "price": 3.99
  },
  "sandwich_bread": {
@@ -568,7 +562,7 @@
   "title": "Organic Whole Wheat Bread, 20 oz",
   "price": 3.39,
   "pack": [
-   18,
+   16,
    "slice",
    "20 oz loaf"
   ]
@@ -1149,5 +1143,70 @@
   "asin": "B0FZNFBJTB",
   "title": "365 by Whole Foods Market Ground Coriander, 1.45 OZ",
   "price": 2.99
+ },
+ "eggplant": {
+  "asin": "B001PLGQPQ",
+  "title": "Organic Eggplant",
+  "price": 3.14
+ },
+ "leek": {
+  "asin": "B0011CXROM",
+  "title": "Organic Leeks",
+  "price": 1.99
+ },
+ "ground_lamb": {
+  "asin": "B07FZFB9FG",
+  "title": "Atkins Ranch Ground Lamb, 1 lb",
+  "price": 11.49
+ },
+ "prosciutto": {
+  "asin": "B09PP8RSTG",
+  "title": "Organic Sliced Prosciutto, 3 oz",
+  "price": 6.99
+ },
+ "provolone": {
+  "asin": "B07VKJ7TW9",
+  "title": "365 Sliced Provolone, 8 oz",
+  "price": 3.29
+ },
+ "arborio_rice": {
+  "asin": "B084NJ55YB",
+  "title": "Arborio White Rice, 16 oz",
+  "price": 2.49
+ },
+ "polenta": {
+  "asin": "B07XLD2L6M",
+  "title": "Bob's Red Mill Organic Corn Grits / Polenta, 24 oz",
+  "price": 5.29
+ },
+ "green_lentils": {
+  "asin": "B084N94MDJ",
+  "title": "Organic Green Lentils, 16 oz",
+  "price": 3.49
+ },
+ "walnuts": {
+  "asin": "B074VFQ3JM",
+  "title": "Walnut Halves & Pieces, 16 oz",
+  "price": 7.59
+ },
+ "phyllo": {
+  "asin": "B000RETB2W",
+  "title": "Organic Fillo Dough, 16 oz (frozen)",
+  "price": 8.19
+ },
+ "spinach_frozen": {
+  "asin": "B074H5XZTJ",
+  "title": "Organic Chopped Spinach, 16 oz (frozen)",
+  "price": 2.49
+ },
+ "baking_powder": {
+  "asin": "B074H7CBXJ",
+  "title": "Baking Powder, 10 oz",
+  "price": 2.99
+ },
+ "green_cabbage": {
+  "asin": "B0787TK5FV",
+  "title": "Organic Green Cabbage",
+  "price": 5.35
  }
 }

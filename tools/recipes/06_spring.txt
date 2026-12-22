@@ -27,13 +27,13 @@ ing:
 - 1 bunch asparagus | trimmed, cut into 1-inch pieces
 - 1 lemon | zested and juiced
 - 1/2 cup parmesan | grated
-- 1/2 tsp salt
+- 3/4 tsp salt
 - 1/4 tsp black_pepper
 - ? 1/4 cup parsley | chopped
 steps:
-1. Season the chicken with the salt, thyme and pepper. Heat the oil in a large, deep skillet over medium-high and brown the chicken 4–5 minutes, turning once. Move to a plate; it finishes cooking later.
+1. Season the chicken with 1/2 teaspoon salt, the thyme and pepper. Heat the oil in a large, deep skillet over medium-high and brown the chicken 4–5 minutes, turning once. Move to a plate; it finishes cooking later.
 2. Lower the heat to medium, add the butter and shallot and cook 1 minute. Stir in the orzo and garlic and toast 1–2 minutes until the orzo smells nutty.
-3. Add the broth, bring to a boil, then cover and simmer 8 minutes, stirring once or twice.
+3. Add the broth and remaining salt, bring to a boil, then cover and simmer 8 minutes, stirring once or twice.
 4. Stir in the asparagus and chicken, cover and cook 4–5 minutes more until the orzo is tender, the asparagus is bright green and the chicken reaches 165°F.
 5. Off the heat, stir in the lemon zest and juice and the parmesan. Loosen with a splash of broth or water if it's thick, and top with parsley.
 tip: Thin asparagus needs only 3 minutes; thick spears need the full 5.
@@ -515,17 +515,17 @@ ing:
 - 2 tbsp butter
 - 1 yellow_onion | diced
 - 2 clove garlic | minced
-- 2 cup vegetable_broth
+- 3 cup vegetable_broth
 - 4 cup peas_frozen
 - 1/2 cup mint | leaves
 - 1/4 cup heavy_cream
-- 1/4 tsp salt
+- 1/2 tsp salt
 - 8 slice sandwich_bread
 - 8 slice cheddar
 - 2 tbsp butter | softened, for the sandwiches
 steps:
 1. Melt 2 tablespoons butter in a pot over medium. Cook the onion 5 minutes until soft, then the garlic for 30 seconds.
-2. Add the broth and 1 cup water and bring to a boil. Add the peas and simmer 3–4 minutes until just tender and still bright green.
+2. Add the broth and bring to a boil. Add the peas and simmer 3–4 minutes until just tender and still bright green.
 3. Off the heat, add the mint and blend until very smooth (vent the blender lid and cover it with a towel). Stir in the cream and salt.
 4. Meanwhile, butter the outsides of the bread, fill with cheddar and cook in a skillet over medium-low 3 minutes per side until golden.
 5. Serve the soup with the sandwiches cut into strips.

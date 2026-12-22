@@ -9,13 +9,16 @@ const lib = { q: '', f: new Set(), c: '' };
 // Cuisine groups for the library filter, matched against each recipe's cuisine text (first match wins)
 const REGIONS = [
   ['asian', 'Asian', /thai|vietnam|korea|japan|chinese|asian/i],
+  ['french', 'French', /french/i],
+  ['greek', 'Greek', /greek/i],
   ['indian', 'Indian', /indian/i],
-  ['med', 'Mediterranean and Middle Eastern', /mediterr|greek|middle east|leban|turk|morocc/i],
-  ['latin', 'Mexican, Latin and Caribbean', /mexic|latin|cuba|peru|argentin|caribb/i],
   ['italian', 'Italian', /italian/i],
-  ['europe', 'French and European', /french|spanish|british|european|scandinav|polish/i],
-  ['american', 'American and Tex-Mex', /./],
+  ['med', 'Mediterranean and Middle Eastern', /mediterr|middle east|leban|turk|morocc/i],
+  ['latin', 'Mexican, Latin and Caribbean', /mexic|latin|cuba|peru|argentin|caribb/i],
+  ['europe', 'Other European', /spanish|british|european|scandinav|polish/i],
+  ['american', 'American and Tex-Mex', /./], // everything else; keep last
 ];
+const NEWEST = 'classics-2026'; // the set behind the New filter
 export function regionOf(r) { return (REGIONS.find(([, , re]) => re.test(r.cuisine || '')) || REGIONS[REGIONS.length - 1])[0]; }
 
 export function recipeCost(r) {
@@ -58,7 +61,7 @@ export function renderRecipes() {
   if (f.has('sale')) rs = rs.filter((r) => recipeHasDeal(r));
   if (f.has('fav')) rs = rs.filter((r) => st.favorites?.[r.id]);
   if (f.has('loved')) rs = rs.filter((r) => C.ratingStats(st, r.id)?.loved);
-  if (f.has('new')) rs = rs.filter((r) => r.set);
+  if (f.has('new')) rs = rs.filter((r) => r.set === NEWEST);
   if (f.has('imported')) rs = rs.filter((r) => r.src === 'import');
   rs.sort((a, b) => a.name.localeCompare(b.name));
   const allowed = (r) => C.allowedRecipe(r, null, st.settings);
@@ -195,7 +198,7 @@ export function nutritionLabel(nut, sv, n) {
     ${row('Total Carbohydrate', 'carbs', 'g')}${row('Dietary Fiber', 'fiber', 'g', true)}${row('Total Sugars', 'sugar', 'g', true)}${row('Protein', 'protein', 'g')}
     <div class="rule-thick"></div>
     ${row('Vitamin D', 'vitd', 'mcg')}${row('Calcium', 'calcium', 'mg')}${row('Iron', 'iron', 'mg')}${row('Potassium', 'potassium', 'mg')}
-    <div class="foot">Calculated from USDA FoodData Central (SR Legacy) values for each ingredient; optional garnishes not included.${sv ? ' Serving size is estimated from the ingredients using standard cooking yields: meat shrinks, while pasta and rice absorb water.' : ''}${nut.partial ? ' * Some imported ingredients have no nutrition data, so totals are low.' : ''}</div></div>`;
+    <div class="foot">Calculated from USDA FoodData Central (SR Legacy) values for each ingredient, with sodium from the Whole Foods product labels where they list it; optional garnishes not included.${sv ? ' Serving size is estimated from the ingredients using standard cooking yields: meat shrinks, while pasta and rice absorb water.' : ''}${nut.partial ? ' * Some imported ingredients have no nutrition data, so totals are low.' : ''}</div></div>`;
 }
 
 // ---------------- cook mode ----------------

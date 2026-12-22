@@ -1,0 +1,490 @@
+=== Mini Meatloaves with Mashed Potatoes and Green Beans
+id: mini-meatloaves
+serving: 2 mini meatloaves plus potatoes and green beans
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: oven, stovetop, microwave
+method: bake
+season: all
+cuisine: American
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: All the comfort of Sunday meatloaf with a sticky ketchup glaze, baked as small loaves so it's done on a weeknight, with buttery mashed potatoes and green beans.
+toddler: Cut her meatloaf into small pieces; the mashed potatoes are ready to go.
+ing:
+- 1 1/2 lb baby_potato | halved
+- 1/2 cup panko
+- 1 egg
+- 3/4 cup milk | 1/4 cup for the meatloaves, 1/2 cup for the potatoes
+- 1/2 yellow_onion | grated
+- 1 tbsp worcestershire
+- 1 tsp garlic_powder
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 1/4 lb ground_beef
+- 6 tbsp ketchup
+- 1 tbsp brown_sugar
+- 12 oz green_beans | trimmed
+- 3 tbsp butter
+steps:
+1. Heat the oven to 450°F and line a sheet pan with foil. Put the potatoes in a pot, cover with salted water, bring to a boil and cook 12–14 minutes until very tender.
+2. Stir the panko, egg, 1/4 cup milk, the onion, Worcestershire, garlic powder, 1/2 teaspoon salt and the pepper together and let it sit 1 minute. Mix in the beef gently, then shape into 8 small loaves about 3 inches long and set them on the pan.
+3. Stir the ketchup and brown sugar together and brush half over the loaves. Bake 15–17 minutes until 160°F inside, brushing on the rest of the glaze for the last 5 minutes.
+4. Microwave the green beans in a covered bowl with 2 tablespoons water 4–5 minutes until tender, then season with a pinch of salt.
+5. Drain the potatoes and mash with the butter, remaining milk and remaining salt. Serve with the meatloaves and green beans.
+tip: Small loaves cook in about a third of the time a full meatloaf takes.
+ahead: 1 | Mix and shape the meatloaves (step 2); cover and refrigerate
+
+=== Skillet Chicken Pot Pie with Drop Biscuits
+id: skillet-chicken-pot-pie
+serving: about 1 1/2 cups filling plus 2 biscuits
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, oven
+method: one-pot, bake
+season: fall, winter, spring
+cuisine: American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Creamy chicken, carrots and peas under golden drop biscuits, all baked in one skillet.
+toddler: Let hers cool well (the filling holds heat), then break the biscuit into the creamy vegetables.
+ing:
+- 6 tbsp butter | 3 for the filling, 3 cold and cubed for the biscuits
+- 1 yellow_onion | diced
+- 2 carrot | diced small
+- 2 stalk celery | diced
+- 1 3/4 cup flour | 1/4 cup for the filling, 1 1/2 cups for the biscuits
+- 2 cup chicken_broth
+- 1 1/4 cup milk | 1/2 cup for the filling, 3/4 cup for the biscuits
+- 3 cup chicken_rotisserie | shredded
+- 1 cup peas_frozen
+- 1 tsp thyme
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+- 2 tsp baking_powder
+steps:
+1. Heat the oven to 450°F. Melt 3 tablespoons butter in a 10- to 12-inch ovenproof skillet over medium-high and cook the onion, carrots and celery 6–7 minutes until softened.
+2. Stir in 1/4 cup flour for 1 minute, then slowly stir in the broth and 1/2 cup milk. Simmer 2–3 minutes until thick. Stir in the chicken, peas, thyme and pepper.
+3. Whisk the remaining flour with the baking powder and salt. Rub in the cold butter with your fingers until crumbly, then stir in the remaining milk just until a shaggy dough forms.
+4. Drop 8 spoonfuls of dough over the hot filling and bake 13–15 minutes until the biscuits are golden and cooked through.
+5. Let it stand a few minutes before serving; the filling is very hot.
+tip: Rotisserie chicken comes well salted, so the filling needs none. Bubbling-hot filling helps the biscuits cook from below, so top it right away.
+ahead: 2 | Make the filling (steps 1–2) and refrigerate; reheat it in the skillet before adding the biscuits
+
+=== Salisbury Steak with Mushroom Gravy
+id: salisbury-steak
+serving: 1 patty with gravy over about 1 cup noodles and peas
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet
+season: fall, winter
+cuisine: American
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Diner-style beef patties simmered in a savory mushroom and onion gravy, over egg noodles with peas.
+toddler: Cut her patty and noodles small and spoon on some gravy; chop the mushrooms fine or leave them off.
+ing:
+- 1/3 cup panko
+- 1 egg
+- 2 tbsp worcestershire | 1 for the patties, 1 for the gravy
+- 1 tsp onion_powder
+- 3/4 tsp salt
+- 1/2 tsp black_pepper
+- 1 1/4 lb ground_beef
+- 1 tbsp vegetable_oil
+- 2 tbsp butter
+- 8 oz mushroom | sliced
+- 1 yellow_onion | thinly sliced
+- 2 tbsp flour
+- 2 cup beef_broth
+- 1 tbsp ketchup
+- 8 oz egg_noodles
+- 1 cup peas_frozen
+steps:
+1. Put a pot of salted water on to boil. Stir the panko, egg, 1 tablespoon Worcestershire, the onion powder, 1/2 teaspoon salt and the pepper together, then mix in the beef gently. Shape into 4 oval patties about 3/4 inch thick.
+2. Heat the oil in a large skillet over medium-high and brown the patties 3 minutes per side. Move them to a plate; they finish in the gravy.
+3. Melt the butter in the same skillet. Cook the mushrooms and onion with the remaining salt 6–7 minutes until golden. Stir in the flour for 1 minute, then whisk in the broth, ketchup and remaining Worcestershire and bring to a simmer.
+4. Return the patties, partly cover and simmer 6–8 minutes until they reach 160°F and the gravy is thick.
+5. Meanwhile, cook the noodles according to the package, adding the peas for the last 2 minutes, and drain. Serve the patties and gravy over the noodles.
+tip: Scrape up the browned bits when you add the broth; they make the gravy.
+ahead: 1 | Mix and shape the patties; cover and refrigerate
+
+=== Chicken and Dumplings
+id: chicken-and-dumplings
+serving: about 2 cups stew with 4 dumplings
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter, spring
+cuisine: Southern American
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Fluffy drop dumplings steamed right on top of a creamy chicken and vegetable stew.
+toddler: Very toddler-friendly; cool it well and cut the dumplings into small pieces.
+ing:
+- 3 tbsp butter | 1 for the pot, 2 melted for the dumplings
+- 1 yellow_onion | diced
+- 2 carrot | sliced
+- 2 stalk celery | sliced
+- 3 tbsp flour | for the stew
+- 5 cup chicken_broth
+- 1 tsp thyme
+- 1 tsp salt
+- 1/4 tsp black_pepper
+- 1 1/4 cup flour | for the dumplings
+- 2 tsp baking_powder
+- 2/3 cup milk
+- 1 1/4 lb chicken_thigh | boneless, skinless, cut into bite-size pieces
+- 1/3 cup heavy_cream
+- ? 1/4 cup parsley | chopped
+steps:
+1. Melt 1 tablespoon butter in a large pot over medium-high. Cook the onion, carrots and celery 5 minutes. Stir in 3 tablespoons flour for 1 minute, then slowly stir in the broth, thyme, 3/4 teaspoon salt and the pepper. Bring to a boil, add the chicken and simmer 5 minutes.
+2. Meanwhile, whisk the 1 1/4 cups flour with the baking powder and remaining salt. Stir in the milk and melted butter just until no dry flour shows.
+3. Stir the cream into the pot and bring it back to a gentle simmer. Drop in the dough by the tablespoon, about 16 dumplings.
+4. Cover, lower the heat and simmer 12–14 minutes without lifting the lid, until the dumplings are cooked through in the center and the chicken is 175°F.
+5. Sprinkle with parsley and serve.
+tip: Keep the lid on; the trapped steam is what makes the dumplings fluffy.
+
+=== Shrimp and Grits
+id: shrimp-and-grits
+serving: about 1 1/4 cups cheesy grits topped with shrimp
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: Southern American
+protein: shrimp
+spice: 1
+kid: 2
+leftovers: no
+set: classics-2026
+desc: Creamy cheddar grits topped with smoky shrimp, crisp bacon and peppers in a quick lemony pan sauce.
+toddler: The cheesy grits are perfect for her; top them with finely chopped shrimp.
+ing:
+- 2 cup milk
+- 1/4 tsp salt
+- 1 cup polenta
+- 3 slice bacon | chopped
+- 1 bell_pepper | diced
+- 1 lb shrimp | peeled, deveined and thawed
+- 1 tsp smoked_paprika
+- 3 clove garlic | minced
+- 4 green_onion | sliced, whites and greens separated
+- 1/2 cup chicken_broth
+- 1 lemon | juiced
+- 1 cup cheddar | shredded
+- 1 tbsp butter
+steps:
+1. Bring 2 1/2 cups water, the milk and salt to a simmer in a saucepan. Whisk in the grits, turn the heat to low and cook 15–18 minutes, whisking often, until thick and tender.
+2. Meanwhile, cook the bacon in a large skillet over medium 6–7 minutes until crisp. Lift it out, leaving about 1 tablespoon of fat.
+3. Raise the heat to medium-high and cook the bell pepper 3 minutes. Toss the shrimp with the paprika, add them and cook 1–2 minutes per side.
+4. Add the garlic and green onion whites for 30 seconds, then the broth and lemon juice. Simmer 1 minute until the shrimp are pink all the way through.
+5. Stir the cheddar and butter into the grits, loosening with a splash of water if needed. Top with the shrimp, sauce, bacon and green onion tops.
+tip: Packaged raw shrimp is usually already salted, so taste before adding more. Corn grits and polenta are the same thing; one bag covers both.
+
+=== Philly-Style Cheesesteaks
+id: philly-cheesesteaks
+serving: 1 cheesesteak plus apple slices
+meal: dinner
+time: 25
+active: 20
+serves: 4
+equip: stovetop
+method: skillet, sandwich
+season: all
+cuisine: American
+protein: beef
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Thin-shaved sirloin with sweet onions and peppers under melted provolone on toasted hoagie-style rolls, with crisp apple slices.
+toddler: Chop her steak very fine and serve it with melted cheese, bread strips and thin apple slices.
+ing:
+- 1 1/4 lb sirloin_steak | sliced paper-thin across the grain
+- 1/2 tsp salt
+- 1/2 tsp black_pepper
+- 2 tbsp vegetable_oil
+- 1 yellow_onion | thinly sliced
+- 1 bell_pepper | thinly sliced
+- ? 4 oz mushroom | sliced
+- 2 tsp worcestershire
+- 8 slice provolone
+- 1 baguette | cut into 4 pieces and split
+- 2 apple | sliced
+steps:
+1. Heat 1 tablespoon oil in a large skillet over medium-high. Cook the onion, pepper and mushrooms, if using, with 1/4 teaspoon salt 7–8 minutes until soft and browned. Move to a plate.
+2. Toast the bread cut-side down in the dry skillet, or in the oven, 1–2 minutes.
+3. Season the steak with the remaining salt and the pepper. Add the remaining oil to the skillet over high and cook the steak in two batches, 1–2 minutes each, until just browned.
+4. Return all the steak and vegetables, add the Worcestershire and toss. Divide into 4 piles, lay 2 slices of provolone over each and let it melt, about 1 minute.
+5. Scoop each pile into a roll and serve with the apple slices.
+tip: Freeze the steak for 15–20 minutes first and it's easy to slice paper-thin.
+
+=== Smothered Pork Chops with Rice
+id: smothered-pork-chops
+serving: 1 pork chop with gravy, about 1 1/4 cups rice and green beans
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop, microwave
+method: skillet
+season: fall, winter, spring
+cuisine: Southern American
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Golden pork chops finished in a creamy onion gravy, spooned over rice with green beans on the side.
+toddler: Cut her pork small and mix it into rice with some gravy.
+ing:
+- 1 1/2 cup rice_white
+- 4 pork_chop | boneless, about 3/4 inch thick
+- 1 tsp paprika
+- 1 tsp garlic_powder
+- 1 1/4 tsp salt
+- 1/2 tsp black_pepper
+- 1/4 cup flour
+- 2 tbsp vegetable_oil
+- 2 yellow_onion | thinly sliced
+- 2 clove garlic | minced
+- 1 tsp thyme
+- 1 1/2 cup chicken_broth
+- 1/4 cup heavy_cream
+- 12 oz green_beans | trimmed
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Season the chops with the paprika, garlic powder, 3/4 teaspoon salt and the pepper, and dredge them in the flour, saving 2 tablespoons of what's left. Brown in the oil in a large skillet over medium-high 3 minutes per side, then move to a plate.
+3. Lower the heat to medium and cook the onions with the remaining salt 7–8 minutes until golden, adding a splash of water if they stick. Stir in the garlic, thyme and saved flour for 1 minute.
+4. Slowly stir in the broth and simmer 2 minutes until thick, then stir in the cream. Return the chops and their juices and simmer 4–5 minutes until they reach 145°F.
+5. Microwave the green beans in a covered bowl with 2 tablespoons water 4–5 minutes. Serve the chops and gravy over the rice with the beans.
+tip: Thin chops cook fast; pull them at 145°F so they stay juicy.
+
+=== Red Beans and Rice with Kielbasa
+id: red-beans-and-rice
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: one-pot
+season: all
+cuisine: Cajun
+protein: pork
+spice: 1
+kid: 2
+leftovers: yes
+set: classics-2026
+desc: New Orleans' Monday-night classic, sped up with canned beans: creamy red beans with smoky sausage, peppers and thyme over rice.
+toddler: Mash her beans into the rice; cut the sausage lengthwise, then into small pieces (never round coins).
+ing:
+- 1 1/2 cup rice_white
+- 1 tbsp olive_oil
+- 8 oz kielbasa | sliced 1/4 inch thick
+- 1 yellow_onion | diced
+- 1 bell_pepper | diced
+- 2 stalk celery | diced
+- 4 clove garlic | minced
+- 1 tsp smoked_paprika
+- 1 tsp thyme
+- 1/2 tsp oregano
+- 1/4 tsp red_pepper_flakes
+- 2 can kidney_beans | drained and rinsed
+- 2 cup chicken_broth
+- 1 tbsp apple_cider_vinegar
+- 1/4 tsp salt
+- 3 green_onion | sliced
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Heat the oil in a large pot over medium-high and brown the kielbasa 4 minutes. Move to a plate.
+3. Cook the onion, bell pepper and celery in the same pot 5–6 minutes until soft. Add the garlic, paprika, thyme, oregano and pepper flakes for 1 minute.
+4. Add the beans and broth. Mash about a third of the beans against the side of the pot and simmer 10–12 minutes until thick and creamy.
+5. Stir in the kielbasa, vinegar and salt and heat through 2 minutes. Serve over the rice with the green onions.
+tip: Mashing some of the beans gives you the slow-cooked texture without the long simmer.
+ahead: 3 | Cook the red beans (steps 2–5) and refrigerate; reheat with a splash of broth
+
+=== Stovetop Tuna Noodle Casserole
+id: tuna-noodle-casserole
+meal: dinner
+time: 25
+active: 25
+serves: 4
+equip: stovetop
+method: pasta
+season: fall, winter, spring
+cuisine: American
+protein: fish
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: The church-supper favorite made in one skillet: egg noodles, tuna, peas and mushrooms in a cheddar cream sauce with buttery toasted crumbs.
+toddler: Soft, creamy and mild; cut the noodles short for her.
+ing:
+- 8 oz egg_noodles
+- 3 tbsp butter | 1 for the crumbs, 2 for the sauce
+- 1/2 cup panko
+- 8 oz mushroom | sliced
+- 1/2 yellow_onion | diced
+- 3 tbsp flour
+- 2 cup milk
+- 1 cup chicken_broth
+- 1 tsp dijon
+- 1 cup cheddar | shredded
+- 3 can tuna_can | drained
+- 1 1/2 cup peas_frozen
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+steps:
+1. Cook the noodles according to the package and drain.
+2. Meanwhile, melt 1 tablespoon butter in a large, deep skillet over medium. Toast the panko 2–3 minutes, stirring, until golden, and tip it into a bowl.
+3. Melt the remaining butter in the skillet over medium-high and cook the mushrooms and onion 6 minutes until golden. Stir in the flour for 1 minute, then slowly whisk in the milk and broth. Simmer 3 minutes until it coats a spoon.
+4. Off the heat, stir in the mustard, cheddar, salt and pepper until smooth.
+5. Fold in the noodles, tuna and peas and warm through over low 2 minutes. Top with the crumbs.
+tip: Add the crumbs at the table so they stay crunchy.
+
+=== Kentucky Hot Browns
+id: hot-browns
+serving: 1 open-faced sandwich plus salad
+meal: both
+time: 25
+active: 25
+serves: 4
+equip: stovetop, broiler
+method: sandwich
+season: fall, winter, spring
+cuisine: Southern American
+protein: turkey
+spice: 0
+kid: 2
+leftovers: no
+set: classics-2026
+desc: Louisville's famous open-faced sandwich: sliced roast bird on toast under bubbling cheese sauce with bacon and tomato. A great home for leftover turkey.
+toddler: Cut hers into small squares once it cools; crumble the bacon fine.
+ing:
+- 4 slice bacon | halved
+- 4 slice sandwich_bread | thick-cut if you have it
+- 2 tbsp butter
+- 3 tbsp flour
+- 1 1/2 cup milk
+- 1/2 cup parmesan | grated
+- 1/2 cup cheddar | shredded
+- 1/4 tsp black_pepper
+- 2 cup chicken_rotisserie | sliced, or leftover roast turkey
+- 2 tomato | sliced
+- 1/2 tsp paprika
+- 4 cup mixed_greens
+- 1 tbsp olive_oil
+- 1 tsp red_wine_vinegar
+steps:
+1. Cook the bacon in a skillet over medium 6–8 minutes until crisp, then drain it on paper towels.
+2. Meanwhile, melt the butter in a saucepan over medium. Whisk in the flour for 1 minute, then slowly whisk in the milk and simmer 3 minutes until thick. Off the heat, stir in most of the parmesan, the cheddar and pepper.
+3. Heat the broiler with a rack about 6 inches away. Toast the bread on a foil-lined sheet pan 1 minute per side.
+4. Pile the chicken or turkey on the toast, add the tomato slices, spoon the sauce over and sprinkle with the remaining parmesan. Broil 3–4 minutes until bubbling and browned in spots, watching closely.
+5. Top with the bacon and paprika. Toss the greens with the oil and vinegar and serve alongside.
+tip: Warm the sliced meat for 30 seconds in the microwave first so the middle is hot when the top is browned.
+
+=== Waldorf Chicken Salad
+id: waldorf-chicken-salad
+serving: about 2 cups salad on lettuce, plus bread
+meal: lunch
+time: 15
+active: 15
+serves: 4
+equip: none
+method: no-cook, salad
+season: all
+cuisine: American
+protein: chicken
+spice: 0
+kid: 2
+leftovers: yes
+set: classics-2026
+desc: The 1890s New York hotel salad made into lunch: crisp apples, grapes, celery and walnuts with chicken in a light, creamy lemon dressing.
+toddler: Leave out the walnuts (a choking risk), quarter her grapes lengthwise and dice the apple very small.
+ing:
+- 1/4 cup mayo
+- 1/3 cup greek_yogurt
+- 1 lemon | juiced
+- 1 tsp honey
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+- 3 cup chicken_rotisserie | chopped
+- 2 apple | diced
+- 1 1/2 cup grapes | halved
+- 3 stalk celery | sliced
+- 1/2 cup walnuts | chopped
+- 1 head lettuce_butter | leaves separated
+- 1/2 baguette | sliced, for serving
+steps:
+1. Whisk the mayo, yogurt, lemon juice, honey, salt and pepper in a large bowl.
+2. Add the chicken, apples, grapes and celery and toss until coated.
+3. Fold in the walnuts just before serving so they stay crunchy.
+4. Spoon onto the lettuce leaves and serve with the bread.
+tip: Toast the walnuts in a dry skillet for 3 minutes for much more flavor.
+ahead: 1 | Make the salad without the walnuts (steps 1–2) and refrigerate
+
+=== Pancakes with Bacon and Cinnamon Apples
+id: pancakes-bacon-apples
+serving: 3 pancakes plus bacon and apples
+meal: both
+time: 30
+active: 25
+serves: 4
+equip: oven, stovetop
+method: skillet
+season: fall, winter
+cuisine: American
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Breakfast for dinner: fluffy buttermilk-style pancakes with hands-off oven bacon and warm maple-cinnamon apples.
+toddler: Cut her pancake into strips; cook her apples until very soft.
+ing:
+- 8 slice bacon
+- 1 3/4 cup milk
+- 1 tbsp apple_cider_vinegar
+- 2 cup flour
+- 2 tbsp sugar
+- 3 tsp baking_powder
+- 1/4 tsp salt
+- 2 egg
+- 5 tbsp butter | 3 melted for the batter, 2 for the pan and apples
+- 3 apple | thinly sliced
+- 1 tsp cinnamon
+- 4 tbsp maple_syrup
+steps:
+1. Heat the oven to 400°F. Lay the bacon on a foil-lined sheet pan and bake 15–18 minutes until crisp. Stir the milk and vinegar together and let it stand 5 minutes.
+2. Meanwhile, melt 1 tablespoon butter in a skillet over medium. Cook the apples and cinnamon 7–8 minutes until soft, then stir in 2 tablespoons maple syrup.
+3. Whisk the flour, sugar, baking powder and salt. Add the milk mixture, eggs and melted butter and stir just until combined; a few lumps are fine.
+4. Heat a large nonstick skillet or griddle over medium and wipe it with a little of the remaining butter. Cook 1/4-cup scoops of batter 2–3 minutes until bubbles pop on top, then flip and cook 1–2 minutes more. You'll have about 12.
+5. Serve with the bacon, apples and remaining maple syrup.
+tip: Keep finished pancakes warm in the turned-off oven while you cook the rest.

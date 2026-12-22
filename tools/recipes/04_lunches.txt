@@ -288,8 +288,8 @@ protein: chicken
 spice: 0
 kid: 2
 leftovers: yes
-desc: Crunchy cabbage, rotisserie chicken, mandarins and green onion in a sesame-ginger dressing.
-toddler: Leave almonds off her portion (choking risk) and chop the cabbage very fine.
+desc: Crunchy slaw mix, rotisserie chicken, mandarins and green onion in a sesame-ginger dressing.
+toddler: Leave almonds off her portion (choking risk) and chop the slaw very fine.
 ing:
 - 3 tbsp rice_vinegar
 - 2 tbsp soy_sauce | low-sodium
@@ -297,14 +297,14 @@ ing:
 - 1 tbsp sesame_oil
 - 2 tbsp vegetable_oil
 - 1 tsp ginger | grated
-- 14 oz coleslaw_mix
+- 12 oz coleslaw_mix
 - 2 cup chicken_rotisserie | shredded
 - 3 mandarin | peeled and segmented
 - 3 green_onion | sliced
 - ? 1/3 cup almonds_sliced | toasted
 steps:
 1. Whisk the vinegar, soy sauce, honey, sesame oil, vegetable oil and ginger in a large bowl.
-2. Add the coleslaw mix, chicken, mandarins and green onions and toss well.
+2. Add the slaw mix, chicken, mandarins and green onions and toss well.
 3. Top with almonds just before serving so they stay crunchy.
 ahead: 5 | Whisk the dressing in a jar
 

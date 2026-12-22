@@ -1,0 +1,493 @@
+=== Steak Frites with Herb Butter
+id: steak-frites
+serving: about 4 1/2 oz cooked steak plus potato wedges and salad
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: oven, stovetop
+method: skillet
+season: all
+cuisine: French
+protein: beef
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: The bistro standard at home: seared steak with melting garlic-parsley butter, crisp oven potatoes and a small dressed salad.
+toddler: Cut her steak very small across the grain; the potatoes make good finger food once cool.
+ing:
+- 1 3/4 lb baby_potato | cut into thin wedges
+- 3 tbsp olive_oil
+- 1 1/4 tsp salt
+- 3 tbsp butter | softened
+- 2 tbsp parsley | finely chopped
+- 1 clove garlic | grated
+- 1 lemon | half zested and juiced, half in wedges
+- 1 1/2 lb sirloin_steak | about 1 inch thick
+- 1/2 tsp black_pepper
+- 4 cup mixed_greens
+- 1 tsp dijon
+- 1 tsp red_wine_vinegar
+steps:
+1. Heat the oven to 450°F with a sheet pan inside. Toss the potatoes with 1 tablespoon oil and 1/2 teaspoon salt, spread them cut-side down on the hot pan and roast 22–25 minutes, turning once, until crisp.
+2. Mash the butter with the parsley, garlic, lemon zest and a squeeze of lemon juice.
+3. Pat the steak dry and season with the pepper and remaining salt. Heat 1 tablespoon oil in a heavy skillet over high and sear 4–5 minutes per side, to 145°F for medium.
+4. Move the steak to a board, top with the herb butter and rest 5 minutes, then slice across the grain.
+5. Whisk the mustard, vinegar and remaining oil in a bowl and toss with the greens. Serve with the steak, potatoes and lemon wedges.
+tip: The hot sheet pan is what crisps the potatoes, so let it heat with the oven.
+ahead: 3 | Mix the herb butter (step 2), wrap and refrigerate
+
+=== Chicken Dijon with Green Beans
+id: chicken-dijon
+serving: about 4 oz cooked chicken with sauce, 1 1/4 cups rice and green beans
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop, microwave
+method: skillet
+season: all
+cuisine: French
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Golden chicken in a creamy mustard and shallot pan sauce, with fluffy rice and tender green beans.
+toddler: The sauce is mild; cut the chicken small and mix it into her rice.
+ing:
+- 1 1/2 cup rice_white
+- 1 1/2 lb chicken_thigh | boneless, skinless
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 tbsp olive_oil
+- 2 shallot | thinly sliced
+- 2 clove garlic | minced
+- 1 tsp thyme
+- 1 cup chicken_broth
+- 3 tbsp dijon
+- 1/3 cup heavy_cream
+- 12 oz green_beans | trimmed
+- 1 tbsp butter
+- ? 2 tbsp parsley | chopped
+steps:
+1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
+2. Season the chicken with 3/4 teaspoon salt and the pepper. Brown it in the oil in a large skillet over medium-high 5–6 minutes per side until golden and 175°F, then move to a plate.
+3. Lower the heat to medium. Cook the shallots 2 minutes, add the garlic and thyme for 30 seconds, then pour in the broth, scraping up the browned bits, and simmer 3 minutes.
+4. Whisk in the mustard and cream and simmer 2 minutes until it coats a spoon. Return the chicken and turn it in the sauce.
+5. Microwave the green beans in a covered bowl with 2 tablespoons water 4–5 minutes, then toss with the butter and remaining salt. Serve with the chicken, rice and parsley.
+tip: Whisk the mustard in after the broth has reduced; long boiling dulls its flavor.
+ahead: 3 | Trim the green beans; keep them in a bag in the fridge
+
+=== Skillet Ratatouille with Eggs
+id: skillet-ratatouille-eggs
+serving: about 1 1/2 cups ratatouille with 2 eggs, plus bread
+meal: both
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: one-pot, skillet
+season: summer, fall
+cuisine: French
+protein: eggs
+spice: 0
+kid: 2
+leftovers: yes
+set: classics-2026
+desc: Provence in a pan: eggplant, zucchini and peppers cooked down with tomato and herbs, with eggs set right in the stew.
+toddler: Cook her egg until the yolk is firm; the soft vegetables mash easily onto bread.
+ing:
+- 4 tbsp olive_oil
+- 1 eggplant | cut into 1/2-inch cubes
+- 3/4 tsp salt
+- 1 yellow_onion | diced
+- 1 bell_pepper | diced
+- 2 zucchini | cut into 1/2-inch cubes
+- 4 clove garlic | minced
+- 1 tsp thyme
+- 2 tbsp tomato_paste
+- 1 can diced_tomato
+- 1/4 tsp black_pepper
+- 8 egg
+- 1/4 cup basil | torn
+- 1 baguette | sliced
+steps:
+1. Heat 3 tablespoons oil in a large, deep skillet over medium-high. Cook the eggplant with 1/4 teaspoon salt 6–7 minutes, stirring now and then, until browned and soft. Move to a bowl.
+2. Add the remaining oil, the onion and bell pepper and cook 4 minutes. Add the zucchini and cook 4 minutes more.
+3. Stir in the garlic, thyme and tomato paste for 1 minute. Add the tomatoes, eggplant, remaining salt and the pepper and simmer 6 minutes until thick.
+4. Make 8 hollows and crack in the eggs. Cover and cook over medium-low 6–8 minutes, until the whites are set and the yolks are as firm as you like.
+5. Scatter with the basil and serve with the bread.
+tip: Cook the eggplant first and on its own; crowded with the zucchini, it steams instead of browning.
+ahead: 3 | Make the ratatouille (steps 1–3) and refrigerate; reheat it before adding the eggs
+
+=== Cod Meunière with Potatoes and Green Beans
+id: cod-meuniere
+serving: about 5 oz cooked cod plus potatoes and green beans
+meal: dinner
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: French
+protein: fish
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Lightly floured cod, pan-fried until golden and finished with lemony brown butter and parsley.
+toddler: Flake her fish and check for bones; the buttery potatoes mash easily.
+ing:
+- 1 1/2 lb baby_potato | halved
+- 12 oz green_beans | trimmed
+- 1 1/2 lb cod_fillet | 4 pieces
+- 1 1/4 tsp salt
+- 1/2 tsp black_pepper
+- 1/3 cup flour
+- 2 tbsp olive_oil
+- 5 tbsp butter
+- 1 lemon | juiced
+- 2 tbsp capers | drained
+- 1/4 cup parsley | chopped
+steps:
+1. Put the potatoes in a large pot, cover with salted water and bring to a boil. Cook 12–14 minutes until tender, adding the green beans for the last 4 minutes, then drain.
+2. Meanwhile, pat the cod very dry. Season with 1 teaspoon salt and the pepper and dust with the flour, shaking off the extra.
+3. Heat the oil and 1 tablespoon butter in a large nonstick skillet over medium-high. Cook the cod 3–4 minutes per side until golden and it flakes easily (145°F). Move to plates.
+4. Wipe out the skillet. Melt the remaining butter over medium 2–3 minutes, swirling, until it smells nutty and turns light brown. Off the heat, add the lemon juice, capers and half the parsley; it will bubble up.
+5. Toss the potatoes and beans with a spoonful of the butter, the remaining salt and parsley. Spoon the rest over the fish.
+tip: Brown butter goes from nutty to burnt fast, so have the lemon juice ready to stop it.
+
+=== Quick Coq au Vin–Style Chicken
+id: quick-coq-au-vin
+serving: about 1 1/2 cups stew over 3/4 cup noodles
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop
+method: one-pot
+season: fall, winter
+cuisine: French
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: The flavors of the Burgundy classic without the long braise: chicken, bacon, mushrooms and carrots in a glossy, savory sauce over egg noodles.
+toddler: Cut the chicken, carrots and noodles small; the sauce is mild and has no wine in it.
+ing:
+- 4 slice bacon | chopped
+- 1 1/2 lb chicken_thigh | boneless, skinless, cut into large chunks
+- 3/4 tsp salt
+- 1/2 tsp black_pepper
+- 8 oz mushroom | quartered
+- 2 carrot | thinly sliced
+- 3 shallot | quartered
+- 3 clove garlic | minced
+- 1 tsp thyme
+- 2 tbsp tomato_paste
+- 2 tbsp flour
+- 2 cup chicken_broth
+- 2 tbsp balsamic
+- 8 oz egg_noodles
+- 1 tbsp butter
+- ? 2 tbsp parsley | chopped
+steps:
+1. Cook the bacon in a large, deep skillet over medium 6 minutes until crisp. Lift it out, leaving the fat.
+2. Season the chicken with the salt and pepper. Raise the heat to medium-high, brown the chicken 5 minutes and move it to a plate.
+3. Cook the mushrooms, carrots and shallots in the same skillet 6 minutes until golden. Stir in the garlic, thyme, tomato paste and flour for 1 minute.
+4. Slowly stir in the broth and balsamic, return the chicken and simmer 10 minutes until it reaches 175°F and the sauce is glossy.
+5. Meanwhile, cook the noodles according to the package, drain and toss with the butter. Serve the stew over them, topped with the bacon and parsley.
+tip: For adults only, swap 1 cup of the broth for dry red wine. A short simmer doesn't cook off all the alcohol, so keep the broth version for a toddler.
+ahead: 3 | Make the stew (steps 1–4) and refrigerate; it tastes even better the next day
+
+=== French Onion Soup with Cheese Toasts
+id: french-onion-soup
+serving: about 1 1/2 cups soup with 2 cheese toasts, plus salad
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop, broiler
+method: soup
+season: fall, winter
+cuisine: French
+protein: beef
+spice: 0
+kid: 2
+leftovers: yes
+set: classics-2026
+desc: Deeply browned onions in a rich beef broth under bubbling Swiss toasts. A hotter pan and splashes of water get you there in 30 minutes.
+toddler: Snip her onions short and let the soup cool; cut the cheese toast into strips for dipping.
+ing:
+- 3 tbsp butter
+- 1 tbsp olive_oil
+- 4 yellow_onion | halved and thinly sliced
+- 1 tsp sugar
+- 1/4 tsp salt
+- 2 clove garlic | minced
+- 1 tsp thyme
+- 1 tbsp flour
+- 3 cup beef_broth
+- 1 tbsp balsamic
+- 2 tsp worcestershire
+- 1/4 tsp black_pepper
+- 1/2 baguette | cut into 8 slices
+- 8 slice cheese_swiss
+- 1/4 cup parmesan | grated
+- 4 cup mixed_greens
+- 1 tsp red_wine_vinegar
+steps:
+1. Melt the butter with 2 teaspoons oil in a large, wide pot over medium-high. Add the onions, sugar and salt. Cook 16–18 minutes, stirring often and adding a splash of water whenever the bottom browns, until soft and deep golden.
+2. Stir in the garlic, thyme and flour for 1 minute. Add the broth, 1 cup water, the balsamic, Worcestershire and pepper and simmer 6 minutes.
+3. Meanwhile, heat the broiler. Toast the baguette slices on a sheet pan 1 minute per side.
+4. Top the toasts with the Swiss and parmesan and broil 1–2 minutes until bubbling, watching closely.
+5. Toss the greens with the vinegar and remaining oil. Ladle the soup into bowls, float the toasts on top and serve with the salad.
+tip: Slice the onions thin and even, and use your widest pot; that's what makes them brown quickly.
+ahead: 3 | Make the soup (steps 1–2) and refrigerate; reheat it while the toasts broil
+
+=== Potato-Leek Soup with Ham and Cheese Toasts
+id: potato-leek-soup
+serving: about 2 cups soup plus 1 ham and cheese toast
+meal: both
+time: 30
+active: 20
+serves: 4
+equip: stovetop, broiler
+method: soup
+season: fall, winter, spring
+cuisine: French
+protein: pork
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Silky potato and leek soup with a little cream, served with open-faced ham and Swiss toasts straight from the broiler.
+toddler: Smooth, mild and spoonable; cut her toast into dipping strips.
+ing:
+- 2 tbsp butter
+- 3 leek | white and light green parts, sliced
+- 2 clove garlic | minced
+- 1 1/2 lb baby_potato | cut into 1/2-inch pieces
+- 4 cup vegetable_broth
+- 1 tsp thyme
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+- 1/3 cup heavy_cream
+- 4 slice sandwich_bread
+- 2 tsp dijon
+- 6 oz deli_ham
+- 4 slice cheese_swiss
+steps:
+1. Rinse the sliced leeks in a bowl of cold water, swishing out any grit, and drain. Cook them in the butter in a large pot over medium 5–6 minutes until soft, adding the garlic for the last 30 seconds.
+2. Add the potatoes, broth, thyme, salt and pepper. Bring to a boil, then simmer 12–14 minutes until the potatoes are very tender.
+3. Mash in the pot with a potato masher until mostly smooth (or use an immersion blender) and stir in the cream.
+4. Meanwhile, heat the broiler. Toast the bread on a sheet pan 1 minute per side, spread with the mustard and top with the ham and Swiss. Broil 2 minutes until bubbling.
+5. Serve the soup with the toasts.
+tip: Leeks hide sand between their layers, so slice them first and wash them second.
+ahead: 3 | Make the soup (steps 1–3) and refrigerate; thin it with a splash of broth when you reheat
+
+=== Crustless Quiche Lorraine with Green Salad
+id: crustless-quiche-lorraine
+serving: 1/4 of a 10-inch quiche plus salad and bread
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop, oven
+method: bake
+season: all
+cuisine: French
+protein: eggs
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: All the best parts of the classic, with bacon, Swiss and a tender egg custard, baked in a skillet without the pastry.
+toddler: Soft and easy to eat; cut hers into cubes.
+ing:
+- 6 slice bacon | chopped
+- 1 shallot | minced
+- 8 egg
+- 3/4 cup milk
+- 1/4 cup heavy_cream
+- 1 tbsp flour
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+- 6 slice cheese_swiss | chopped
+- 5 cup mixed_greens
+- 1 1/2 tbsp olive_oil
+- 2 tsp red_wine_vinegar
+- 1 tsp dijon
+- 1/2 baguette | sliced
+steps:
+1. Heat the oven to 400°F. Cook the bacon in a 10-inch ovenproof skillet over medium 6 minutes until crisp. Add the shallot for 1 minute. Pour off all but a thin film of fat.
+2. Whisk the flour with a splash of the milk until smooth, then whisk in the remaining milk, the cream, eggs, salt and pepper.
+3. Scatter the Swiss over the bacon and pour in the eggs. Bake 16–18 minutes until puffed and just set in the center (160°F).
+4. Whisk the oil, vinegar and mustard in a bowl and toss with the greens.
+5. Let the quiche stand 3 minutes, cut into wedges and serve with the salad and bread.
+tip: It keeps cooking as it rests, so take it out while the center still has a slight wobble.
+ahead: 2 | Bake the quiche and refrigerate; serve it cold or rewarm it at 325°F for 10 minutes
+
+=== Warm French Lentil Salad with Sausage
+id: french-lentil-salad-sausage
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: salad, skillet
+season: fall, winter, spring
+cuisine: French
+protein: pork
+spice: 0
+kid: 2
+leftovers: yes
+set: classics-2026
+desc: Lyon's bistro dish of tender green lentils in a warm mustard vinaigrette with browned sausage, carrots and spinach.
+toddler: Lentils are easy to scoop; cut her sausage lengthwise, then into small pieces (never round coins).
+ing:
+- 1 1/3 cup green_lentils | rinsed
+- 2 carrot | finely diced
+- 1 tsp thyme
+- 8 oz kielbasa | sliced 1/4 inch thick
+- 3 tbsp olive_oil
+- 2 shallot | minced
+- 2 tbsp dijon
+- 2 tbsp red_wine_vinegar
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 4 cup baby_spinach
+- 1/3 cup parsley | chopped
+- 1/2 baguette | sliced
+steps:
+1. Put the lentils and thyme in a pot with 5 cups water. Bring to a boil and simmer 15 minutes. Add the carrots and simmer 5–7 minutes more until the lentils are tender but still hold their shape. Drain well.
+2. Meanwhile, brown the kielbasa in 1 teaspoon oil in a skillet over medium-high 5 minutes. Lift it out.
+3. Take the skillet off the heat. Stir in the shallots for 1 minute, then whisk in the mustard, vinegar, remaining oil, the salt and pepper.
+4. Toss the hot lentils and carrots with the dressing, then fold in the spinach until it just wilts. Stir in the kielbasa and parsley.
+5. Serve warm with the bread.
+tip: Dress the lentils while they're hot; they soak up far more flavor.
+ahead: 3 | Cook the lentils and carrots (step 1) and refrigerate; rewarm before dressing
+
+=== Salade Lyonnaise
+id: salade-lyonnaise
+serving: 1 big plate of salad with 2 eggs
+meal: lunch
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: salad
+season: all
+cuisine: French
+protein: eggs
+spice: 0
+kid: 2
+leftovers: no
+set: classics-2026
+desc: Crisp greens in a warm bacon and mustard dressing with crunchy croutons and soft-boiled eggs. Fancy enough for company, fast enough for a weekday.
+toddler: Boil her egg 12 minutes so the yolk is firm, then serve it with soft bread and finely chopped lettuce.
+ing:
+- 8 egg
+- 6 slice bacon | cut into thick strips
+- 1/2 baguette | cut into 3/4-inch cubes
+- 1 tbsp olive_oil
+- 1 shallot | minced
+- 2 tbsp red_wine_vinegar
+- 1 tbsp dijon
+- 1 heart romaine | torn
+- 6 cup mixed_greens
+- 1/4 tsp salt
+- 1/4 tsp black_pepper
+steps:
+1. Lower the eggs into a pot of boiling water and cook 7 minutes for jammy yolks or 12 for firm. Cool in ice water and peel.
+2. Meanwhile, cook the bacon in a skillet over medium 6–8 minutes until crisp and lift it out, leaving about 2 tablespoons of fat.
+3. Toast the bread cubes in the fat 3–4 minutes until golden, then lift them out.
+4. Add the oil and shallot to the skillet for 1 minute. Off the heat, whisk in the vinegar, mustard, salt and pepper.
+5. Toss the lettuces with the warm dressing, the bacon and croutons. Halve the eggs over the top and serve right away.
+tip: Have the greens in the bowl before you start the dressing; it's best poured on warm.
+ahead: 3 | Boil and peel the eggs; refrigerate them
+
+=== Ham and Swiss Crêpes
+id: ham-swiss-crepes
+serving: 2 filled crêpes plus salad
+meal: both
+time: 30
+active: 30
+serves: 4
+equip: stovetop
+method: skillet
+season: all
+cuisine: French
+protein: pork
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Thin, lacy crêpes folded over ham, melted Swiss and spinach, the way street stands in Paris make them.
+toddler: Roll hers up and slice into little pinwheels.
+ing:
+- 1 cup flour
+- 3 egg
+- 1 1/4 cup milk
+- 3 tbsp butter | 2 melted for the batter, 1 for the pan
+- 1/4 tsp salt
+- 1 tbsp dijon
+- 8 oz deli_ham
+- 8 slice cheese_swiss
+- 2 cup baby_spinach
+- 4 cup mixed_greens
+- 1 tbsp olive_oil
+- 2 tsp red_wine_vinegar
+steps:
+1. Whisk the flour, eggs and salt with half the milk until smooth, then whisk in the remaining milk, 1/4 cup water and the melted butter (or blend it all). Let it rest while you get the fillings ready.
+2. Heat a 10-inch nonstick skillet over medium and wipe it with a little butter. Pour in a scant 1/3 cup batter, swirling to coat, and cook 1–2 minutes until the edges lift. Flip and cook 30 seconds. Stack on a plate; you'll have 8.
+3. Return a crêpe to the skillet over medium-low. Spread with a little mustard and lay a slice of Swiss, some ham and a few spinach leaves over one half.
+4. Fold in half, then in half again, and cook about 1 minute per side until the cheese melts. Repeat, two at a time, with the rest.
+5. Toss the greens with the oil and vinegar and serve with the crêpes.
+tip: The first crêpe is always a test; if it's thick, thin the batter with a tablespoon of water.
+ahead: 2 | Make the crêpes (steps 1–2), stack, wrap and refrigerate; fill and heat them when you're ready
+
+=== Soupe au Pistou
+id: soupe-au-pistou
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: spring, summer, fall
+cuisine: French
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Provence's answer to minestrone: beans, green beans, zucchini and little pasta in a light tomato broth, with a spoonful of basil pesto stirred in at the end.
+toddler: Full of soft vegetables and small pasta; stir in just a little pesto for her.
+ing:
+- 2 tbsp olive_oil
+- 1 leek | white and light green parts, sliced and rinsed
+- 2 carrot | diced
+- 3 clove garlic | minced
+- 1 tsp thyme
+- 1 can diced_tomato
+- 5 cup vegetable_broth
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 4 oz pasta_short
+- 6 oz green_beans | cut into 1-inch pieces
+- 1 zucchini | diced
+- 2 can cannellini_beans | drained and rinsed
+- 1/3 cup pesto
+- 1/2 cup parmesan | grated
+steps:
+1. Heat the oil in a large pot over medium-high. Cook the leek and carrots 5 minutes until soft, then add the garlic and thyme for 1 minute.
+2. Add the tomatoes, broth, 1 cup water, the salt and pepper and bring to a boil.
+3. Stir in the pasta and green beans and simmer 5 minutes.
+4. Add the zucchini and beans and simmer 5–6 minutes more until the pasta and vegetables are tender.
+5. Ladle into bowls and top each with a spoonful of pesto and some parmesan.
+tip: Stir the pesto in at the table, not in the pot; heat fades the basil.

@@ -168,14 +168,13 @@ ing:
 - 1 can black_beans | drained and rinsed
 - 1 cup corn_frozen | thawed
 - 1 tsp cumin
-- 1/2 tsp salt
 - 2 cup cheese_mexican
 - 8 tortilla_flour | 8-inch
 - 1 tbsp butter
 - 1/2 cup salsa
 - ? 1/2 cup sour_cream
 steps:
-1. In a bowl, mix the chicken, beans, corn, cumin and salt. Lightly mash about a third of the beans with a fork so the filling holds together.
+1. In a bowl, mix the chicken, beans, corn and cumin. Lightly mash about a third of the beans with a fork so the filling holds together.
 2. Lay out 4 tortillas. Sprinkle each with 1/4 cup cheese, then a quarter of the filling, another 1/4 cup cheese, and top with a second tortilla.
 3. Melt a little butter in a large skillet over medium. Cook one quesadilla at a time, 2–3 minutes per side, pressing gently with a spatula, until golden and the cheese melts. Keep finished ones warm on a baking sheet in a 200°F oven.
 4. Rest 1 minute, cut into wedges and serve with salsa and sour cream.
@@ -387,7 +386,7 @@ toddler: This is mild and saucy, which toddlers usually love. Chop the chicken s
 ing:
 - 1 1/2 cup rice_white | basmati or jasmine
 - 1 1/2 lb chicken_thigh | cut into 1-inch pieces
-- 1 tsp salt
+- 1/2 tsp salt
 - 2 tbsp butter
 - 1 yellow_onion | finely diced
 - 3 clove garlic | minced
@@ -402,9 +401,9 @@ ing:
 - ? 1/4 cup cilantro
 steps:
 1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes off the heat.
-2. Season the chicken with 1/2 teaspoon salt. Melt 1 tablespoon butter in a large skillet over medium-high and brown the chicken 5 minutes, stirring once or twice (it will finish in the sauce). Move to a plate.
+2. Season the chicken with the salt. Melt 1 tablespoon butter in a large skillet over medium-high and brown the chicken 5 minutes, stirring once or twice (it will finish in the sauce). Move to a plate.
 3. Melt the remaining butter over medium heat. Cook the onion 4 minutes until soft, then add the garlic, ginger, garam masala, cumin, paprika and turmeric and stir 1 minute until fragrant.
-4. Stir in the tomato sauce and the remaining salt and simmer 3 minutes. Add the cream and chicken, then simmer 6–8 minutes until the chicken is cooked through (165°F) and the sauce is thick.
+4. Stir in the tomato sauce and simmer 3 minutes. Add the cream and chicken, then simmer 6–8 minutes until the chicken is cooked through (165°F) and the sauce is thick.
 5. Warm the naan in the oven or a dry skillet. Serve the chicken over rice with naan and cilantro.
 
 === Crispy Chicken Tenders with Sweet Potato Fries

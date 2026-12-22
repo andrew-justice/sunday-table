@@ -100,7 +100,7 @@ ing:
 - 1 avocado | sliced
 - ? 1/4 cup cilantro | chopped
 steps:
-1. Make the slaw: stir the sour cream, juice of 1 lime and 1/4 teaspoon salt together, then toss with the coleslaw mix.
+1. Make the slaw: stir the sour cream, juice of 1 lime and 1/4 teaspoon salt together, then toss with the slaw mix.
 2. Pat the shrimp dry and toss with the chili powder, cumin, garlic powder and remaining salt.
 3. Heat the oil in a large skillet over medium-high. Cook the shrimp in one layer 1–2 minutes per side until pink and just opaque. Squeeze half of the second lime over them.
 4. Warm the tortillas in a dry skillet 30 seconds per side.
@@ -369,7 +369,7 @@ protein: vegetarian
 spice: 0
 kid: 3
 leftovers: yes
-desc: Chewy noodles tossed with mushrooms, cabbage, peppers and carrots in a savory-sweet sauce.
+desc: Chewy noodles tossed with mushrooms, peppers, carrots and crunchy slaw mix in a savory-sweet sauce.
 toddler: Cut her noodles shorter with kitchen scissors and chop the vegetables small.
 ing:
 - 8 oz lo_mein
@@ -389,7 +389,7 @@ steps:
 1. Cook the noodles per the package, drain and rinse briefly with cold water so they don't stick.
 2. Stir the soy sauce, hoisin, sesame oil and sugar together.
 3. Heat the vegetable oil in a large skillet or wok over high. Stir-fry the mushrooms 3 minutes until browned.
-4. Add the pepper, carrots, coleslaw mix and garlic and stir-fry 3 minutes until crisp-tender. If using eggs, push the vegetables aside, scramble the eggs in the empty space and mix in.
+4. Add the pepper, carrots, slaw mix and garlic and stir-fry 3 minutes until crisp-tender. If using eggs, push the vegetables aside, scramble the eggs in the empty space and mix in.
 5. Add the noodles, sauce and green onions and toss with tongs 1–2 minutes until evenly coated and hot.
 
 === 20-Minute Chickpea Curry
@@ -444,12 +444,13 @@ protein: vegetarian
 spice: 0
 kid: 3
 leftovers: yes
-desc: Pan-crisped potato gnocchi in marinara with spinach, under a bubbly mozzarella top.
+desc: Pan-crisped potato gnocchi in marinara with spinach and creamy white beans, under a bubbly mozzarella top.
 toddler: Cut her gnocchi in half and let it cool; the melted cheese stays hot.
 ing:
 - 2 tbsp olive_oil
-- 2 pkg gnocchi | shelf-stable, about 17 oz each
-- 1 jar marinara | 24 oz
+- 1 pkg gnocchi | shelf-stable, about 16 oz
+- 2 cup marinara
+- 1 can cannellini_beans | drained and rinsed
 - 3 cup baby_spinach
 - 1 1/2 cup mozzarella_shredded
 - 1/4 cup parmesan | grated
@@ -457,7 +458,7 @@ ing:
 steps:
 1. Heat the broiler with a rack 6 inches from the heat.
 2. Heat the oil in a large oven-safe skillet over medium-high. Add the gnocchi straight from the package and cook 6–8 minutes, stirring occasionally, until golden in spots.
-3. Pour in the marinara and 1/4 cup water and simmer 3 minutes. Stir in the spinach until wilted.
+3. Pour in the marinara and 1/4 cup water, add the beans and simmer 3 minutes. Stir in the spinach until wilted.
 4. Top with mozzarella and parmesan and broil 2–3 minutes until bubbly and browned in places. Watch closely.
 5. Scatter basil over the top and serve.
 

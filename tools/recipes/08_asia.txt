@@ -185,7 +185,7 @@ ing:
 - 2 tbsp red_curry_paste
 - 1 tbsp ginger | grated
 - 2 clove garlic | minced
-- 3 cup chicken_broth
+- 4 cup chicken_broth
 - 1 can coconut_milk
 - 1 tbsp fish_sauce
 - 1 tbsp brown_sugar
@@ -198,7 +198,7 @@ ing:
 steps:
 1. Soak the noodles in very hot water 8 minutes until tender, then drain.
 2. Heat the oil in a pot over medium. Cook the curry paste, ginger and garlic 1 minute until fragrant.
-3. Add the broth, 1 cup water, the coconut milk, fish sauce and brown sugar and bring to a simmer. Add the mushrooms and chicken and simmer 5–6 minutes until the chicken is cooked through, adding the bok choy for the last 2 minutes.
+3. Add the broth, coconut milk, fish sauce and brown sugar and bring to a simmer. Add the mushrooms and chicken and simmer 5–6 minutes until the chicken is cooked through, adding the bok choy for the last 2 minutes.
 4. Stir in the lime juice and taste, adding a splash more fish sauce or lime if needed.
 5. Divide the noodles among bowls, ladle the soup over and top with cilantro, green onions and lime wedges.
 tip: Store leftover noodles separately so they don't soak up all the broth.
@@ -218,7 +218,7 @@ spice: 1
 kid: 2
 leftovers: no
 set: world-2026
-desc: A bright, crunchy salad of mango, cucumber, cabbage, mint and rice noodles with garlicky shrimp, peanuts and a sweet-sour lime dressing.
+desc: A bright, crunchy salad of mango, cucumber, slaw mix, mint and rice noodles with garlicky shrimp, peanuts and a sweet-sour lime dressing.
 toddler: Chop her shrimp and mango small; leave off the peanuts and dressing with jalapeño.
 ing:
 - 4 oz rice_noodles
@@ -239,7 +239,7 @@ steps:
 1. Soak the noodles in very hot water 8 minutes, then drain, rinse cold and snip into shorter lengths.
 2. Whisk the lime juice, fish sauce, brown sugar and jalapeño until the sugar dissolves.
 3. Cook the shrimp with the garlic in the oil over medium-high 1–2 minutes per side until pink.
-4. Toss the noodles, mango, cucumber, coleslaw mix and herbs with most of the dressing.
+4. Toss the noodles, mango, cucumber, slaw mix and herbs with most of the dressing.
 5. Top with the shrimp and peanuts and drizzle with the rest of the dressing.
 tip: Slightly firm mangoes are easier to cut into strips than very ripe ones.
 ahead: 5 | Whisk the lime dressing (step 2)
@@ -569,14 +569,14 @@ ing:
 - 1 tbsp worcestershire
 - 1 tbsp soy_sauce
 - 2 tsp sugar | 1 for the sauce, 1 for the salad
-- 4 cup coleslaw_mix
+- 4 cup green_cabbage | finely shredded
 - 2 tbsp rice_vinegar
 - 1 tsp sesame_oil
 steps:
 1. Start the rice: rinse, then simmer with 2 1/4 cups water, covered, 15 minutes; rest 5 minutes.
 2. Slice each breast in half horizontally and pound to an even 1/2 inch. Season with the salt and pepper, then coat each cutlet in flour, then egg, then panko, pressing so it sticks.
 3. Heat the oil in a large skillet over medium-high until a crumb of panko sizzles. Fry the cutlets in two batches, 3–4 minutes per side, until deep golden and 165°F. Drain on a rack or paper towels.
-4. Stir the ketchup, Worcestershire, soy sauce and 1 teaspoon sugar for the katsu sauce. Toss the coleslaw mix with the vinegar, sesame oil, remaining sugar and a pinch of salt.
+4. Stir the ketchup, Worcestershire, soy sauce and 1 teaspoon sugar for the katsu sauce. Toss the cabbage with the vinegar, sesame oil, remaining sugar and a pinch of salt.
 5. Slice the katsu into strips and serve with the rice, cabbage salad and sauce.
 tip: Rest the cutlets on a rack instead of a plate so the bottoms stay crunchy.
 ahead: 1 | Bread the cutlets (step 2) and refrigerate them uncovered on a rack
@@ -721,7 +721,7 @@ ing:
 - 1 cup flour
 - 4 egg
 - 4 tsp soy_sauce | 1 tablespoon for the batter, 1 teaspoon for the sauce
-- 6 cup coleslaw_mix
+- 6 cup green_cabbage | finely shredded
 - 4 green_onion | sliced
 - 6 slice bacon | halved
 - 2 tbsp vegetable_oil

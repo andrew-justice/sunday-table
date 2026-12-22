@@ -168,7 +168,7 @@ export function fromAIRecipe(r, source) {
 
 function guessProtein(text) {
   const t = text.toLowerCase();
-  for (const [p, re] of [['shrimp', /shrimp/], ['fish', /salmon|cod|tuna|fish|halibut|tilapia/], ['chicken', /chicken/], ['turkey', /turkey/], ['beef', /beef|steak/], ['pork', /pork|bacon|sausage|ham/], ['tofu', /tofu/], ['eggs', /\beggs?\b/]]) if (re.test(t)) return p;
+  for (const [p, re] of [['shrimp', /shrimp/], ['fish', /salmon|cod|tuna|fish|halibut|tilapia/], ['chicken', /chicken/], ['turkey', /turkey/], ['lamb', /\blamb\b/], ['beef', /beef|steak/], ['pork', /pork|bacon|sausage|ham/], ['tofu', /tofu/], ['eggs', /\beggs?\b/]]) if (re.test(t)) return p;
   return 'vegetarian';
 }
 function draft({ name, desc = '', time = 30, serves = 4, cuisine = '', lines = [], steps = [], source }) {

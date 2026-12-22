@@ -179,11 +179,11 @@ ing:
 - 1 tomato | sliced
 - 4 leaf romaine
 - 1/4 red_onion | thinly sliced
-- 14 oz coleslaw_mix
+- 12 oz coleslaw_mix
 - 1 tbsp apple_cider_vinegar
 - 1 tsp sugar
 steps:
-1. Make the slaw: whisk 1/4 cup mayo, the vinegar, sugar and a pinch of salt in a big bowl. Toss in the coleslaw mix and refrigerate.
+1. Make the slaw: whisk 1/4 cup mayo, the vinegar, sugar and a pinch of salt in a big bowl. Toss in the slaw mix and refrigerate.
 2. Divide the beef into 8 loose balls (two thin patties per burger). Mix the remaining mayo with the ketchup for burger sauce.
 3. Heat a large cast-iron or heavy skillet over high until very hot, about 3 minutes. Toast the buns cut-side down 30 seconds and set aside.
 4. Put 2–3 beef balls in the pan and smash each flat with a sturdy spatula. Season with salt and pepper. Cook 2–3 minutes without moving until deeply browned at the edges.
@@ -280,7 +280,7 @@ leftovers: yes
 desc: Browned Italian sausage, creamy cannellini beans and tender kale with parmesan and crusty bread.
 toddler: Spoon out her portion before the red pepper flakes go in, chop the kale very fine and mash some of the beans.
 ing:
-- 1 lb italian_sausage | casings removed
+- 12 oz italian_sausage | casings removed
 - 1 tbsp olive_oil
 - 1 yellow_onion | diced
 - 3 clove garlic | minced
@@ -288,8 +288,8 @@ ing:
 - 1 bunch kale | stems removed, chopped
 - 1 cup chicken_broth
 - ? 1/4 tsp red_pepper_flakes
-- 1/2 cup parmesan | grated
-- 1 baguette | sliced
+- 1/3 cup parmesan | grated
+- 1/2 baguette | sliced
 steps:
 1. Heat the oil in a large skillet over medium-high. Add the sausage and cook 6–7 minutes, breaking it into chunks, until browned and cooked through.
 2. Add the onion and cook 4 minutes until soft. Add the garlic for 30 seconds.
@@ -393,7 +393,7 @@ ing:
 - 2 tsp cumin
 - 1 tsp oregano
 - 1 tsp smoked_paprika
-- 1 tsp salt
+- 1/2 tsp salt
 - 1 can diced_tomato
 - 1 can tomato_sauce | 15 oz
 - 1 can kidney_beans | drained and rinsed
@@ -462,7 +462,7 @@ desc: Fully cooked meatballs simmered in a creamy, savory gravy over buttered eg
 toddler: Quarter her meatballs (whole ones are a choking risk) and toss with noodles and peas.
 ing:
 - 12 oz egg_noodles
-- 1 1/2 lb meatballs_frozen | fully cooked
+- 1 lb meatballs_frozen | fully cooked
 - 2 tbsp butter
 - 2 tbsp flour
 - 2 cup beef_broth

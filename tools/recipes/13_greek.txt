@@ -1,0 +1,490 @@
+=== Avgolemono (Greek Lemon Chicken Soup)
+id: avgolemono
+meal: both
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter, spring
+cuisine: Greek
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Greece's most comforting soup: chicken and rice in a broth made silky with egg and bright with lemon.
+toddler: Soft rice and tender chicken in a gentle broth; start her with a little less lemon.
+ing:
+- 1 tbsp olive_oil
+- 1 yellow_onion | finely diced
+- 2 carrot | diced small
+- 2 stalk celery | diced small
+- 7 cup chicken_broth
+- 3/4 cup rice_white | rinsed, uncooked
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+- 1 1/4 lb chicken_thigh | boneless, skinless, cut into bite-size pieces
+- 3 egg
+- 2 lemon | juiced
+- 1 tsp dill_dried
+- 4 pita | warmed
+steps:
+1. Heat the oil in a large pot over medium-high and cook the onion, carrots and celery 5 minutes until soft.
+2. Add the broth, chicken, rice, salt and pepper. Bring to a boil, then simmer 14–15 minutes until the rice is tender and the chicken is 175°F.
+3. Whisk the eggs and lemon juice in a bowl until frothy. Slowly whisk in 2 ladles of the hot broth, a little at a time, so the eggs warm without scrambling.
+4. Turn the heat to low and stir the egg mixture into the pot. Stir gently 2–3 minutes until slightly thick (160°F). Don't let it boil.
+5. Stir in the dill and serve with the pitas.
+tip: Reheat leftovers gently over low heat; boiling makes the egg curdle.
+
+=== Sheet-Pan Greek Lemon Chicken and Potatoes
+id: greek-lemon-chicken-potatoes
+serving: about 4 oz cooked chicken plus potatoes, peppers and feta
+meal: dinner
+time: 30
+active: 10
+serves: 4
+equip: oven, microwave
+method: sheet-pan
+season: all
+cuisine: Greek
+protein: chicken
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Juicy oregano chicken with lemony golden potatoes and peppers, all on one pan, with olives and feta scattered over at the end.
+toddler: Cut the chicken and potatoes small; leave off the olives or chop them fine.
+ing:
+- 1 1/2 lb baby_potato | quartered
+- 1/4 cup olive_oil
+- 2 lemon | 1 juiced, 1 cut into wedges
+- 4 clove garlic | grated
+- 2 tsp oregano
+- 1 tsp salt
+- 1/2 tsp black_pepper
+- 1 1/2 lb chicken_thigh | boneless, skinless
+- 1 red_onion | cut into thin wedges
+- 1 bell_pepper | sliced
+- 1/4 cup kalamata_olives | halved
+- 1/2 cup feta | crumbled
+steps:
+1. Heat the oven to 450°F. Microwave the potatoes with 2 tablespoons water in a covered bowl 5 minutes, then drain.
+2. Whisk the oil, lemon juice, garlic, oregano, salt and pepper in a large bowl. Add the chicken, potatoes, onion and bell pepper and toss.
+3. Spread on a large sheet pan in one layer, potatoes cut-side down, and pour over any dressing left in the bowl.
+4. Roast 20–22 minutes until the potatoes are golden and the chicken reaches 175°F.
+5. Scatter with the olives and feta and serve with the lemon wedges.
+tip: Use your biggest pan, or two; crowding steams the potatoes.
+ahead: 1 | Mix the dressing and marinate the chicken in half of it overnight
+
+=== Skillet Moussaka
+id: skillet-moussaka
+serving: about 1 3/4 cups plus half a pita
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: stovetop, broiler
+method: skillet, one-pot
+season: summer, fall, winter
+cuisine: Greek
+protein: lamb
+spice: 0
+kid: 2
+leftovers: yes
+set: classics-2026
+desc: Cinnamon-scented lamb and silky eggplant in tomato sauce under a golden yogurt and parmesan top, without the hours of layering.
+toddler: Everything here is soft; mash hers a little and serve it with strips of pita.
+ing:
+- 3 tbsp olive_oil
+- 1 eggplant | about 1 lb, cut into 1/2-inch cubes
+- 3/4 tsp salt
+- 1 lb ground_lamb | or ground beef
+- 1 yellow_onion | diced
+- 3 clove garlic | minced
+- 1 tsp oregano
+- 1/2 tsp cinnamon
+- 1/4 tsp black_pepper
+- 2 tbsp tomato_paste
+- 1 can diced_tomato
+- 1 cup greek_yogurt
+- 1 egg
+- 1 tbsp flour
+- 1/2 cup parmesan | grated
+- 2 pita | warmed and halved
+steps:
+1. Heat the oil in a large ovenproof skillet over medium-high. Cook the eggplant with 1/4 teaspoon salt 6–7 minutes until browned and soft, then move to a bowl.
+2. Brown the lamb and onion in the same skillet 6 minutes, breaking up the meat, until it reaches 160°F. Pour off the extra fat.
+3. Add the garlic, oregano, cinnamon, pepper, tomato paste and remaining salt for 1 minute. Stir in the tomatoes and eggplant and simmer 5 minutes until thick.
+4. Heat the broiler with a rack in the middle of the oven. Whisk the yogurt, egg, flour and half the parmesan until smooth and spread over the filling in a thin layer. Sprinkle with the remaining parmesan.
+5. Broil 5–6 minutes until the top is set (160°F) and browned in spots. Let it stand 3 minutes and serve with the pitas.
+tip: Keep the topping thin so it sets all the way through before it browns too much.
+ahead: 2 | Make the lamb and eggplant filling (steps 1–3) and refrigerate; reheat it before adding the topping
+
+=== Stovetop Pastitsio
+id: stovetop-pastitsio
+meal: dinner
+time: 30
+active: 30
+serves: 4
+equip: stovetop, broiler
+method: pasta
+season: fall, winter, spring
+cuisine: Greek
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Often called Greek lasagna: penne and cinnamon-spiced beef in tomato sauce under a creamy, cheesy béchamel, browned under the broiler.
+toddler: Creamy, mild and full of pasta; cut the penne in half for her.
+ing:
+- 10 oz penne
+- 1 lb ground_beef
+- 1 yellow_onion | finely diced
+- 3 clove garlic | minced
+- 3/4 tsp salt
+- 1 tsp oregano
+- 1/2 tsp cinnamon
+- 1/4 tsp black_pepper
+- 2 tbsp tomato_paste
+- 1 can diced_tomato
+- 2 tbsp butter
+- 3 tbsp flour
+- 2 cup milk
+- 3/4 cup parmesan | grated
+steps:
+1. Cook the penne in boiling salted water until just tender, then drain.
+2. Meanwhile, brown the beef and onion in a large ovenproof skillet over medium-high 6–7 minutes until no pink is left (160°F). Add the garlic, 1/2 teaspoon salt, the oregano, cinnamon, pepper and tomato paste for 1 minute, then the tomatoes. Simmer 6 minutes.
+3. Melt the butter in a saucepan over medium. Whisk in the flour for 1 minute, then slowly whisk in the milk. Simmer 3–4 minutes until thick. Off the heat, stir in half the parmesan and the remaining salt.
+4. Heat the broiler. Stir the penne into the meat sauce and level the top. Pour the béchamel over and sprinkle with the remaining parmesan.
+5. Broil 3–4 minutes until bubbling and golden in spots. Let it stand a few minutes before serving.
+tip: Warm milk thickens faster; a minute in the microwave helps.
+ahead: 2 | Make the meat sauce (step 2) and refrigerate; reheat it while the pasta cooks
+
+=== Keftedes with Tzatziki and Tomato Salad
+id: keftedes-tzatziki
+serving: 5 meatballs plus tomato salad, tzatziki and 1 pita
+meal: dinner
+time: 30
+active: 30
+serves: 4
+equip: stovetop
+method: skillet
+season: spring, summer, fall
+cuisine: Greek
+protein: beef
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Herby Greek meatballs with mint and oregano, crisp outside and tender inside, with cool tzatziki, juicy tomatoes and warm pita.
+toddler: Quarter her meatballs; the tzatziki is a good dip for cucumber and pita strips.
+ing:
+- 1/2 cup panko
+- 1 egg
+- 1 red_onion | half grated, half thinly sliced
+- 3 clove garlic | grated, divided
+- 1/4 cup mint | finely chopped
+- 1 1/2 tsp oregano
+- 1 tsp salt
+- 1/4 tsp black_pepper
+- 1 1/4 lb ground_beef
+- 3 tbsp olive_oil
+- 3/4 cup greek_yogurt
+- 1 cucumber | half grated and squeezed dry, half chopped
+- 1 lemon | juiced
+- 3 tomato | cut into chunks
+- 4 pita | warmed
+steps:
+1. Stir the panko, egg, grated onion, 2 cloves garlic, the mint, 1 teaspoon oregano, 1/2 teaspoon salt and the pepper together and let it sit 1 minute. Mix in the beef gently and roll into 20 small meatballs.
+2. Heat 2 tablespoons oil in a large skillet over medium. Cook the meatballs 10–12 minutes, turning, until browned all over and 160°F inside.
+3. Meanwhile, stir the yogurt, grated cucumber, remaining garlic, half the lemon juice and 1/4 teaspoon salt together for the tzatziki.
+4. Toss the tomatoes, chopped cucumber and sliced onion with the remaining oil, lemon juice, oregano and salt.
+5. Serve the meatballs with the salad, tzatziki and warm pitas.
+tip: Squeeze the grated cucumber hard in a towel so the tzatziki stays thick.
+ahead: 1 | Roll the meatballs and make the tzatziki (steps 1 and 3); refrigerate both
+
+=== Lamb Gyros with Tzatziki
+id: lamb-gyros
+serving: 1 stuffed gyro
+meal: dinner
+time: 30
+active: 25
+serves: 4
+equip: broiler
+method: sandwich
+season: all
+cuisine: Greek
+protein: lamb
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Crisp-edged, oregano-scented lamb the easy way: pressed thin on a sheet pan, broiled and sliced, then tucked into pitas with tomato, onion and tzatziki.
+toddler: Serve hers open: chopped lamb, soft pita strips and tzatziki for dipping.
+ing:
+- 1 lb ground_lamb | or half lamb, half beef
+- 1/4 cup panko
+- 1/2 red_onion | half grated, half thinly sliced
+- 3 clove garlic | grated, divided
+- 2 tsp oregano
+- 1 tsp cumin
+- 1 1/4 tsp salt
+- 1/2 tsp black_pepper
+- 3/4 cup greek_yogurt
+- 1/2 cucumber | grated and squeezed dry
+- 1/2 lemon | juiced
+- 1/2 tsp dill_dried
+- 4 pita | warmed
+- 2 tomato | sliced
+- 1 heart romaine | shredded
+steps:
+1. Heat the broiler with a rack about 6 inches away and line a sheet pan with foil.
+2. Mix the lamb with the panko, grated onion, 2 cloves garlic, the oregano, cumin, 1 teaspoon salt and the pepper until sticky. Press into a thin rectangle on the pan, about 1/3 inch thick.
+3. Broil 6–8 minutes until browned and 160°F. Tip off the fat, slice into thin strips, spread them out and broil 2 minutes more until the edges crisp.
+4. Meanwhile, stir the yogurt, cucumber, lemon juice, dill, remaining garlic and remaining salt together.
+5. Pile the lamb into the pitas with the tomatoes, romaine, sliced onion and tzatziki.
+tip: Mixing the meat until it's sticky gives you the dense, sliceable texture of real gyro meat.
+ahead: 1 | Mix the lamb and the tzatziki; refrigerate both
+
+=== Skillet Spanakopita Pie
+id: skillet-spanakopita
+serving: 1/4 of a 10-inch pie plus salad
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: oven, stovetop, microwave
+method: bake
+season: all
+cuisine: Greek
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Spinach, feta and dill baked under a crackly crown of crumpled phyllo. All the flavor of the classic with none of the folding.
+toddler: Flaky, cheesy spinach she can pick up; let the filling cool first.
+ing:
+- 16 oz spinach_frozen
+- 8 oz phyllo | thawed
+- 5 tbsp olive_oil
+- 6 green_onion | sliced
+- 2 clove garlic | minced
+- 3 egg
+- 1 cup ricotta
+- 1 cup feta | crumbled
+- 1 tbsp dill_dried
+- 1/2 tsp black_pepper
+- 1/4 tsp salt
+- 2 tomato | cut into chunks
+- 1 cucumber | chopped
+- 1 tsp red_wine_vinegar
+steps:
+1. Heat the oven to 400°F. Microwave the spinach 4–5 minutes until thawed and hot, then squeeze it as dry as you can in a towel.
+2. Cook the green onions and garlic in 1 tablespoon oil in a 10-inch ovenproof skillet over medium 2 minutes, and take it off the heat.
+3. Beat the eggs in a bowl and stir in the ricotta, feta, dill, pepper and spinach. Scrape in the green onions, then spread the filling in the skillet.
+4. Brush a sheet of phyllo with a little of the oil, crumple it loosely and set it on the filling. Repeat until the top is covered. Bake 18–20 minutes until deep golden and the filling is set (160°F).
+5. Toss the tomatoes and cucumber with the vinegar, salt and a drizzle of oil. Cut the pie into wedges and serve with the salad.
+tip: Tears don't matter here. Keep the phyllo you aren't using under a damp towel so it doesn't dry out.
+ahead: 1 | Move the phyllo from the freezer to the fridge to thaw overnight
+
+=== Spanakorizo with Feta and Fried Eggs
+id: spanakorizo
+serving: about 2 cups rice with 2 eggs
+meal: both
+time: 30
+active: 20
+serves: 4
+equip: stovetop
+method: one-pot, skillet
+season: all
+cuisine: Greek
+protein: eggs
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Lemony Greek spinach rice cooked in one pot with dill and green onions, topped with crumbled feta and a fried egg or two.
+toddler: Soft, bright rice she can scoop; cook her egg until the yolk is firm and chop it in.
+ing:
+- 3 tbsp olive_oil
+- 1 yellow_onion | finely diced
+- 4 green_onion | sliced
+- 2 clove garlic | minced
+- 1 1/2 cup rice_white | rinsed, uncooked
+- 1 tbsp tomato_paste
+- 3 cup vegetable_broth
+- 3/4 tsp salt
+- 1/4 tsp black_pepper
+- 8 cup baby_spinach | roughly chopped
+- 1 lemon | zested and juiced
+- 2 tsp dill_dried
+- 8 egg
+- 3/4 cup feta | crumbled
+steps:
+1. Heat 2 tablespoons oil in a wide pot over medium. Cook the onion and green onions 5 minutes until soft, then add the garlic, rice and tomato paste for 1 minute.
+2. Add the broth, salt and pepper and bring to a boil. Cover, turn the heat to low and simmer 14 minutes.
+3. Pile the spinach on top, cover again and cook 3 minutes until it wilts. Stir in the lemon zest, juice and dill, then rest off the heat 5 minutes.
+4. Meanwhile, fry the eggs in the remaining oil in a nonstick skillet over medium 3–4 minutes until the whites are set, or longer for firm yolks.
+5. Top the rice with the feta and eggs.
+tip: It should be moister than a pilaf; stir in a splash of hot water if it looks dry.
+
+=== Greek Village Salad with Lemon-Oregano Shrimp
+id: greek-village-salad-shrimp
+serving: about 2 cups salad plus shrimp and half a pita
+meal: both
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: salad, skillet
+season: summer
+cuisine: Greek
+protein: shrimp
+spice: 0
+kid: 2
+leftovers: no
+set: classics-2026
+desc: The real horiatiki, with no lettuce: chunky tomatoes, cucumber, pepper, olives and feta in good olive oil, with quick garlicky shrimp on top.
+toddler: Chop her shrimp and vegetables small and leave off the olives.
+ing:
+- 4 tomato | cut into chunks
+- 1 cucumber | cut into thick half-moons
+- 1 bell_pepper | sliced
+- 1/2 red_onion | thinly sliced
+- 1/4 cup kalamata_olives
+- 4 tbsp olive_oil
+- 1 tbsp red_wine_vinegar
+- 2 tsp oregano
+- 1/4 tsp salt
+- 1 lb shrimp | peeled, deveined and thawed
+- 3 clove garlic | minced
+- 1 lemon | half juiced, half in wedges
+- 3/4 cup feta | in chunks
+- 2 pita | warmed and cut into wedges
+steps:
+1. Toss the tomatoes, cucumber, bell pepper, onion and olives with 3 tablespoons oil, the vinegar, 1 teaspoon oregano and the salt. Let it sit while you cook the shrimp.
+2. Pat the shrimp dry and season with the remaining oregano.
+3. Heat the remaining oil in a large skillet over medium-high. Cook the shrimp 1–2 minutes per side until pink all the way through, adding the garlic for the last 30 seconds. Take it off the heat and add the lemon juice.
+4. Top the salad with the feta and shrimp, and spoon over the pan juices.
+5. Serve with the pitas and lemon wedges.
+tip: Let the tomatoes sit in the dressing for a few minutes; their juice becomes the best part.
+
+=== Fasolada (Greek White Bean Soup)
+id: fasolada
+meal: both
+time: 30
+active: 15
+serves: 4
+equip: stovetop
+method: soup, one-pot
+season: fall, winter, spring
+cuisine: Greek
+protein: vegetarian
+spice: 0
+kid: 3
+leftovers: yes
+set: classics-2026
+desc: Often called Greece's national dish: a thick, simple soup of white beans, carrots, celery and tomato, rich with olive oil, with feta and warm bread.
+toddler: Mash some of the beans for her and dip in bread.
+ing:
+- 4 tbsp olive_oil
+- 1 yellow_onion | diced
+- 3 carrot | sliced
+- 3 stalk celery | sliced
+- 4 clove garlic | minced
+- 2 tbsp tomato_paste
+- 1 tsp oregano
+- 1 can diced_tomato
+- 3 can cannellini_beans | drained and rinsed
+- 4 cup vegetable_broth
+- 1/4 tsp salt
+- 1/2 tsp black_pepper
+- 1 lemon | half juiced, half in wedges
+- 1/2 cup feta | crumbled
+- 1/2 baguette | sliced
+steps:
+1. Heat 3 tablespoons oil in a large pot over medium-high and cook the onion, carrots and celery 7 minutes until they start to soften.
+2. Add the garlic, tomato paste and oregano for 1 minute. Stir in the tomatoes, beans, broth, salt and pepper and bring to a boil.
+3. Simmer 15 minutes until the carrots are tender.
+4. Mash some of the beans against the side of the pot to thicken the soup. Stir in the lemon juice and remaining oil.
+5. Serve topped with the feta, with the bread and lemon wedges.
+tip: Don't skimp on the olive oil at the end; it's what makes the broth taste rich.
+
+=== Greek Baked Cod with Tomatoes and Olives
+id: greek-baked-cod
+serving: about 5 oz cooked cod with tomatoes over 1 cup orzo
+meal: dinner
+time: 30
+active: 15
+serves: 4
+equip: oven, stovetop
+method: bake
+season: all
+cuisine: Greek
+protein: fish
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Tender cod baked on burst cherry tomatoes with garlic, oregano and olives, spooned over lemony orzo.
+toddler: Flake her fish and check for bones; the baked tomatoes are soft, but peel and cut them up for her.
+ing:
+- 3 cup cherry_tomato
+- 1 red_onion | thinly sliced
+- 4 clove garlic | sliced
+- 1/3 cup kalamata_olives | halved
+- 4 tbsp olive_oil
+- 1 1/4 tsp salt
+- 2 tsp oregano
+- 1 1/2 lb cod_fillet | 4 pieces
+- 1/4 tsp black_pepper
+- 1 1/2 cup orzo
+- 1 lemon | half sliced, half juiced
+- 1/2 cup feta | crumbled
+- 1/4 cup parsley | chopped
+steps:
+1. Heat the oven to 425°F. Toss the tomatoes, onion, garlic and olives with 2 tablespoons oil, 1/4 teaspoon salt and half the oregano in a large baking dish. Roast 10 minutes until the tomatoes start to burst.
+2. Pat the cod dry and season with 3/4 teaspoon salt, the pepper and remaining oregano. Nestle it into the tomatoes, lay the lemon slices on top and drizzle with 1 tablespoon oil.
+3. Bake 10–12 minutes until the fish flakes easily (145°F).
+4. Meanwhile, cook the orzo in boiling salted water, drain, and toss with the lemon juice, remaining oil and remaining salt.
+5. Spoon the fish, tomatoes and pan juices over the orzo and top with the feta and parsley.
+tip: Thick pieces need the full 12 minutes; tuck thin tails under so they cook evenly.
+
+=== Strapatsada (Greek Tomato and Feta Eggs)
+id: strapatsada
+serving: about 1 cup eggs plus 1 pita
+meal: lunch
+time: 20
+active: 20
+serves: 4
+equip: stovetop
+method: skillet
+season: summer, fall
+cuisine: Greek
+protein: eggs
+spice: 0
+kid: 3
+leftovers: no
+set: classics-2026
+desc: Softly scrambled eggs folded into fresh tomatoes cooked down with olive oil and oregano, finished with feta. A Greek summer lunch in one pan.
+toddler: Soft scrambled eggs are easy for her; cook them until fully set.
+ing:
+- 2 tbsp olive_oil
+- 4 tomato | finely chopped
+- 2 green_onion | sliced
+- 1 tsp oregano
+- 1/2 tsp salt
+- 1/4 tsp black_pepper
+- 10 egg | beaten
+- 3/4 cup feta | crumbled
+- 4 pita | warmed
+- 1 cucumber | sliced
+steps:
+1. Heat the oil in a large nonstick skillet over medium-high. Cook the tomatoes with the oregano, salt and pepper 8–10 minutes until thick and most of the liquid is gone.
+2. Turn the heat to medium-low, pour in the eggs and stir slowly 3–4 minutes until softly set with no liquid egg left.
+3. Off the heat, fold in the feta and green onions.
+4. Serve with the pitas and cucumber.
+tip: Cook the tomatoes until they're almost jammy; extra liquid makes the eggs watery.

@@ -9,6 +9,7 @@ ROOT = os.path.dirname(HERE)
 DB = os.environ.get("USDA_DB", "usda.sql3")  # SR28 SQLite from github.com/alyssaq/usda-sqlite
 IDS = os.path.join(HERE, "item_numbers.json")
 HARVEST = os.path.join(HERE, "wfm_harvest.json")
+LABELS = os.path.join(HERE, "wfm_labels.json")  # Nutrition Facts of the products the list buys
 
 WEIGHT = {"g": 1.0, "kg": 1000.0, "oz": 28.3495, "lb": 453.592}
 NUTRIENTS = {  # our key: (SR28 nutrient id, unit)
@@ -79,6 +80,22 @@ def per100(item, usda):
     return tot, "blend: " + "; ".join(descs)
 
 
+def apply_label(n100, src, label):
+    """Prefer the store product's own label: sodium always, everything it states when "all" is set."""
+    fields = [f for f in NUTRIENTS if f in label] if label.get("all") else ["sodium"]
+    n = dict(n100)
+    for f in fields:
+        n[f] = label[f] / label["g"] * 100
+    return n, f"{src}; {'calories and macros' if label.get('all') else 'sodium'} from the store label"
+
+
+def pretty_fractions(text):
+    """'1 1/4 cups' → '1 ¼ cups', matching how the app writes amounts."""
+    glyph = {"1/4": "¼", "1/2": "½", "3/4": "¾"}
+    return re.sub(r"(?:(\d) )?\b([123]/[234])\b",
+                  lambda m: (f"{m.group(1)}\u00a0" if m.group(1) else "") + glyph.get(m.group(2), m.group(2)), text)
+
+
 def assign_numbers(items):
     nums = json.load(open(IDS)) if os.path.exists(IDS) else {}
     used = set(nums.values())
@@ -130,6 +147,11 @@ def main():
     nums = assign_numbers([i for i in items.values() if not i["free"]])
     harvest = json.load(open(HARVEST)) if os.path.exists(HARVEST) else {}
     harvest.pop("_meta", None)
+    labels = json.load(open(LABELS)) if os.path.exists(LABELS) else {}
+    labels.pop("_meta", None)
+    for key, lb in labels.items():
+        if lb["asin"] != harvest.get(key, {}).get("asin"):
+            raise SystemExit(f"label for {key} is for {lb['asin']}, but the list buys {harvest.get(key, {}).get('asin')}")
     for key, h in harvest.items():
         it = items.get(key)
         if not it:
@@ -143,9 +165,15 @@ def main():
         if pack_grams(it, it["pack"]) is None:
             raise SystemExit(f"harvest pack for {key} unresolved")
 
+    n100s = {}
+    for key, it in items.items():
+        n100s[key] = per100(it, usda)
+        if key in labels:
+            n100s[key] = apply_label(*n100s[key], labels[key])
+
     cat_out = []
     for key, it in sorted(items.items(), key=lambda kv: nums.get(kv[0], 9999)):
-        n100, src = per100(it, usda)
+        n100, src = n100s[key]
         units = {}
         for u in ("each", "cup", "tbsp", "tsp", "clove", "head", "bunch", "slice", "can", "pkg", "jar",
                   "stalk", "leaf", "heart", "fl_oz"):
@@ -180,7 +208,7 @@ def main():
                          "note": ing["note"], "opt": ing["opt"]})
             if ing["opt"] or it["free"]:
                 continue
-            n100, _ = per100(it, usda)
+            n100, _ = n100s[ing["k"]]
             for k in NUTRIENTS:
                 tot[k] += n100[k] * grams / 100.0
         per = {k: round(v / r["serves"], 1) for k, v in tot.items()}
@@ -194,7 +222,7 @@ def main():
         if r.get("set"):
             out["set"] = r["set"]
         if r.get("serving"):
-            out["sv"] = r["serving"]
+            out["sv"] = pretty_fractions(r["serving"])
         rec_out.append(out)
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)

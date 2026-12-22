@@ -100,7 +100,7 @@ toddler: Chop her shrimp and mango small; the coconut rice is mild and a little 
 ing:
 - 1 1/2 cup rice_white
 - 1 can coconut_milk
-- 1 1/4 tsp salt
+- 3/4 tsp salt
 - 1 1/4 lb shrimp | large, peeled, deveined and thawed
 - 2 tbsp olive_oil
 - 2 clove garlic | minced
@@ -112,7 +112,7 @@ ing:
 - 1/4 cup cilantro | chopped
 steps:
 1. Rinse the rice and bring it to a boil with the coconut milk, 3/4 cup water and 1/2 teaspoon salt. Cover and simmer on low 18 minutes, then rest 5 minutes off the heat.
-2. Heat the grill to medium-high. Toss the shrimp with the oil, garlic, paprika, lime zest and 1/2 teaspoon salt, and thread onto skewers.
+2. Heat the grill to medium-high. Toss the shrimp with the oil, garlic, paprika and lime zest, and thread onto skewers.
 3. Stir the mango, onion, jalapeño, cilantro, half the lime juice and the remaining salt together.
 4. Grill the shrimp 2–3 minutes per side until pink and opaque.
 5. Fluff the rice, squeeze the remaining lime over the shrimp and serve with the salsa.
@@ -235,7 +235,7 @@ steps:
 1. Heat the grill to medium-high. Season the chicken with the paprika, garlic powder, 3/4 teaspoon salt and the pepper.
 2. Whisk the ketchup, brown sugar, 1 tablespoon vinegar and the Worcestershire for the barbecue sauce. Set aside 1/4 cup for serving.
 3. Grill the chicken and corn 12–14 minutes, turning the corn every few minutes. Brush the chicken with the rest of the sauce in the last 4 minutes and cook until 175°F inside.
-4. Meanwhile, toss the coleslaw mix with the mayo, remaining vinegar, honey and remaining salt.
+4. Meanwhile, toss the slaw mix with the mayo, remaining vinegar, honey and remaining salt.
 5. Brush the corn with the butter and serve with the chicken, the reserved sauce and the slaw.
 tip: Brush on the sauce only at the end; the sugar burns if it goes on too early.
 ahead: 5 | Whisk the barbecue sauce (step 2)
@@ -301,12 +301,11 @@ ing:
 - 1 yellow_onion | cut into 1/2-inch rounds
 - 2 tbsp olive_oil
 - 1 tsp italian_seasoning
-- 1/4 tsp salt
 - 1 tbsp balsamic
 - 4 ciabatta | split
 - ? 1 cup marinara | warmed, for dipping
 steps:
-1. Heat the grill to medium. Toss the peppers and onion rounds with the oil, Italian seasoning and salt, keeping the onion rounds intact.
+1. Heat the grill to medium. Toss the peppers and onion rounds with the oil and Italian seasoning, keeping the onion rounds intact.
 2. Grill the sausages 12–15 minutes, turning often, until browned and 160°F inside.
 3. Grill the peppers and onions alongside 8–10 minutes until soft and charred, then toss with the balsamic.
 4. Toast the ciabatta on the grill about 1 minute.
@@ -432,7 +431,7 @@ steps:
 1. Mix the turkey with 3/4 teaspoon chipotle powder, the cumin, garlic powder and 1/2 teaspoon salt. Shape into 4 patties 3/4 inch thick with a dimple in the center.
 2. Heat the oil in a large skillet over medium-high and cook the patties 5–6 minutes per side until 165°F. Top with the cheddar for the last minute and cover to melt.
 3. Stir the mayo with the lime zest, half the lime juice and the remaining chipotle powder.
-4. Toss the coleslaw mix with the remaining lime juice, 1 tablespoon of the chipotle mayo and the remaining salt.
+4. Toss the slaw mix with the remaining lime juice, 1 tablespoon of the chipotle mayo and the remaining salt.
 5. Toast the buns, spread with chipotle mayo and build with lettuce, tomato, the burgers and avocado. Serve with the slaw.
 tip: On the grill, cook them over medium-high heat for the same time.
 ahead: 1 | Mix and shape the patties (step 1)
@@ -667,7 +666,7 @@ ing:
 - 12 tortilla_corn
 steps:
 1. Mix the paprika, garlic powder, onion powder, thyme, oregano, chipotle and 3/4 teaspoon salt. Pat the cod dry and coat it all over with the spices.
-2. Toss the coleslaw mix, mango, cilantro, half the lime juice and the remaining salt.
+2. Toss the slaw mix, mango, cilantro, half the lime juice and the remaining salt.
 3. Stir the sour cream with the remaining lime juice.
 4. Heat the oil in a large skillet over medium-high until shimmering. Cook the cod 3–4 minutes per side until deeply browned and flaking easily, then break into large pieces.
 5. Warm the tortillas in a dry skillet and fill with the fish, slaw and lime crema.
@@ -1078,8 +1077,8 @@ desc: Shrimp, smoked kielbasa, corn and potatoes baked in foil packets with garl
 toddler: Chop her shrimp and potatoes small, cut the sausage lengthwise into small pieces, and cut the corn off the cob.
 ing:
 - 1 lb baby_potato | halved
-- 1 1/4 lb shrimp | peeled, deveined and thawed
-- 1 kielbasa | sliced 1/2 inch thick
+- 1 lb shrimp | peeled, deveined and thawed
+- 8 oz kielbasa | sliced 1/2 inch thick
 - 3 corn_ear | each cut into 3 pieces
 - 4 tbsp butter | melted
 - 4 clove garlic | minced
@@ -1089,12 +1088,11 @@ ing:
 - 1 tsp thyme
 - 1/2 tsp oregano
 - 1/4 tsp red_pepper_flakes
-- 1/4 tsp salt
 - 1 lemon | cut into wedges
 - ? 1/4 cup parsley | chopped
 steps:
 1. Heat the oven to 425°F. Microwave the potatoes in a covered bowl with 2 tablespoons water 5–6 minutes until almost tender.
-2. Mix the melted butter with the garlic, paprika, garlic powder, onion powder, thyme, oregano, pepper flakes and salt.
+2. Mix the melted butter with the garlic, paprika, garlic powder, onion powder, thyme, oregano and pepper flakes.
 3. Divide the potatoes, corn, kielbasa and shrimp among 4 large sheets of heavy-duty foil. Drizzle with the spiced butter and fold into tightly sealed packets.
 4. Bake on a sheet pan 12–15 minutes until the shrimp are pink.
 5. Open carefully (hot steam), sprinkle with parsley and serve with lemon wedges.
